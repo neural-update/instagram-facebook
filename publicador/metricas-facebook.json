@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-12T12:22:02.924Z",
+  "gerado_em": "2026-12-13T01:19:45.319Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 195,
-    "curtidas": 195
+    "seguidores": 201,
+    "curtidas": 201
   },
   "pagina_diaria": [
     {
@@ -721,11 +721,11 @@
     },
     {
       "d": "2026-12-11",
-      "views": 914
+      "views": 915
     },
     {
       "d": "2026-12-12",
-      "views": 253
+      "views": 1425
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1327,7 +1327,7 @@
     },
     {
       "d": "2026-12-12",
-      "valor": 0,
+      "valor": 0.01,
       "moeda": "USD"
     }
   ],
@@ -1339,6 +1339,58 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "1714615160328658",
+      "quando": "2026-12-12T21:01:27+0000",
+      "titulo": "A água do seu copo é MAIS VELHA que o Sol (não é exagero) 💧",
+      "link": "https://www.facebook.com/reel/1714615160328658/",
+      "segundos": 36.75,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 138,
+      "alcance": null,
+      "tempo_medio_ms": 2964,
+      "interacoes": 0
+    },
+    {
+      "id": "1632662394810237",
+      "quando": "2026-12-12T21:01:16+0000",
+      "titulo": "A água do seu copo é MAIS VELHA que o Sol (não é exagero) 💧",
+      "link": "https://www.facebook.com/reel/1632662394810237/",
+      "segundos": 36.75,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 263,
+      "alcance": null,
+      "tempo_medio_ms": 4088,
+      "interacoes": 0
+    },
+    {
+      "id": "1837058277248899",
+      "quando": "2026-12-12T17:01:41+0000",
+      "titulo": "A nave que se jogou em Saturno DE PROPÓSITO (pra salvar uma lua) 🪐",
+      "link": "https://www.facebook.com/reel/1837058277248899/",
+      "segundos": 40.875,
+      "curtidas": 5,
+      "comentarios": 0,
+      "views": 261,
+      "alcance": null,
+      "tempo_medio_ms": 9695,
+      "interacoes": 0
+    },
+    {
+      "id": "1399571272103622",
+      "quando": "2026-12-12T17:01:31+0000",
+      "titulo": "A nave que se jogou em Saturno DE PROPÓSITO (pra salvar uma lua) 🪐",
+      "link": "https://www.facebook.com/reel/1399571272103622/",
+      "segundos": 40.875,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 257,
+      "alcance": null,
+      "tempo_medio_ms": 10944,
+      "interacoes": 0
+    },
+    {
       "id": "1176053721450296",
       "quando": "2026-12-12T11:01:41+0000",
       "titulo": "A chuva de meteoros mais forte do ano NÃO vem de um cometa ☄️",
@@ -1346,9 +1398,9 @@
       "segundos": 40.375,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 244,
+      "views": 262,
       "alcance": null,
-      "tempo_medio_ms": 5022,
+      "tempo_medio_ms": 5578,
       "interacoes": 0
     },
     {
@@ -1357,11 +1409,11 @@
       "titulo": "A chuva de meteoros mais forte do ano NÃO vem de um cometa ☄️",
       "link": "https://www.facebook.com/reel/2114954449206214/",
       "segundos": 40.375,
-      "curtidas": 1,
+      "curtidas": 4,
       "comentarios": 0,
-      "views": 132,
+      "views": 218,
       "alcance": null,
-      "tempo_medio_ms": 6273,
+      "tempo_medio_ms": 7089,
       "interacoes": 0
     },
     {
@@ -1372,9 +1424,9 @@
       "segundos": 35.875,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 246,
+      "views": 248,
       "alcance": null,
-      "tempo_medio_ms": 8114,
+      "tempo_medio_ms": 8063,
       "interacoes": 0
     },
     {
@@ -1385,9 +1437,9 @@
       "segundos": 35.875,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 215,
+      "views": 218,
       "alcance": null,
-      "tempo_medio_ms": 7694,
+      "tempo_medio_ms": 7735,
       "interacoes": 0
     },
     {
@@ -1398,9 +1450,9 @@
       "segundos": 42.333,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 215,
+      "views": 217,
       "alcance": null,
-      "tempo_medio_ms": 7981,
+      "tempo_medio_ms": 7913,
       "interacoes": 0
     },
     {
@@ -1424,9 +1476,9 @@
       "segundos": 36.125,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 270,
+      "views": 271,
       "alcance": null,
-      "tempo_medio_ms": 4710,
+      "tempo_medio_ms": 4696,
       "interacoes": 0
     },
     {
@@ -1437,9 +1489,9 @@
       "segundos": 37.416,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 248,
+      "views": 249,
       "alcance": null,
-      "tempo_medio_ms": 8128,
+      "tempo_medio_ms": 8120,
       "interacoes": 0
     },
     {
@@ -1489,9 +1541,9 @@
       "segundos": 40.791,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 4,
+      "views": 5,
       "alcance": null,
-      "tempo_medio_ms": 8673,
+      "tempo_medio_ms": 6595,
       "interacoes": 0
     },
     {
@@ -1502,9 +1554,9 @@
       "segundos": 40.5,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 723,
+      "views": 729,
       "alcance": null,
-      "tempo_medio_ms": 9172,
+      "tempo_medio_ms": 9236,
       "interacoes": 1
     },
     {
@@ -1606,9 +1658,9 @@
       "segundos": 39.166,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 257,
+      "views": 260,
       "alcance": null,
-      "tempo_medio_ms": 3645,
+      "tempo_medio_ms": 3951,
       "interacoes": 0
     },
     {
@@ -1723,9 +1775,9 @@
       "segundos": 43.333,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 262,
+      "views": 263,
       "alcance": null,
-      "tempo_medio_ms": 6680,
+      "tempo_medio_ms": 6654,
       "interacoes": 0
     },
     {
@@ -2152,9 +2204,9 @@
       "segundos": 39.208,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 239,
+      "views": 240,
       "alcance": null,
-      "tempo_medio_ms": 6188,
+      "tempo_medio_ms": 6203,
       "interacoes": 0
     },
     {
@@ -3530,9 +3582,9 @@
       "segundos": 39.625,
       "curtidas": 6,
       "comentarios": 0,
-      "views": 349,
+      "views": 350,
       "alcance": null,
-      "tempo_medio_ms": 7538,
+      "tempo_medio_ms": 7516,
       "interacoes": 0
     },
     {
@@ -3541,11 +3593,11 @@
       "titulo": "Na madrugada de terça pra quarta, dia dezessete, tem chuva de meteoros. São as Leônidas: pedaços de um cometa ",
       "link": "https://www.facebook.com/reel/1130067386542232/",
       "segundos": 33.51,
-      "curtidas": 32,
+      "curtidas": 33,
       "comentarios": 0,
-      "views": 2075,
+      "views": 2076,
       "alcance": null,
-      "tempo_medio_ms": 9000,
+      "tempo_medio_ms": 8999,
       "interacoes": 0
     },
     {
@@ -3884,58 +3936,6 @@
       "views": 230,
       "alcance": null,
       "tempo_medio_ms": 2522,
-      "interacoes": 0
-    },
-    {
-      "id": "1511969167437094",
-      "quando": "2026-11-02T21:10:57+0000",
-      "titulo": "Toda estrela que você vê hoje à noite é uma foto de muito tempo atrás. ✨",
-      "link": "https://www.facebook.com/reel/1511969167437094/",
-      "segundos": 35.17,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 3,
-      "alcance": null,
-      "tempo_medio_ms": 2965,
-      "interacoes": 0
-    },
-    {
-      "id": "981976888294072",
-      "quando": "2026-11-02T17:11:18+0000",
-      "titulo": "Por que um planeta anão teria formato de ovo? 🥚",
-      "link": "https://www.facebook.com/reel/981976888294072/",
-      "segundos": 35.416,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 5,
-      "alcance": null,
-      "tempo_medio_ms": 20370,
-      "interacoes": 0
-    },
-    {
-      "id": "2906806109696819",
-      "quando": "2026-11-02T11:11:42+0000",
-      "titulo": "A NASA terminou o guarda-sol do telescópio que vai procurar asteroides perigosos pra Terra. ☀️",
-      "link": "https://www.facebook.com/reel/2906806109696819/",
-      "segundos": 45.933,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 3,
-      "alcance": null,
-      "tempo_medio_ms": 13270,
-      "interacoes": 0
-    },
-    {
-      "id": "1645688226950270",
-      "quando": "2026-11-01T21:11:56+0000",
-      "titulo": "Só quem mora no hemisfério sul consegue ver essas duas galáxias a olho nu. 🌌",
-      "link": "https://www.facebook.com/reel/1645688226950270/",
-      "segundos": 33.5,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 3,
-      "alcance": null,
-      "tempo_medio_ms": 13127,
       "interacoes": 0
     }
   ],
