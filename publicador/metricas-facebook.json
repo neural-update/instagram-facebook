@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-13T01:19:45.319Z",
+  "gerado_em": "2026-12-14T01:05:19.516Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 201,
-    "curtidas": 201
+    "seguidores": 205,
+    "curtidas": 205
   },
   "pagina_diaria": [
     {
@@ -725,7 +725,11 @@
     },
     {
       "d": "2026-12-12",
-      "views": 1425
+      "views": 1586
+    },
+    {
+      "d": "2026-12-13",
+      "views": 7067
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1327,7 +1331,12 @@
     },
     {
       "d": "2026-12-12",
-      "valor": 0.01,
+      "valor": 0.02,
+      "moeda": "USD"
+    },
+    {
+      "d": "2026-12-13",
+      "valor": 0.12,
       "moeda": "USD"
     }
   ],
@@ -1339,16 +1348,94 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "3369432480113404",
+      "quando": "2026-12-13T21:01:30+0000",
+      "titulo": "HOJE à noite (13/12) vai chover ESTRELA CADENTE no céu do Brasil ☄️",
+      "link": "https://www.facebook.com/reel/3369432480113404/",
+      "segundos": 33.25,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 251,
+      "alcance": null,
+      "tempo_medio_ms": 7033,
+      "interacoes": 2
+    },
+    {
+      "id": "1824021505320747",
+      "quando": "2026-12-13T21:01:15+0000",
+      "titulo": "HOJE à noite (13/12) vai chover ESTRELA CADENTE no céu do Brasil ☄️",
+      "link": "https://www.facebook.com/reel/1824021505320747/",
+      "segundos": 33.25,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 297,
+      "alcance": null,
+      "tempo_medio_ms": 5384,
+      "interacoes": 0
+    },
+    {
+      "id": "1616539653851602",
+      "quando": "2026-12-13T17:02:18+0000",
+      "titulo": "A primeira foto de Marte foi pintada com GIZ DE CERA (e está emoldurada até hoje) 🖍️",
+      "link": "https://www.facebook.com/reel/1616539653851602/",
+      "segundos": 35.75,
+      "curtidas": 4,
+      "comentarios": 0,
+      "views": 244,
+      "alcance": null,
+      "tempo_medio_ms": 7961,
+      "interacoes": 0
+    },
+    {
+      "id": "1905076940507406",
+      "quando": "2026-12-13T17:02:02+0000",
+      "titulo": "A primeira foto de Marte foi pintada com GIZ DE CERA (e está emoldurada até hoje) 🖍️",
+      "link": "https://www.facebook.com/reel/1905076940507406/",
+      "segundos": 35.75,
+      "curtidas": 2,
+      "comentarios": 0,
+      "views": 207,
+      "alcance": null,
+      "tempo_medio_ms": 7229,
+      "interacoes": 0
+    },
+    {
+      "id": "1729278665587840",
+      "quando": "2026-12-13T11:01:32+0000",
+      "titulo": "A China encostou na MINI-LUA da Terra (e ela pode ser um pedaço da Lua) 🌙",
+      "link": "https://www.facebook.com/reel/1729278665587840/",
+      "segundos": 31.25,
+      "curtidas": 23,
+      "comentarios": 0,
+      "views": 4866,
+      "alcance": null,
+      "tempo_medio_ms": 14773,
+      "interacoes": 0
+    },
+    {
+      "id": "1863539034649372",
+      "quando": "2026-12-13T11:01:20+0000",
+      "titulo": "A China encostou na MINI-LUA da Terra (e ela pode ser um pedaço da Lua) 🌙",
+      "link": "https://www.facebook.com/reel/1863539034649372/",
+      "segundos": 31.25,
+      "curtidas": 5,
+      "comentarios": 0,
+      "views": 1141,
+      "alcance": null,
+      "tempo_medio_ms": 12346,
+      "interacoes": 0
+    },
+    {
       "id": "1714615160328658",
       "quando": "2026-12-12T21:01:27+0000",
       "titulo": "A água do seu copo é MAIS VELHA que o Sol (não é exagero) 💧",
       "link": "https://www.facebook.com/reel/1714615160328658/",
       "segundos": 36.75,
-      "curtidas": 1,
+      "curtidas": 2,
       "comentarios": 0,
-      "views": 138,
+      "views": 281,
       "alcance": null,
-      "tempo_medio_ms": 2964,
+      "tempo_medio_ms": 4405,
       "interacoes": 0
     },
     {
@@ -1359,9 +1446,9 @@
       "segundos": 36.75,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 263,
+      "views": 265,
       "alcance": null,
-      "tempo_medio_ms": 4088,
+      "tempo_medio_ms": 4062,
       "interacoes": 0
     },
     {
@@ -1372,9 +1459,9 @@
       "segundos": 40.875,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 261,
+      "views": 271,
       "alcance": null,
-      "tempo_medio_ms": 9695,
+      "tempo_medio_ms": 10057,
       "interacoes": 0
     },
     {
@@ -1383,11 +1470,11 @@
       "titulo": "A nave que se jogou em Saturno DE PROPÓSITO (pra salvar uma lua) 🪐",
       "link": "https://www.facebook.com/reel/1399571272103622/",
       "segundos": 40.875,
-      "curtidas": 3,
+      "curtidas": 4,
       "comentarios": 0,
-      "views": 257,
+      "views": 281,
       "alcance": null,
-      "tempo_medio_ms": 10944,
+      "tempo_medio_ms": 11331,
       "interacoes": 0
     },
     {
@@ -1398,9 +1485,9 @@
       "segundos": 40.375,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 262,
+      "views": 269,
       "alcance": null,
-      "tempo_medio_ms": 5578,
+      "tempo_medio_ms": 5543,
       "interacoes": 0
     },
     {
@@ -1411,9 +1498,9 @@
       "segundos": 40.375,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 218,
+      "views": 229,
       "alcance": null,
-      "tempo_medio_ms": 7089,
+      "tempo_medio_ms": 7370,
       "interacoes": 0
     },
     {
@@ -1424,9 +1511,9 @@
       "segundos": 35.875,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 248,
+      "views": 251,
       "alcance": null,
-      "tempo_medio_ms": 8063,
+      "tempo_medio_ms": 8204,
       "interacoes": 0
     },
     {
@@ -1437,9 +1524,9 @@
       "segundos": 35.875,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 218,
+      "views": 219,
       "alcance": null,
-      "tempo_medio_ms": 7735,
+      "tempo_medio_ms": 7700,
       "interacoes": 0
     },
     {
@@ -1450,9 +1537,9 @@
       "segundos": 42.333,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 217,
+      "views": 219,
       "alcance": null,
-      "tempo_medio_ms": 7913,
+      "tempo_medio_ms": 8037,
       "interacoes": 0
     },
     {
@@ -1463,9 +1550,9 @@
       "segundos": 40.791,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 213,
+      "views": 217,
       "alcance": null,
-      "tempo_medio_ms": 7029,
+      "tempo_medio_ms": 7090,
       "interacoes": 0
     },
     {
@@ -1476,9 +1563,9 @@
       "segundos": 36.125,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 271,
+      "views": 274,
       "alcance": null,
-      "tempo_medio_ms": 4696,
+      "tempo_medio_ms": 4722,
       "interacoes": 0
     },
     {
@@ -1762,9 +1849,9 @@
       "segundos": 42.666,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 262,
+      "views": 263,
       "alcance": null,
-      "tempo_medio_ms": 7386,
+      "tempo_medio_ms": 7418,
       "interacoes": 0
     },
     {
@@ -1814,9 +1901,9 @@
       "segundos": 43.458,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 253,
+      "views": 255,
       "alcance": null,
-      "tempo_medio_ms": 4741,
+      "tempo_medio_ms": 4739,
       "interacoes": 0
     },
     {
@@ -2204,9 +2291,9 @@
       "segundos": 39.208,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 240,
+      "views": 241,
       "alcance": null,
-      "tempo_medio_ms": 6203,
+      "tempo_medio_ms": 6179,
       "interacoes": 0
     },
     {
@@ -3647,9 +3734,9 @@
       "segundos": 40.791,
       "curtidas": 96,
       "comentarios": 0,
-      "views": 6803,
+      "views": 6805,
       "alcance": null,
-      "tempo_medio_ms": 7113,
+      "tempo_medio_ms": 7111,
       "interacoes": 1
     },
     {
@@ -3686,9 +3773,9 @@
       "segundos": 36.666,
       "curtidas": 84,
       "comentarios": 0,
-      "views": 9089,
+      "views": 9090,
       "alcance": null,
-      "tempo_medio_ms": 6587,
+      "tempo_medio_ms": 6586,
       "interacoes": 1
     },
     {
@@ -3858,84 +3945,6 @@
       "views": 270,
       "alcance": null,
       "tempo_medio_ms": 7615,
-      "interacoes": 0
-    },
-    {
-      "id": "2737252156790008",
-      "quando": "2026-11-04T21:11:22+0000",
-      "titulo": "Esta semana o céu solta bolas de fogo, e dá pra ver do Brasil. 🔥",
-      "link": "https://www.facebook.com/reel/2737252156790008/",
-      "segundos": 42.233,
-      "curtidas": 1,
-      "comentarios": 0,
-      "views": 228,
-      "alcance": null,
-      "tempo_medio_ms": 6780,
-      "interacoes": 0
-    },
-    {
-      "id": "1441547564852723",
-      "quando": "2026-11-04T17:11:23+0000",
-      "titulo": "Uma lua pode ter aurora, igual ao céu do polo? 🧲",
-      "link": "https://www.facebook.com/reel/1441547564852723/",
-      "segundos": 37.5,
-      "curtidas": 1,
-      "comentarios": 0,
-      "views": 275,
-      "alcance": null,
-      "tempo_medio_ms": 4327,
-      "interacoes": 0
-    },
-    {
-      "id": "1690769459423734",
-      "quando": "2026-11-04T11:11:23+0000",
-      "titulo": "Uma sonda da NASA passou raspando por Marte pra ganhar velocidade, rumo a um asteroide de metal. 🪙",
-      "link": "https://www.facebook.com/reel/1690769459423734/",
-      "segundos": 39.7,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 6,
-      "alcance": null,
-      "tempo_medio_ms": 107080,
-      "interacoes": 0
-    },
-    {
-      "id": "2539549616528348",
-      "quando": "2026-11-03T21:11:27+0000",
-      "titulo": "Em 2020, choveu pedra do espaço numa cidade do sertão de Pernambuco. ☄️",
-      "link": "https://www.facebook.com/reel/2539549616528348/",
-      "segundos": 41.7,
-      "curtidas": 5,
-      "comentarios": 0,
-      "views": 848,
-      "alcance": null,
-      "tempo_medio_ms": 8116,
-      "interacoes": 0
-    },
-    {
-      "id": "2413410135862425",
-      "quando": "2026-11-03T17:11:13+0000",
-      "titulo": "E se um ano durasse 11 mil anos? 🐢",
-      "link": "https://www.facebook.com/reel/2413410135862425/",
-      "segundos": 35.75,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 236,
-      "alcance": null,
-      "tempo_medio_ms": 4301,
-      "interacoes": 0
-    },
-    {
-      "id": "4626354520918040",
-      "quando": "2026-11-03T11:11:29+0000",
-      "titulo": "A NASA mudou o plano pra voltar a pisar na Lua, e agora tem dois módulos disputando quem leva os astronautas. ",
-      "link": "https://www.facebook.com/reel/4626354520918040/",
-      "segundos": 48.2,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 230,
-      "alcance": null,
-      "tempo_medio_ms": 2522,
       "interacoes": 0
     }
   ],
