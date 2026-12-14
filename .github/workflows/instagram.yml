@@ -73,6 +73,13 @@ jobs:
         with:
           node-version: '22'
 
+      # 14/12/2026 (pedido do Marcelo): Story de produto às 21h BRT, pra sempre, com a arte da época
+      # (publicador/stories-produto/calendario.json). Mantém 10 dias na fila; o passo "Guardar o estado
+      # da fila" já salva. continue-on-error: isto nunca pode travar a publicação.
+      - name: Repor Stories de produto (10 dias)
+        continue-on-error: true
+        run: node publicador/stories-produto.mjs
+
       - name: Publicar o que venceu
         env:
           IG_USER_ID: '17841478894893058'   # @neuralupdate — identificador publico, nao e segredo
