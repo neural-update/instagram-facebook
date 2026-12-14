@@ -9628,5 +9628,61 @@
     "status": "agendado",
     "origem": "carrossel/de-facebook.js",
     "comentario": "Já tinha reparado que as luas pequenas são tortas? 👇"
+  },
+  {
+    "quando": "2026-12-16T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/natal-projetor.jpg",
+    "legenda": "",
+    "slug": "story-produto-natal-projetor-2026-12-15",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-17T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/natal-lua-3d.jpg",
+    "legenda": "",
+    "slug": "story-produto-natal-lua-3d-2026-12-16",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-18T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/natal-telescopio.jpg",
+    "legenda": "",
+    "slug": "story-produto-natal-telescopio-2026-12-17",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-19T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/natal-projetor.jpg",
+    "legenda": "",
+    "slug": "story-produto-natal-projetor-2026-12-18",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-20T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/natal-lua-3d.jpg",
+    "legenda": "",
+    "slug": "story-produto-natal-lua-3d-2026-12-19",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-21T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/natal-telescopio.jpg",
+    "legenda": "",
+    "slug": "story-produto-natal-telescopio-2026-12-20",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-22T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-projetor.jpg",
+    "legenda": "",
+    "slug": "story-produto-pergunta-projetor-2026-12-21",
+    "status": "agendado"
   }
 ]
