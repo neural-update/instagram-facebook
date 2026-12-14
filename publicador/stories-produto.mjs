@@ -56,11 +56,11 @@ for (let k = 1; k <= DIAS; k++) {   // de amanhã em diante: o de hoje já foi d
   const dia = new Date(Date.UTC(hojeBrt.getUTCFullYear(), hojeBrt.getUTCMonth(), hojeBrt.getUTCDate() + k));
   const quando = new Date(dia.getTime() + 864e5).toISOString();   // 21h BRT = 00:00Z do dia seguinte
   if (Date.parse(quando) <= AGORA) continue;
-  if (fila.some(i => i.tipo === 'story' && i.quando === quando)) continue;   // horário já tem Story
+  if (fila.some(i => i.tipo === 'story' && i.quando === quando && i.status !== 'cancelado')) continue;   // horário já tem Story
   const p = plano(dia);
   if (!p) { console.log(`sem arte pra ${dia.toISOString().slice(0, 10)}`); continue; }
   const slug = `story-produto-${p.tipo}-${p.produto}-${dia.toISOString().slice(0, 10)}`;
-  if (fila.some(i => i.slug === slug)) continue;
+  if (fila.some(i => i.slug === slug && i.status !== 'cancelado')) continue;
   const item = { quando, tipo: 'story', midia: `${URL_BASE}/${p.tipo}-${p.produto}.jpg`, legenda: '', slug, status: 'agendado', origem: `stories-produto (${p.epoca})` };
   novos.push(item);
 }

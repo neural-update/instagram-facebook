@@ -2,7 +2,7 @@
   "_leia": "Calendário do Story de produto das 21h BRT (robô publicador/stories-produto.mjs, roda dentro do instagram.yml e mantém sempre 10 dias na fila). Época = intervalo MM-DD (pode virar o ano). Se a época não tem arte pronta em publicador/stories-produto/<tipo>-<produto>.jpg, o robô usa o padrão. Para criar arte nova: Instagram/stories-produtos/render-variacoes.cjs no D:. Sem preço, sem estrelas, sem nº de avaliações; #publi sempre (regra da Amazon). Nenhuma pessoa menor de 18 anos na arte.",
   "padrao": { "tipos": ["pergunta", "antes-depois"], "produtos": ["projetor", "lua-3d", "telescopio"] },
   "epocas": [
-    { "nome": "natal", "de": "12-01", "ate": "12-24", "tipos": ["natal"] },
+    { "nome": "natal", "de": "12-01", "ate": "12-20", "_por_que_20": "a arte diz \"chega antes do Natal\": depois de 20/12 isso deixa de ser verdade", "tipos": ["natal"] },
     { "nome": "ferias-de-verao", "de": "12-26", "ate": "01-31", "tipos": ["pergunta", "antes-depois"], "produtos": ["telescopio", "projetor", "telescopio", "lua-3d"], "ideia": "férias = noite livre pra olhar o céu: puxar o telescópio" },
     { "nome": "volta-as-aulas", "de": "02-01", "ate": "02-20", "tipos": ["volta-as-aulas"], "ideia": "luminária Lua na escrivaninha, globo da Lua, mapa celeste de parede" },
     { "nome": "pascoa", "de": "03-20", "ate": "04-05", "tipos": ["presente"], "ideia": "presente que não derrete: projetor e Lua 3D" },

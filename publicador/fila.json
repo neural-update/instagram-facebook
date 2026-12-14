@@ -9691,8 +9691,18 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/natal-lua-3d.jpg",
     "legenda": "",
     "slug": "story-produto-natal-lua-3d-2026-12-22",
+    "status": "cancelado",
+    "origem": "stories-produto (natal)",
+    "motivo_cancelamento": "arte de Natal promete chegar antes do Natal: nao vale depois de 20/12"
+  },
+  {
+    "quando": "2026-12-23T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-lua-3d.jpg",
+    "legenda": "",
+    "slug": "story-produto-pergunta-lua-3d-2026-12-22",
     "status": "agendado",
-    "origem": "stories-produto (natal)"
+    "origem": "stories-produto (padrao)"
   },
   {
     "quando": "2026-12-24T00:00:00.000Z",
@@ -9700,8 +9710,18 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/natal-telescopio.jpg",
     "legenda": "",
     "slug": "story-produto-natal-telescopio-2026-12-23",
+    "status": "cancelado",
+    "origem": "stories-produto (natal)",
+    "motivo_cancelamento": "arte de Natal promete chegar antes do Natal: nao vale depois de 20/12"
+  },
+  {
+    "quando": "2026-12-24T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-telescopio.jpg",
+    "legenda": "",
+    "slug": "story-produto-pergunta-telescopio-2026-12-23",
     "status": "agendado",
-    "origem": "stories-produto (natal)"
+    "origem": "stories-produto (padrao)"
   },
   {
     "quando": "2026-12-25T00:00:00.000Z",
@@ -9709,7 +9729,17 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/natal-projetor.jpg",
     "legenda": "",
     "slug": "story-produto-natal-projetor-2026-12-24",
+    "status": "cancelado",
+    "origem": "stories-produto (natal)",
+    "motivo_cancelamento": "arte de Natal promete chegar antes do Natal: nao vale depois de 20/12"
+  },
+  {
+    "quando": "2026-12-25T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/antes-depois-projetor.jpg",
+    "legenda": "",
+    "slug": "story-produto-antes-depois-projetor-2026-12-24",
     "status": "agendado",
-    "origem": "stories-produto (natal)"
+    "origem": "stories-produto (padrao)"
   }
 ]
