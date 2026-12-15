@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-14T01:05:19.516Z",
+  "gerado_em": "2026-12-15T06:48:38.265Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 205,
-    "curtidas": 205
+    "seguidores": 207,
+    "curtidas": 207
   },
   "pagina_diaria": [
     {
@@ -729,7 +729,11 @@
     },
     {
       "d": "2026-12-13",
-      "views": 7067
+      "views": 7142
+    },
+    {
+      "d": "2026-12-14",
+      "views": 2134
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1338,6 +1342,11 @@
       "d": "2026-12-13",
       "valor": 0.12,
       "moeda": "USD"
+    },
+    {
+      "d": "2026-12-14",
+      "valor": 0.03,
+      "moeda": "USD"
     }
   ],
   "ganhos_metrica": "content_monetization_earnings",
@@ -1348,6 +1357,84 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "2252670839466754",
+      "quando": "2026-12-14T21:01:24+0000",
+      "titulo": "Você está a 1.600 KM/H agora (e não sente nada) 🌎",
+      "link": "https://www.facebook.com/reel/2252670839466754/",
+      "segundos": 37.583,
+      "curtidas": 4,
+      "comentarios": 0,
+      "views": 286,
+      "alcance": null,
+      "tempo_medio_ms": 6408,
+      "interacoes": 0
+    },
+    {
+      "id": "2472514243581781",
+      "quando": "2026-12-14T21:01:13+0000",
+      "titulo": "Você está a 1.600 KM/H agora (e não sente nada) 🌎",
+      "link": "https://www.facebook.com/reel/2472514243581781/",
+      "segundos": 37.583,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 210,
+      "alcance": null,
+      "tempo_medio_ms": 6094,
+      "interacoes": 1
+    },
+    {
+      "id": "2641078403038339",
+      "quando": "2026-12-14T17:12:20+0000",
+      "titulo": "Em 1976 a NASA fotografou um ROSTO em Marte (e depois ele sumiu) 👁️",
+      "link": "https://www.facebook.com/reel/2641078403038339/",
+      "segundos": 36.291,
+      "curtidas": 2,
+      "comentarios": 0,
+      "views": 210,
+      "alcance": null,
+      "tempo_medio_ms": 10346,
+      "interacoes": 1
+    },
+    {
+      "id": "1161461446604332",
+      "quando": "2026-12-14T17:12:04+0000",
+      "titulo": "Em 1976 a NASA fotografou um ROSTO em Marte (e depois ele sumiu) 👁️",
+      "link": "https://www.facebook.com/reel/1161461446604332/",
+      "segundos": 36.291,
+      "curtidas": 8,
+      "comentarios": 0,
+      "views": 637,
+      "alcance": null,
+      "tempo_medio_ms": 13202,
+      "interacoes": 0
+    },
+    {
+      "id": "1683517606488253",
+      "quando": "2026-12-14T13:46:26+0000",
+      "titulo": "A NASA mapeou a BOLHA que protege a Terra (e achou um fio que ninguém tinha visto) 🫧",
+      "link": "https://www.facebook.com/reel/1683517606488253/",
+      "segundos": 39.583,
+      "curtidas": 8,
+      "comentarios": 0,
+      "views": 421,
+      "alcance": null,
+      "tempo_medio_ms": 11326,
+      "interacoes": 1
+    },
+    {
+      "id": "4643316095953935",
+      "quando": "2026-12-14T13:46:07+0000",
+      "titulo": "A NASA mapeou a BOLHA que protege a Terra (e achou um fio que ninguém tinha visto) 🫧",
+      "link": "https://www.facebook.com/reel/4643316095953935/",
+      "segundos": 39.583,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 241,
+      "alcance": null,
+      "tempo_medio_ms": 10138,
+      "interacoes": 0
+    },
+    {
       "id": "3369432480113404",
       "quando": "2026-12-13T21:01:30+0000",
       "titulo": "HOJE à noite (13/12) vai chover ESTRELA CADENTE no céu do Brasil ☄️",
@@ -1355,9 +1442,9 @@
       "segundos": 33.25,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 251,
+      "views": 319,
       "alcance": null,
-      "tempo_medio_ms": 7033,
+      "tempo_medio_ms": 6400,
       "interacoes": 2
     },
     {
@@ -1368,9 +1455,9 @@
       "segundos": 33.25,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 297,
+      "views": 309,
       "alcance": null,
-      "tempo_medio_ms": 5384,
+      "tempo_medio_ms": 5627,
       "interacoes": 0
     },
     {
@@ -1381,9 +1468,9 @@
       "segundos": 35.75,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 244,
+      "views": 262,
       "alcance": null,
-      "tempo_medio_ms": 7961,
+      "tempo_medio_ms": 8229,
       "interacoes": 0
     },
     {
@@ -1394,9 +1481,9 @@
       "segundos": 35.75,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 207,
+      "views": 211,
       "alcance": null,
-      "tempo_medio_ms": 7229,
+      "tempo_medio_ms": 7230,
       "interacoes": 0
     },
     {
@@ -1405,11 +1492,11 @@
       "titulo": "A China encostou na MINI-LUA da Terra (e ela pode ser um pedaço da Lua) 🌙",
       "link": "https://www.facebook.com/reel/1729278665587840/",
       "segundos": 31.25,
-      "curtidas": 23,
+      "curtidas": 24,
       "comentarios": 0,
-      "views": 4866,
+      "views": 4935,
       "alcance": null,
-      "tempo_medio_ms": 14773,
+      "tempo_medio_ms": 14728,
       "interacoes": 0
     },
     {
@@ -1420,9 +1507,9 @@
       "segundos": 31.25,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 1141,
+      "views": 1147,
       "alcance": null,
-      "tempo_medio_ms": 12346,
+      "tempo_medio_ms": 12318,
       "interacoes": 0
     },
     {
@@ -1433,9 +1520,9 @@
       "segundos": 36.75,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 281,
+      "views": 282,
       "alcance": null,
-      "tempo_medio_ms": 4405,
+      "tempo_medio_ms": 4398,
       "interacoes": 0
     },
     {
@@ -1446,9 +1533,9 @@
       "segundos": 36.75,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 265,
+      "views": 266,
       "alcance": null,
-      "tempo_medio_ms": 4062,
+      "tempo_medio_ms": 4047,
       "interacoes": 0
     },
     {
@@ -1457,11 +1544,11 @@
       "titulo": "A nave que se jogou em Saturno DE PROPÓSITO (pra salvar uma lua) 🪐",
       "link": "https://www.facebook.com/reel/1837058277248899/",
       "segundos": 40.875,
-      "curtidas": 5,
+      "curtidas": 6,
       "comentarios": 0,
-      "views": 271,
+      "views": 272,
       "alcance": null,
-      "tempo_medio_ms": 10057,
+      "tempo_medio_ms": 10076,
       "interacoes": 0
     },
     {
@@ -1472,9 +1559,9 @@
       "segundos": 40.875,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 281,
+      "views": 282,
       "alcance": null,
-      "tempo_medio_ms": 11331,
+      "tempo_medio_ms": 11291,
       "interacoes": 0
     },
     {
@@ -1485,9 +1572,9 @@
       "segundos": 40.375,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 269,
+      "views": 270,
       "alcance": null,
-      "tempo_medio_ms": 5543,
+      "tempo_medio_ms": 5561,
       "interacoes": 0
     },
     {
@@ -1498,9 +1585,9 @@
       "segundos": 40.375,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 229,
+      "views": 237,
       "alcance": null,
-      "tempo_medio_ms": 7370,
+      "tempo_medio_ms": 7237,
       "interacoes": 0
     },
     {
@@ -1511,9 +1598,9 @@
       "segundos": 35.875,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 251,
+      "views": 253,
       "alcance": null,
-      "tempo_medio_ms": 8204,
+      "tempo_medio_ms": 8215,
       "interacoes": 0
     },
     {
@@ -1537,9 +1624,9 @@
       "segundos": 42.333,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 219,
+      "views": 220,
       "alcance": null,
-      "tempo_medio_ms": 8037,
+      "tempo_medio_ms": 8003,
       "interacoes": 0
     },
     {
@@ -1550,9 +1637,9 @@
       "segundos": 40.791,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 217,
+      "views": 218,
       "alcance": null,
-      "tempo_medio_ms": 7090,
+      "tempo_medio_ms": 7121,
       "interacoes": 0
     },
     {
@@ -1589,9 +1676,9 @@
       "segundos": 41.333,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 274,
+      "views": 275,
       "alcance": null,
-      "tempo_medio_ms": 6137,
+      "tempo_medio_ms": 6116,
       "interacoes": 0
     },
     {
@@ -1641,9 +1728,9 @@
       "segundos": 40.5,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 729,
+      "views": 731,
       "alcance": null,
-      "tempo_medio_ms": 9236,
+      "tempo_medio_ms": 9214,
       "interacoes": 1
     },
     {
@@ -1771,9 +1858,9 @@
       "segundos": 41.666,
       "curtidas": 19,
       "comentarios": 0,
-      "views": 1074,
+      "views": 1076,
       "alcance": null,
-      "tempo_medio_ms": 12964,
+      "tempo_medio_ms": 12960,
       "interacoes": 0
     },
     {
@@ -2551,9 +2638,9 @@
       "segundos": 17.88,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 2,
+      "views": 3,
       "alcance": null,
-      "tempo_medio_ms": 4517,
+      "tempo_medio_ms": 3244,
       "interacoes": 0
     },
     {
@@ -3656,9 +3743,9 @@
       "segundos": 34.125,
       "curtidas": 12,
       "comentarios": 0,
-      "views": 540,
+      "views": 541,
       "alcance": null,
-      "tempo_medio_ms": 8766,
+      "tempo_medio_ms": 8748,
       "interacoes": 3
     },
     {
@@ -3732,7 +3819,7 @@
       "titulo": "Escola de Astronomia Neural Update · Sistema Solar. Um mundo gelado tirou Plutão da lista dos planetas. É Éris",
       "link": "https://www.facebook.com/reel/2185042108781347/",
       "segundos": 40.791,
-      "curtidas": 96,
+      "curtidas": 95,
       "comentarios": 0,
       "views": 6805,
       "alcance": null,
@@ -3812,9 +3899,9 @@
       "segundos": 38.5,
       "curtidas": 50,
       "comentarios": 1,
-      "views": 5603,
+      "views": 5604,
       "alcance": null,
-      "tempo_medio_ms": 5966,
+      "tempo_medio_ms": 5965,
       "interacoes": 1
     },
     {
@@ -3867,84 +3954,6 @@
       "views": 7,
       "alcance": null,
       "tempo_medio_ms": 21230,
-      "interacoes": 0
-    },
-    {
-      "id": "1629880485818542",
-      "quando": "2026-11-06T21:11:58+0000",
-      "titulo": "Amanhã de madrugada a Lua vai encostar em Vênus. 🌙",
-      "link": "https://www.facebook.com/reel/1629880485818542/",
-      "segundos": 45.1,
-      "curtidas": 2,
-      "comentarios": 0,
-      "views": 279,
-      "alcance": null,
-      "tempo_medio_ms": 8691,
-      "interacoes": 0
-    },
-    {
-      "id": "1625544305422085",
-      "quando": "2026-11-06T17:11:12+0000",
-      "titulo": "Saturno tem uma lua que parece a Estrela da Morte, a nave do Star Wars. 🌊",
-      "link": "https://www.facebook.com/reel/1625544305422085/",
-      "segundos": 39.708,
-      "curtidas": 2,
-      "comentarios": 0,
-      "views": 243,
-      "alcance": null,
-      "tempo_medio_ms": 12029,
-      "interacoes": 0
-    },
-    {
-      "id": "4703007579984993",
-      "quando": "2026-11-06T11:11:40+0000",
-      "titulo": "O telescópio que passou 22 anos caçando explosões no céu caiu ontem. 🔥",
-      "link": "https://www.facebook.com/reel/4703007579984993/",
-      "segundos": 45.78,
-      "curtidas": 3,
-      "comentarios": 0,
-      "views": 429,
-      "alcance": null,
-      "tempo_medio_ms": 6597,
-      "interacoes": 0
-    },
-    {
-      "id": "2381667752575173",
-      "quando": "2026-11-05T21:11:02+0000",
-      "titulo": "Os astronautas da Estação Espacial veem o Sol nascer 16 vezes por dia. 🌅",
-      "link": "https://www.facebook.com/reel/2381667752575173/",
-      "segundos": 31.75,
-      "curtidas": 3,
-      "comentarios": 0,
-      "views": 256,
-      "alcance": null,
-      "tempo_medio_ms": 5085,
-      "interacoes": 0
-    },
-    {
-      "id": "1110193098660227",
-      "quando": "2026-11-05T17:11:22+0000",
-      "titulo": "Além da Terra, onde mais existem rios, lagos e chuva? 🌊",
-      "link": "https://www.facebook.com/reel/1110193098660227/",
-      "segundos": 36.833,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 209,
-      "alcance": null,
-      "tempo_medio_ms": 2587,
-      "interacoes": 0
-    },
-    {
-      "id": "1708328701085623",
-      "quando": "2026-11-05T11:11:59+0000",
-      "titulo": "Dá pra ver outra galáxia inteira daqui do Brasil, e agora é a época certa. 🌌",
-      "link": "https://www.facebook.com/reel/1708328701085623/",
-      "segundos": 49.006,
-      "curtidas": 2,
-      "comentarios": 0,
-      "views": 270,
-      "alcance": null,
-      "tempo_medio_ms": 7615,
       "interacoes": 0
     }
   ],
