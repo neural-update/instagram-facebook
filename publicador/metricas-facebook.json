@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-15T06:48:38.265Z",
+  "gerado_em": "2026-12-15T12:17:44.718Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
@@ -733,7 +733,11 @@
     },
     {
       "d": "2026-12-14",
-      "views": 2134
+      "views": 2136
+    },
+    {
+      "d": "2026-12-15",
+      "views": 18
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1347,6 +1351,11 @@
       "d": "2026-12-14",
       "valor": 0.03,
       "moeda": "USD"
+    },
+    {
+      "d": "2026-12-15",
+      "valor": 0,
+      "moeda": "USD"
     }
   ],
   "ganhos_metrica": "content_monetization_earnings",
@@ -1364,9 +1373,9 @@
       "segundos": 37.583,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 286,
+      "views": 288,
       "alcance": null,
-      "tempo_medio_ms": 6408,
+      "tempo_medio_ms": 6425,
       "interacoes": 0
     },
     {
@@ -1377,9 +1386,9 @@
       "segundos": 37.583,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 210,
+      "views": 211,
       "alcance": null,
-      "tempo_medio_ms": 6094,
+      "tempo_medio_ms": 6154,
       "interacoes": 1
     },
     {
@@ -1403,9 +1412,9 @@
       "segundos": 36.291,
       "curtidas": 8,
       "comentarios": 0,
-      "views": 637,
+      "views": 645,
       "alcance": null,
-      "tempo_medio_ms": 13202,
+      "tempo_medio_ms": 13261,
       "interacoes": 0
     },
     {
@@ -1416,9 +1425,9 @@
       "segundos": 39.583,
       "curtidas": 8,
       "comentarios": 0,
-      "views": 421,
+      "views": 422,
       "alcance": null,
-      "tempo_medio_ms": 11326,
+      "tempo_medio_ms": 11300,
       "interacoes": 1
     },
     {
@@ -1442,9 +1451,9 @@
       "segundos": 33.25,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 319,
+      "views": 320,
       "alcance": null,
-      "tempo_medio_ms": 6400,
+      "tempo_medio_ms": 6379,
       "interacoes": 2
     },
     {
@@ -1494,9 +1503,9 @@
       "segundos": 31.25,
       "curtidas": 24,
       "comentarios": 0,
-      "views": 4935,
+      "views": 4940,
       "alcance": null,
-      "tempo_medio_ms": 14728,
+      "tempo_medio_ms": 14734,
       "interacoes": 0
     },
     {
@@ -3340,7 +3349,7 @@
       "segundos": 39.041,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 316,
+      "views": 317,
       "alcance": null,
       "tempo_medio_ms": 7240,
       "interacoes": 1
