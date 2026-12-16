@@ -1,12 +1,12 @@
 {
- "gerado_em": "2026-12-16T04:15:01.130Z",
+ "gerado_em": "2026-12-16T19:30:11.438Z",
  "conta": {
   "username": "neuralupdate",
   "seguidores": 1334,
-  "publicacoes": 1331
+  "publicacoes": 1339
  },
- "total_listado": 1248,
- "com_tempo_assistido": 623,
+ "total_listado": 1253,
+ "com_tempo_assistido": 625,
  "sem_insights": 0,
  "conta_insights": {
   "series": {
@@ -20,10 +20,6 @@
        "name": "follower_count",
        "period": "day",
        "values": [
-        {
-         "value": 0,
-         "end_time": "2026-11-17T08:00:00+0000"
-        },
         {
          "value": 0,
          "end_time": "2026-11-18T08:00:00+0000"
@@ -131,6 +127,10 @@
         {
          "value": 7,
          "end_time": "2026-12-14T08:00:00+0000"
+        },
+        {
+         "value": 2,
+         "end_time": "2026-12-15T08:00:00+0000"
         }
        ],
        "title": "Número de seguidores",
@@ -377,13 +377,13 @@
             "dimension_values": [
              "FOLLOWER"
             ],
-            "value": 22
+            "value": 24
            },
            {
             "dimension_values": [
              "NON_FOLLOWER"
             ],
-            "value": 10
+            "value": 11
            }
           ]
          }
@@ -681,7 +681,7 @@
        "title": "Contas alcançadas",
        "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
        "total_value": {
-        "value": 8328
+        "value": 8422
        }
       },
       {
@@ -691,7 +691,7 @@
        "title": "Visualizações",
        "description": "O número de vezes que seu conteúdo foi reproduzido ou exibido. O conteúdo inclui reels, posts e stories.",
        "total_value": {
-        "value": 13405
+        "value": 13890
        }
       },
       {
@@ -701,7 +701,7 @@
        "title": "Contas com engajamento",
        "description": "O número de contas que interagiram com seu conteúdo, inclusive em anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. As interações podem ser ações como curtir, salvar, comentar, compartilhar ou responder. Essas métricas são estimadas e estão em desenvolvimento.",
        "total_value": {
-        "value": 263
+        "value": 264
        }
       },
       {
@@ -711,7 +711,7 @@
        "title": "Interações com o conteúdo",
        "description": "O número total de interações com posts, stories, reels, vídeos e vídeos ao vivo, incluindo todas as interações em conteúdo turbinado.",
        "total_value": {
-        "value": 402
+        "value": 419
        }
       }
      ]
@@ -775,15 +775,15 @@
           "results": [
            {
             "dimension_values": [
-             "NON_FOLLOWER"
-            ],
-            "value": 24395
-           },
-           {
-            "dimension_values": [
              "FOLLOWER"
             ],
             "value": 404
+           },
+           {
+            "dimension_values": [
+             "NON_FOLLOWER"
+            ],
+            "value": 24395
            }
           ]
          }
@@ -812,15 +812,15 @@
           "results": [
            {
             "dimension_values": [
-             "NON_FOLLOWER"
-            ],
-            "value": 30185
-           },
-           {
-            "dimension_values": [
              "FOLLOWER"
             ],
             "value": 685
+           },
+           {
+            "dimension_values": [
+             "NON_FOLLOWER"
+            ],
+            "value": 30185
            }
           ]
          }
@@ -849,15 +849,15 @@
           "results": [
            {
             "dimension_values": [
-             "NON_FOLLOWER"
-            ],
-            "value": 20920
-           },
-           {
-            "dimension_values": [
              "FOLLOWER"
             ],
             "value": 654
+           },
+           {
+            "dimension_values": [
+             "NON_FOLLOWER"
+            ],
+            "value": 20920
            }
           ]
          }
@@ -886,15 +886,15 @@
           "results": [
            {
             "dimension_values": [
-             "FOLLOWER"
-            ],
-            "value": 404
-           },
-           {
-            "dimension_values": [
              "NON_FOLLOWER"
             ],
             "value": 18410
+           },
+           {
+            "dimension_values": [
+             "FOLLOWER"
+            ],
+            "value": 404
            }
           ]
          }
@@ -951,7 +951,7 @@
        "title": "Contas alcançadas",
        "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
        "total_value": {
-        "value": 8328,
+        "value": 8422,
         "breakdowns": [
          {
           "dimension_keys": [
@@ -960,15 +960,15 @@
           "results": [
            {
             "dimension_values": [
-             "FOLLOWER"
+             "NON_FOLLOWER"
             ],
-            "value": 226
+            "value": 8245
            },
            {
             "dimension_values": [
-             "NON_FOLLOWER"
+             "FOLLOWER"
             ],
-            "value": 8157
+            "value": 231
            }
           ]
          }
@@ -2725,6 +2725,64 @@
  },
  "comentarios": {
   "porMidia": {
+   "18123745384955076": [
+    {
+     "texto": "Você imaginava uma lua com tanto vulcão? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-16T18:30:57+0000",
+     "respostas": []
+    }
+   ],
+   "18053855756822038": [
+    {
+     "texto": "🪐 Chuva de metano ou pedra de gelo: o que te surpreendeu mais? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-16T17:01:08+0000",
+     "respostas": []
+    }
+   ],
+   "17974825347194410": [
+    {
+     "texto": "😂😂 contou foi ,?😂🤦",
+     "curtidas": 0,
+     "quando": "2026-12-16T16:02:40+0000",
+     "respostas": []
+    },
+    {
+     "texto": "Qual das fotos do Roman foi sua favorita? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-16T14:00:45+0000",
+     "respostas": []
+    }
+   ],
+   "18031661174946076": [
+    {
+     "texto": "📡 Você teria paciência de esperar um dia pela resposta? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-16T11:01:05+0000",
+     "respostas": []
+    }
+   ],
+   "18031438430921446": [
+    {
+     "texto": "Tô me sentindo uma organela",
+     "curtidas": 0,
+     "quando": "2026-12-16T12:05:54+0000",
+     "respostas": [
+      {
+       "texto": "Kkk, Clóvis! ☀️ E olha que o Sol é uma estrela média: tem estrela em que ele caberia milhões de vezes. Aí a gente vira o quê?",
+       "quando": "2026-12-16T12:23:51+0000",
+       "curtidas": 0
+      }
+     ]
+    },
+    {
+     "texto": "Você achou a bolinha de Vênus na foto? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-16T10:01:02+0000",
+     "respostas": []
+    }
+   ],
    "18405136522206555": [
     {
      "texto": "Você mandaria uma sonda nova pra Netuno? 👇",
@@ -7050,6 +7108,11 @@
        "texto": "@neuralupdate já sim. Estou relendo, inclusive.",
        "quando": "2026-12-03T01:35:20+0000",
        "curtidas": 0
+      },
+      {
+       "texto": "Que fã, Bruno! 📚 Relendo, você pega detalhe que passou batido.",
+       "quando": "2026-12-16T12:28:59+0000",
+       "curtidas": 0
       }
      ]
     }
@@ -7257,6 +7320,107 @@
  "nota": "ig_reels_avg_watch_time vem em milissegundos. Dividir pela duração do Reel dá a retenção média.",
  "itens": [
   {
+   "id": "18123745384955076",
+   "quando": "2026-12-16T18:30:53+0000",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/DhBQHsCDzZp/",
+   "titulo": "Esse é o lugar com mais vulcões ativos de todo o Sistema Solar. E ele é uma lua.",
+   "legenda": "Esse é o lugar com mais vulcões ativos de todo o Sistema Solar. E ele é uma lua.\n\nÉ Io, uma das luas de Júpiter, quase do tamanho da nossa Lua. Ela tem centenas de vulcões em atividade, alguns cuspindo material a centenas de quilômetros de altura. Essas cores amarelas, laranjas e brancas são principalmente enxofre, que cobre o chão inteiro.\n\nDe onde vem tanto calor? De Júpiter. A gravidade do planeta gigante aperta e solta Io o tempo todo enquanto ela dá a volta nele, como quem amassa uma bolinha na mão. Esse aperta-e-solta esquenta o interior e derrete a rocha.\n\nEssa é a cor verdadeira, do jeito que o olho veria. A foto foi feita pela sonda Galileo, da NASA, que estudou Júpiter e as luas dele de 1995 a 2003. 🌋\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/JPL/University of Arizona (sonda Galileo)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+   "curtidas_campo": 0,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
+   "views": 2,
+   "reach": 1,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "reposts": 0
+  },
+  {
+   "id": "18053855756822038",
+   "quando": "2026-12-16T17:00:52+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DhBFx39BOEo/",
+   "titulo": "A sonda que pousou numa lua de SATURNO (e achou pedras de gelo) 🪐",
+   "legenda": "A sonda que pousou numa lua de SATURNO (e achou pedras de gelo) 🪐\n\nEm 14 de janeiro de 2005, a sonda europeia Huygens, levada até Saturno pela nave Cassini, pousou em Titã, a maior lua de Saturno. É o pouso mais distante que a humanidade já fez. Titã é coberta por uma névoa laranja; a sonda desceu de paraquedas por cerca de duas horas e meia e fotografou canais parecidos com rios. No chão encontrou seixos arredondados, feitos de gelo de água, porque lá faz uns 180 graus negativos e o que chove é metano. A Huygens ainda mandou sinal do chão por cerca de 72 minutos.\n\n🔖 Salva pra contar pra alguém que já pousamos lá.\n👉 Segue pra não perder a próxima aula.\n\n📚 Fonte: ESA e NASA, missão Cassini-Huygens.\n\n#tita #saturno #astronomia #neuralupdate",
+   "curtidas_campo": 0,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 60,
+   "reach": 43,
+   "likes": 0,
+   "comments": 1,
+   "shares": 1,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 9897,
+   "ig_reels_video_view_total_time": 475065,
+   "reels_skip_rate": 63.5,
+   "reposts": 0
+  },
+  {
+   "id": "17974825347194410",
+   "quando": "2026-12-16T14:00:41+0000",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/DhAxM2amyuT/",
+   "titulo": "300 milhões de estrelas numa imagem só. Esse é o centro da nossa galáxia.",
+   "legenda": "300 milhões de estrelas numa imagem só. Esse é o centro da nossa galáxia.\n\nÉ mais uma das primeiras fotos do telescópio espacial Roman, da NASA, divulgadas no dia 7 de dezembro. Ela junta 28 fotos lado a lado e mostra o miolo da Via Láctea, a região mais lotada de estrelas da galáxia onde a gente mora.\n\nE isso é só o começo. O Roman vai voltar a essa região muitas vezes e vigiar centenas de milhões de estrelas ao mesmo tempo. Quando um planeta passa na frente de uma estrela, ou perto dela, a luz da estrela muda um pouquinho. O Roman vai caçar essas piscadas pra achar milhares de planetas.\n\nA missão científica completa começa no dia 1º de janeiro de 2027. E tudo que ele fotografar vai ser público, pra qualquer pessoa do mundo poder olhar. 🔭\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA, STScI, Caltech/IPAC (telescópio espacial Roman)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+   "curtidas_campo": 0,
+   "comentarios_campo": 2,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
+   "views": 22,
+   "reach": 10,
+   "likes": 0,
+   "comments": 2,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "reposts": 0
+  },
+  {
+   "id": "18031661174946076",
+   "quando": "2026-12-16T11:00:53+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DhAclCtJJaH/",
+   "titulo": "A Voyager 1 VOLTOU a falar com a Terra (depois de semanas em silêncio) 📡",
+   "legenda": "A Voyager 1 VOLTOU a falar com a Terra (depois de semanas em silêncio) 📡\n\nA Voyager 1, a nave mais distante da Terra, ficou cerca de três semanas sem mandar dados. Os engenheiros da NASA descobriram que um computador de bordo, o que empacota os dados antes de enviar, estava com configurações erradas. Eles reiniciaram esse computador à distância, e no dia 8 de dezembro os dados de funcionamento da nave voltaram a chegar. Cada mensagem leva quase um dia inteiro pra ir da Terra até a Voyager. Os dados de ciência ainda estão pausados enquanto a equipe confere a saúde da nave. Lançada em 1977, ela já saiu da bolha do Sol.\n\n🔖 Salva pra lembrar que ela ainda atende a Terra.\n👉 Segue pra não perder a próxima notícia do espaço.\n\n📚 Fonte: NASA/JPL, blog da missão Voyager (10/12/2026).\n\n#voyager #nasa #astronomia #neuralupdate",
+   "curtidas_campo": 3,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 208,
+   "reach": 160,
+   "likes": 3,
+   "comments": 1,
+   "shares": 0,
+   "saved": 1,
+   "total_interactions": 5,
+   "ig_reels_avg_watch_time": 12462,
+   "ig_reels_video_view_total_time": 2131085,
+   "reels_skip_rate": 62.3,
+   "reposts": 0
+  },
+  {
+   "id": "18031438430921446",
+   "quando": "2026-12-16T10:00:57+0000",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/DhAVwY4DEdz/",
+   "titulo": "Cabem cerca de 1,3 milhão de Terras dentro do Sol.",
+   "legenda": "Cabem cerca de 1,3 milhão de Terras dentro do Sol.\n\nPra comparar o tamanho: o Sol tem uns 1,4 milhão de km de largura, 109 vezes a largura da Terra. Se a Terra fosse uma ervilha, o Sol seria uma bola de mais de 1 metro.\n\nE o peso é ainda mais impressionante. O Sol sozinho tem 99,8% de toda a massa do Sistema Solar. Júpiter, a Terra e todo o resto juntos dividem os 0,2% que sobram.\n\nMesmo assim, entre as estrelas, ele é uma estrela comum, de tamanho médio. Existem estrelas tão grandes que o Sol caberia milhões de vezes dentro delas.\n\nNessa foto, aquela bolinha preta lá no alto é Vênus, um planeta quase do tamanho da Terra, passando na frente do Sol em 2012. Dá a ideia certinha da escala.\n\nE nunca olha direto pro Sol, nem por um instante. ☀️\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/SDO (Observatório de Dinâmica Solar)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+   "curtidas_campo": 1,
+   "comentarios_campo": 3,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
+   "views": 22,
+   "reach": 9,
+   "likes": 1,
+   "comments": 3,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 4,
+   "reposts": 0
+  },
+  {
    "id": "18405136522206555",
    "quando": "2026-12-15T22:30:49+0000",
    "tipo": "FEED",
@@ -7266,8 +7430,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 27,
-   "reach": 9,
+   "views": 35,
+   "reach": 14,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7285,16 +7449,16 @@
    "curtidas_campo": 2,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 29,
-   "reach": 23,
+   "views": 50,
+   "reach": 42,
    "likes": 2,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 13628,
-   "ig_reels_video_view_total_time": 327077,
-   "reels_skip_rate": 52,
+   "ig_reels_avg_watch_time": 12430,
+   "ig_reels_video_view_total_time": 534530,
+   "reels_skip_rate": 51.2,
    "reposts": 0
   },
   {
@@ -7304,16 +7468,16 @@
    "link": "https://www.instagram.com/p/Dg-rU_yGFzr/",
    "titulo": "Isso parece uma rosa. Mas são duas galáxias se puxando.",
    "legenda": "Isso parece uma rosa. Mas são duas galáxias se puxando.\n\nO nome é Arp 273, e ela fica a uns 300 milhões de anos-luz daqui. A galáxia de cima, maior, foi entortada pela gravidade da de baixo, que passou perto dela. Essa passagem esticou os braços da galáxia grande e deixou esse desenho de pétalas.\n\nOs pontos azuis nos braços são aglomerados de estrelas novas e muito quentes. O encontro apertou as nuvens de gás e fez nascer estrela em grande quantidade.\n\nA foto foi divulgada pelo telescópio Hubble em 2011, pra comemorar os 21 anos dele no espaço. E daqui a uns 4,5 bilhões de anos, a nossa Via Láctea vai passar por um encontro parecido com a galáxia de Andrômeda. 🌹\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA, ESA e Hubble Heritage Team (STScI/AURA)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
-   "curtidas_campo": 0,
+   "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 15,
-   "reach": 9,
-   "likes": 0,
+   "views": 17,
+   "reach": 11,
+   "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 1,
+   "total_interactions": 2,
    "reposts": 0
   },
   {
@@ -7326,16 +7490,16 @@
    "curtidas_campo": 2,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 137,
-   "reach": 115,
+   "views": 141,
+   "reach": 118,
    "likes": 2,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 9790,
-   "ig_reels_video_view_total_time": 1194453,
-   "reels_skip_rate": 64.8,
+   "ig_reels_avg_watch_time": 9772,
+   "ig_reels_video_view_total_time": 1231303,
+   "reels_skip_rate": 65.1,
    "reposts": 0
   },
   {
@@ -7348,8 +7512,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 14,
-   "reach": 5,
+   "views": 19,
+   "reach": 7,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7364,19 +7528,19 @@
    "link": "https://www.instagram.com/reel/Dg-Dy12MWqL/",
    "titulo": "O Webb viu um PLANETA soltar uma labareda (coisa que só estrela fazia) ⚡",
    "legenda": "O Webb viu um PLANETA soltar uma labareda (coisa que só estrela fazia) ⚡\n\nUm levantamento do telescópio James Webb no aglomerado da Nebulosa de Órion, um berçário de estrelas com 1 a 3 milhões de anos, analisou centenas de objetos menores que estrelas. Num deles, um planeta gigante recém-nascido, o Webb registrou um clarão parecido com as labaredas que as estrelas soltam. Se for mesmo uma labareda, o campo magnético desse planeta tem que ser pelo menos 10 vezes mais forte que o de Júpiter. O resultado ainda precisa ser confirmado. A Nebulosa de Órion fica logo abaixo das Três Marias e dá pra ver como uma mancha pálida num céu escuro.\n\n🔖 Salva pra lembrar que planeta também solta labareda.\n👉 Segue pra não perder a próxima notícia do espaço.\n\n📚 Fonte: estudo do telescópio James Webb no aglomerado da Nebulosa de Órion (programa GO 8155), via Astrobiology.com (10/12/2026).\n\n#jameswebb #nebulosadeorion #astronomia #neuralupdate",
-   "curtidas_campo": 3,
+   "curtidas_campo": 4,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 202,
-   "reach": 167,
-   "likes": 3,
+   "views": 253,
+   "reach": 205,
+   "likes": 4,
    "comments": 1,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 5,
-   "ig_reels_avg_watch_time": 11058,
-   "ig_reels_video_view_total_time": 1924180,
-   "reels_skip_rate": 58.6,
+   "total_interactions": 6,
+   "ig_reels_avg_watch_time": 11017,
+   "ig_reels_video_view_total_time": 2401720,
+   "reels_skip_rate": 58.4,
    "reposts": 1
   },
   {
@@ -7389,8 +7553,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 9,
-   "reach": 6,
+   "views": 13,
+   "reach": 7,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7408,8 +7572,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 20,
-   "reach": 7,
+   "views": 22,
+   "reach": 8,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7428,7 +7592,7 @@
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 34,
-   "reach": 29,
+   "reach": 30,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7468,16 +7632,16 @@
    "curtidas_campo": 20,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 959,
-   "reach": 814,
+   "views": 961,
+   "reach": 816,
    "likes": 20,
    "comments": 1,
    "shares": 0,
    "saved": 2,
    "total_interactions": 23,
-   "ig_reels_avg_watch_time": 15029,
-   "ig_reels_video_view_total_time": 12804947,
-   "reels_skip_rate": 42.8,
+   "ig_reels_avg_watch_time": 15000,
+   "ig_reels_video_view_total_time": 12810552,
+   "reels_skip_rate": 43,
    "reposts": 0
   },
   {
@@ -7510,7 +7674,7 @@
    "comentarios_campo": 3,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 1229,
-   "reach": 1036,
+   "reach": 1037,
    "likes": 34,
    "comments": 3,
    "shares": 0,
@@ -7610,16 +7774,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 162,
-   "reach": 141,
+   "views": 163,
+   "reach": 142,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 10138,
-   "ig_reels_video_view_total_time": 1510626,
-   "reels_skip_rate": 38.5,
+   "ig_reels_avg_watch_time": 10293,
+   "ig_reels_video_view_total_time": 1544014,
+   "reels_skip_rate": 38.3,
    "reposts": 0
   },
   {
@@ -7651,15 +7815,15 @@
    "curtidas_campo": 45,
    "comentarios_campo": 3,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 3792,
-   "reach": 2851,
+   "views": 3798,
+   "reach": 2855,
    "likes": 45,
    "comments": 3,
    "shares": 2,
    "saved": 0,
    "total_interactions": 51,
-   "ig_reels_avg_watch_time": 15906,
-   "ig_reels_video_view_total_time": 50884446,
+   "ig_reels_avg_watch_time": 15895,
+   "ig_reels_video_view_total_time": 50929952,
    "reels_skip_rate": 30.5,
    "reposts": 1
   },
@@ -7714,15 +7878,15 @@
    "curtidas_campo": 36,
    "comentarios_campo": 4,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1704,
-   "reach": 1300,
+   "views": 1706,
+   "reach": 1302,
    "likes": 36,
    "comments": 4,
    "shares": 0,
    "saved": 5,
    "total_interactions": 45,
-   "ig_reels_avg_watch_time": 21003,
-   "ig_reels_video_view_total_time": 28732650,
+   "ig_reels_avg_watch_time": 20979,
+   "ig_reels_video_view_total_time": 28741505,
    "reels_skip_rate": 37,
    "reposts": 0
   },
@@ -7865,16 +8029,16 @@
    "link": "https://www.instagram.com/reel/Dgw_3HGTLZl/",
    "titulo": "Saiu o maior mapa da nossa galáxia: quase 2 BILHÕES de estrelas 🌌",
    "legenda": "Saiu o maior mapa da nossa galáxia: quase 2 BILHÕES de estrelas 🌌\n\nEm 02/12, a Agência Espacial Europeia publicou o quarto pacote de dados da sonda Gaia: posição, brilho e movimento de quase dois bilhões de estrelas da Via Láctea. Tem até o primeiro mapa 3D direto da Grande Nuvem de Magalhães, aquela manchinha clara que a gente vê aqui do Hemisfério Sul. Hoje, lá pelas 22h, ela fica no céu do sul.\n\n🌌 Quer uma galáxia no teto do quarto? O link do projetor está na bio. #publi\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: ESA — \"Gaia unveils two-billion-star map of our galaxy and beyond\" (02/12/2026).\n\n(Link de afiliado: o perfil pode receber comissão pelas compras, sem custo extra pra você.)\n\n#gaia #vialactea #astronomia #neuralupdate",
-   "curtidas_campo": 9,
+   "curtidas_campo": 8,
    "comentarios_campo": 3,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 173,
    "reach": 137,
-   "likes": 9,
+   "likes": 8,
    "comments": 3,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 13,
+   "total_interactions": 12,
    "ig_reels_avg_watch_time": 10775,
    "ig_reels_video_view_total_time": 1594723,
    "reels_skip_rate": 58.1,
@@ -9878,16 +10042,16 @@
    "link": "https://www.instagram.com/reel/DgDUE6ztus9/",
    "titulo": "A NASA encostou num asteroide e o braço AFUNDOU (era uma piscina de bolinhas) ☄️",
    "legenda": "A NASA encostou num asteroide e o braço AFUNDOU (era uma piscina de bolinhas) ☄️\n\nEm 20/10/2020, a sonda OSIRIS-REx, da NASA, encostou o braço no asteroide Bennu, de uns 490 metros, pra recolher poeira. O chão não ofereceu quase nenhuma resistência: as pedras soltas espirraram como numa piscina de bolinhas. Segundo a NASA, se a sonda não tivesse ligado os motores logo em seguida pra se afastar, teria afundado no asteroide. Em 24/09/2023, a cápsula caiu no deserto de Utah com 121,6 gramas de Bennu, a maior amostra de asteroide já trazida pra Terra.\n\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA — OSIRIS-REx (toque em 20/10/2020; cápsula em Utah em 24/09/2023; 121,6 g); Lauretta et al. e Walsh et al., Science (2022), sobre a superfície de Bennu se comportar como fluido.\n\n#asteroide #astronomia #nasa #neuralupdate",
-   "curtidas_campo": 66,
+   "curtidas_campo": 65,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 2014,
    "reach": 1730,
-   "likes": 66,
+   "likes": 65,
    "comments": 1,
    "shares": 0,
    "saved": 2,
-   "total_interactions": 69,
+   "total_interactions": 68,
    "ig_reels_avg_watch_time": 18971,
    "ig_reels_video_view_total_time": 33825844,
    "reels_skip_rate": 35.2,
@@ -11408,15 +11572,15 @@
    "curtidas_campo": 26,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1213,
-   "reach": 1075,
+   "views": 1214,
+   "reach": 1076,
    "likes": 26,
    "comments": 1,
    "shares": 0,
    "saved": 4,
    "total_interactions": 31,
-   "ig_reels_avg_watch_time": 32393,
-   "ig_reels_video_view_total_time": 35470663,
+   "ig_reels_avg_watch_time": 32396,
+   "ig_reels_video_view_total_time": 35506118,
    "reels_skip_rate": 26.5,
    "reposts": 0
   },
@@ -13847,16 +14011,16 @@
    "link": "https://www.instagram.com/reel/DdzHZEZkTDb/",
    "titulo": "Nem toda galáxia é aquela espiral bonita dos pôsteres. 🌌",
    "legenda": "Nem toda galáxia é aquela espiral bonita dos pôsteres. 🌌\n\nOs astrônomos separam as galáxias em quatro formatos principais. As espirais têm braços cheios de gás e ainda fabricam estrelas novas. As elípticas parecem bolas de estrelas velhas, quase sem gás. As irregulares não têm forma definida — muitas foram bagunçadas por encontros com galáxias vizinhas. E as lenticulares ficam no meio do caminho: têm disco, mas não têm braços. A nossa Via Láctea é uma espiral barrada, com uma barra de estrelas atravessando o centro.\n\n🔖 Salva pra reconhecer cada formato na próxima foto do Hubble ou do Webb.\n📤 Manda pra quem acha que toda galáxia é igual.\n👉 Segue @neuralupdate: segunda às 14h a aula é sobre os planetas mais estranhos já achados.\n\n📚 Fonte: NASA Science — https://science.nasa.gov/universe/galaxies/types/\n\n#galaxias #vialactea #astronomia #ciencia #universo #neuralupdate",
-   "curtidas_campo": 8,
+   "curtidas_campo": 7,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 255,
    "reach": 218,
-   "likes": 8,
+   "likes": 7,
    "comments": 1,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 9,
+   "total_interactions": 8,
    "ig_reels_avg_watch_time": 9743,
    "ig_reels_video_view_total_time": 2231194,
    "reels_skip_rate": 56.7,
@@ -14146,16 +14310,16 @@
    "link": "https://www.instagram.com/p/DdrY9N8DOQ3/",
    "titulo": "Você é feito de pedaços de estrelas. Literalmente. ✨",
    "legenda": "Você é feito de pedaços de estrelas. Literalmente. ✨\n\nO hidrogênio do seu corpo veio do começo do universo. O carbono, o oxigênio e o ferro foram fabricados em estrelas que morreram antes do Sol nascer.\n\n📤 Manda pra alguém que precisa ouvir que é poeira de estrela.\n🔖 Salva pra lembrar.\n👉 Segue @neuralupdate: ciência do espaço todo dia.\n\nFonte: NASA Science\n\n#estrelas #supernova #astronomia #ciencia #neuralupdate",
-   "curtidas_campo": 3,
+   "curtidas_campo": 2,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
    "views": 72,
    "reach": 36,
-   "likes": 3,
+   "likes": 2,
    "comments": 1,
    "shares": 1,
    "saved": 1,
-   "total_interactions": 8,
+   "total_interactions": 7,
    "reposts": 2
   },
   {
@@ -14272,16 +14436,16 @@
    "link": "https://www.instagram.com/reel/Ddmq2PriMrV/",
    "titulo": "De carro até a estrela mais perto do Sol. 🚗✨",
    "legenda": "De carro até a estrela mais perto do Sol. 🚗✨\n\nSérie DE CARRO PELO ESPAÇO · parte 3.\nPróxima Centauri fica a 4,25 anos-luz, uns 40 trilhões de km.\nA 100 km/h, a viagem levaria quase 46 milhões de anos.\n\n💬 Pra onde a gente dirige na próxima? Comenta o destino 👇\n\n👉 Segue @neuralupdate: ciência do espaço todo dia.\n\n📚 Fonte: NASA Science (Alpha Centauri)\n\n#proximacentauri #estrelas #curiosidades #neuralupdate",
-   "curtidas_campo": 4,
+   "curtidas_campo": 3,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 201,
    "reach": 160,
-   "likes": 4,
+   "likes": 3,
    "comments": 1,
    "shares": 0,
    "saved": 1,
-   "total_interactions": 7,
+   "total_interactions": 6,
    "ig_reels_avg_watch_time": 16115,
    "ig_reels_video_view_total_time": 2707334,
    "reels_skip_rate": 47.6,
@@ -14294,16 +14458,16 @@
    "link": "https://www.instagram.com/reel/DdmPaRkgMDL/",
    "titulo": "A hipernova não é só uma supernova maior. ⚡",
    "legenda": "A hipernova não é só uma supernova maior. ⚡\n\nSérie A MORTE DAS ESTRELAS · episódio 3 de 6.\nEla vem de estrelas gigantes girando muito rápido, com dez vezes mais energia que uma supernova.\nDois jatos quase na velocidade da luz furam a estrela, e quando um aponta pra Terra vemos uma rajada de raios gama.\n\n💬 Você sabia que existia algo mais forte que uma supernova? Comenta aqui 👇\n\n👉 Segue @neuralupdate: episódio 4 amanhã, às 14h.\n\n📚 Fonte: NASA Science (Gamma-ray Bursts)\n\n#hipernova #raiosgama #astronomia #neuralupdate",
-   "curtidas_campo": 22,
+   "curtidas_campo": 21,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 502,
    "reach": 392,
-   "likes": 22,
+   "likes": 21,
    "comments": 1,
    "shares": 0,
    "saved": 5,
-   "total_interactions": 30,
+   "total_interactions": 29,
    "ig_reels_avg_watch_time": 19879,
    "ig_reels_video_view_total_time": 8051384,
    "reels_skip_rate": 40.8,
@@ -14316,16 +14480,16 @@
    "link": "https://www.instagram.com/p/DdmPYBXiZJ0/",
    "titulo": "Hoje à noite começa a primavera no Brasil. 🌱",
    "legenda": "Hoje à noite começa a primavera no Brasil. 🌱\n\nÉ o equinócio: o Sol fica bem em cima do equador, e o dia e a noite ficam com quase a mesma duração no planeta inteiro.\n\n🔖 Salva pra explicar pra alguém.\n📤 Manda pra quem acha que a estação muda porque a Terra chega mais perto do Sol.\n👉 Segue @neuralupdate: ciência do espaço todo dia.\n\nFonte: NASA Science\n\n#equinocio #primavera #astronomia #ciencia #neuralupdate",
-   "curtidas_campo": 1,
+   "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
    "views": 67,
    "reach": 32,
-   "likes": 1,
+   "likes": 0,
    "comments": 1,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 2,
+   "total_interactions": 1,
    "reposts": 0
   },
   {
@@ -14357,16 +14521,16 @@
    "link": "https://www.instagram.com/reel/DdkGAz7kskU/",
    "titulo": "O Sol é branco. O amarelo é culpa do ar. ☀️",
    "legenda": "O Sol é branco. O amarelo é culpa do ar. ☀️\n\nA luz do Sol tem todas as cores juntas, e do espaço ele parece branco.\nO ar espalha mais a luz azul: por isso o céu é azul.\nO que sobra e chega direto nos seus olhos puxa pro amarelo.\n\n🔖 Salva pra ganhar a próxima discussão sobre a cor do Sol.\n\n👉 Segue @neuralupdate: ciência do espaço todo dia.\n\n📚 Fonte: NASA Science (Sun; Why is the sky blue?)\n\n#sol #ceuazul #curiosidades #neuralupdate",
-   "curtidas_campo": 15,
+   "curtidas_campo": 14,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 258,
    "reach": 214,
-   "likes": 15,
+   "likes": 14,
    "comments": 1,
    "shares": 1,
    "saved": 4,
-   "total_interactions": 24,
+   "total_interactions": 23,
    "ig_reels_avg_watch_time": 12235,
    "ig_reels_video_view_total_time": 2716225,
    "reels_skip_rate": 58.4,
@@ -14464,16 +14628,16 @@
    "link": "https://www.instagram.com/reel/DdhF42TkdJa/",
    "titulo": "O Sol não vai explodir. Ele vai virar anã branca. ☀️",
    "legenda": "O Sol não vai explodir. Ele vai virar anã branca. ☀️\n\nSérie A MORTE DAS ESTRELAS · episódio 1 de 6.\nDaqui a 5 bilhões de anos o Sol incha, vira gigante vermelha e solta as camadas de fora.\nNo centro sobra uma anã branca: metade da massa do Sol no tamanho da Terra.\n\n🔔 Amanhã, às 14h: as estrelas que explodem.\n\n👉 Segue @neuralupdate pra não perder nenhum episódio.\n\n📚 Fonte: NASA Science (Stars — White Dwarfs)\n\n#sol #anabranca #estrelas #neuralupdate",
-   "curtidas_campo": 16,
+   "curtidas_campo": 15,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 390,
    "reach": 322,
-   "likes": 16,
+   "likes": 15,
    "comments": 1,
    "shares": 2,
    "saved": 2,
-   "total_interactions": 23,
+   "total_interactions": 22,
    "ig_reels_avg_watch_time": 15138,
    "ig_reels_video_view_total_time": 5162234,
    "reels_skip_rate": 48.2,
@@ -14486,16 +14650,16 @@
    "link": "https://www.instagram.com/p/DdhF19WIC1U/",
    "titulo": "O que tem dentro do Sol? ☀️",
    "legenda": "O que tem dentro do Sol? ☀️\n\nSão camadas, do núcleo de 15 milhões de graus até a coroa, que é mais quente que a própria superfície. E a energia que te ilumina hoje pode ter começado a sair lá de dentro há milhares de anos.\n\n🔖 Salva pra revisar.\n👉 Segue @neuralupdate: ciência do espaço todo dia.\n\nFonte: NASA Science (Sun)\n\n#sol #astronomia #ciencia #espaco #neuralupdate",
-   "curtidas_campo": 2,
+   "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
    "views": 78,
    "reach": 37,
-   "likes": 2,
+   "likes": 1,
    "comments": 1,
    "shares": 1,
    "saved": 1,
-   "total_interactions": 6,
+   "total_interactions": 5,
    "reposts": 1
   },
   {
@@ -14505,16 +14669,16 @@
    "link": "https://www.instagram.com/reel/Ddgcm1CgnJL/",
    "titulo": "Ninguém nunca viu uma foto da nossa galáxia. 🌌",
    "legenda": "Ninguém nunca viu uma foto da nossa galáxia. 🌌\n\nToda imagem da Via Láctea em espiral é ilustração, feita com dados de satélites como o Gaia.\nA gente está DENTRO do disco, que tem uns 100 mil anos-luz.\nE a Voyager 1, o objeto mais longe que já lançamos, não chegou nem a um dia-luz daqui.\n\n💬 Você sabia que aquela imagem era um desenho? Responde sim ou não nos comentários 👇\n\n👉 Segue @neuralupdate: ciência do espaço todo dia.\n\n📚 Fonte: NASA Science (Milky Way) e ESA Gaia\n\n#vialactea #galaxia #astronomia #neuralupdate",
-   "curtidas_campo": 50,
+   "curtidas_campo": 49,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 1069,
    "reach": 852,
-   "likes": 50,
+   "likes": 49,
    "comments": 1,
    "shares": 1,
    "saved": 0,
-   "total_interactions": 54,
+   "total_interactions": 53,
    "ig_reels_avg_watch_time": 18488,
    "ig_reels_video_view_total_time": 16177711,
    "reels_skip_rate": 36.3,
@@ -14549,16 +14713,16 @@
    "link": "https://www.instagram.com/reel/DdegXSfDVeu/",
    "titulo": "Se o universo é tão grande, cadê todo mundo? 👽",
    "legenda": "Se o universo é tão grande, cadê todo mundo? 👽\n\nAULA do curso Universo Avançado.\nA galáxia tem bilhões de anos, tempo de sobra pra alguém se espalhar, e não vemos sinal nenhum.\nAs respostas caem em três grupos: vida inteligente é rara, ela some ou se esconde, ou a gente não sabe procurar.\n\n💬 Qual dos três você acha que é? Comenta 1, 2 ou 3 👇\n\n👉 Segue @neuralupdate: ciência do espaço todo dia.\n\n📚 Fonte: SETI Institute — seti.org\n\n#paradoxodefermi #vidaextraterrestre #astronomia #neuralupdate",
-   "curtidas_campo": 4,
+   "curtidas_campo": 3,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 196,
    "reach": 161,
-   "likes": 4,
+   "likes": 3,
    "comments": 1,
    "shares": 0,
    "saved": 2,
-   "total_interactions": 7,
+   "total_interactions": 6,
    "ig_reels_avg_watch_time": 12933,
    "ig_reels_video_view_total_time": 2159851,
    "reels_skip_rate": 58.2,
@@ -14571,16 +14735,16 @@
    "link": "https://www.instagram.com/p/DdegQCwmCbF/",
    "titulo": "O objeto mais distante que a humanidade já lançou ainda está chegando a 1 dia-luz da Terra. 🛰️",
    "legenda": "O objeto mais distante que a humanidade já lançou ainda está chegando a 1 dia-luz da Terra. 🛰️\n\nA Voyager 1 foi lançada em 1977 e viaja a uns 61 mil km/h. A luz faz esse caminho em 24 horas; a sonda levou quase meio século.\n\n📤 Manda pra quem acha que dá pra visitar outra estrela.\n👉 Segue @neuralupdate: ciência do espaço todo dia.\n\nFonte: NASA / JPL\n\n#voyager #nasa #espaco #curiosidades #neuralupdate",
-   "curtidas_campo": 1,
+   "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
    "views": 34,
    "reach": 24,
-   "likes": 1,
+   "likes": 0,
    "comments": 1,
    "shares": 0,
    "saved": 1,
-   "total_interactions": 3,
+   "total_interactions": 2,
    "reposts": 0
   },
   {
@@ -15330,16 +15494,16 @@
    "link": "https://www.instagram.com/reel/DdHxR-RE96K/",
    "titulo": "Dados do Hubble e da missão Gaia deram evidência definitiva de que a jovem Via Láctea absorveu uma galáxia anã há cerca de 11,8 bilhões de a",
    "legenda": "Dados do Hubble e da missão Gaia deram evidência definitiva de que a jovem Via Láctea absorveu uma galáxia anã há cerca de 11,8 bilhões de anos, apenas 2 bilhões de anos após o Big Bang. Pesquisadores estudaram 39 aglomerados globulares no interior da galáxia e identificaram uma terceira população: mais velha que a de uma fusão posterior, mas mais jovem que os grupos nascidos na própria Via Láctea. A galáxia absorvida, batizada de Low-energy-Kraken-Heracles, tinha cerca de 500 milhões de massas solares em estrelas.\n\n🌌 Quer levar uma experiência do universo para o seu quarto? Veja o projetor astronauta que selecionamos.\n🔗 Link na bio.\n\nPublicidade: este é um link de afiliado; podemos receber comissão sem custo extra para você.\n\n#galaxia #astronomia #neuralupdate",
-   "curtidas_campo": 24,
+   "curtidas_campo": 23,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 728,
    "reach": 571,
-   "likes": 24,
+   "likes": 23,
    "comments": 1,
    "shares": 0,
    "saved": 4,
-   "total_interactions": 29,
+   "total_interactions": 28,
    "ig_reels_avg_watch_time": 16365,
    "ig_reels_video_view_total_time": 9885042,
    "reels_skip_rate": 34.7,
@@ -15462,16 +15626,16 @@
    "link": "https://www.instagram.com/reel/DdCnu9Ek-jY/",
    "titulo": "Um artigo publicado em 12 de agosto de 2026 na Nature apresenta evidência para a primeira corrente estelar de um aglomerado globular observa",
    "legenda": "Um artigo publicado em 12 de agosto de 2026 na Nature apresenta evidência para a primeira corrente estelar de um aglomerado globular observada fora da Via Láctea. A estrutura foi identificada em imagens profundas do telescópio Hubble da galáxia ultradifusa UGC 9050-Dw1. Ao modelar a forma da corrente, a equipe obteve a primeira restrição de halo baseada em uma corrente para uma galáxia ultradifusa; os modelos sugerem um halo de matéria escura massivo. Trata-se de evidência, não de uma detecção definitiva isolada.\n\n🌌 Quer levar uma experiência do universo para o seu quarto? Veja o projetor astronauta que selecionamos: https://s.shopee.com.br/7AdOqdb27u\n🔗 O link também está na bio.\n\nPublicidade: este é um link de afiliado; podemos receber comissão sem custo extra para você.\n\n#materiaescura #astronomia #neuralupdate",
-   "curtidas_campo": 2,
+   "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 111,
    "reach": 84,
-   "likes": 2,
+   "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 3,
+   "total_interactions": 2,
    "ig_reels_avg_watch_time": 14331,
    "ig_reels_video_view_total_time": 1289865,
    "reels_skip_rate": 41.4,
@@ -15484,16 +15648,16 @@
    "link": "https://www.instagram.com/reel/DdCMUlzDIMN/",
    "titulo": "AULA da escola Universo do Zero. Matéria bariônica é a matéria comum, a de átomos — a que forma estrela, planeta e você. Ela responde por ce",
    "legenda": "AULA da escola Universo do Zero. Matéria bariônica é a matéria comum, a de átomos — a que forma estrela, planeta e você. Ela responde por cerca de cinco por cento do universo, e mesmo dentro desses cinco por cento a maior parte não está em estrelas.\n\n🌌 Quer levar uma experiência do universo para o seu quarto? Veja o projetor astronauta que selecionamos: https://s.shopee.com.br/4VcdexRFg5\n🔗 O link também está na bio.\n\nPublicidade: este é um link de afiliado; podemos receber comissão sem custo extra para você.\n\n#cosmologia #astronomia #neuralupdate",
-   "curtidas_campo": 2,
+   "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 104,
    "reach": 68,
-   "likes": 2,
+   "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 3,
+   "total_interactions": 2,
    "ig_reels_avg_watch_time": 20474,
    "ig_reels_video_view_total_time": 1556072,
    "reels_skip_rate": 31.5,
@@ -15550,16 +15714,16 @@
    "link": "https://www.instagram.com/reel/Dc_nffTjGwA/",
    "titulo": "AULA da escola Universo do Zero. Um quasar é um buraco negro supermassivo se alimentando depressa demais, com o disco em brasa. Quando foram",
    "legenda": "AULA da escola Universo do Zero. Um quasar é um buraco negro supermassivo se alimentando depressa demais, com o disco em brasa. Quando foram descobertos pareciam estrelas no telescópio — mas a luz vinha de bilhões de anos-luz de distância.\n\n#quasar #astronomia #neuralupdate",
-   "curtidas_campo": 38,
+   "curtidas_campo": 37,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 1371,
    "reach": 1098,
-   "likes": 38,
+   "likes": 37,
    "comments": 1,
    "shares": 1,
    "saved": 3,
-   "total_interactions": 43,
+   "total_interactions": 42,
    "ig_reels_avg_watch_time": 16222,
    "ig_reels_video_view_total_time": 18834078,
    "reels_skip_rate": 33.1,
@@ -15682,16 +15846,16 @@
    "link": "https://www.instagram.com/reel/Dc6d6L3Avix/",
    "titulo": "AULA da escola Universo do Zero. Quase nada cai direto num buraco negro: a matéria chega girando e entra em órbita, formando um disco. O atr",
    "legenda": "AULA da escola Universo do Zero. Quase nada cai direto num buraco negro: a matéria chega girando e entra em órbita, formando um disco. O atrito entre as camadas aquece o gás a milhões de graus — e ele passa a brilhar mais que a galáxia inteira.\n\n#buraconegro #astrofísica #neuralupdate",
-   "curtidas_campo": 92,
+   "curtidas_campo": 91,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 2301,
    "reach": 1735,
-   "likes": 92,
+   "likes": 91,
    "comments": 1,
    "shares": 1,
    "saved": 6,
-   "total_interactions": 101,
+   "total_interactions": 100,
    "ig_reels_avg_watch_time": 18343,
    "ig_reels_video_view_total_time": 34302098,
    "reels_skip_rate": 25.9,
@@ -16034,16 +16198,16 @@
    "link": "https://www.instagram.com/reel/DcrckxXFY3t/",
    "titulo": "A colisão entre a Via Láctea e Andrômeda deixou de ser certeza. Um estudo publicado na Nature Astronomy, usando dados combinados dos telescó",
    "legenda": "A colisão entre a Via Láctea e Andrômeda deixou de ser certeza. Um estudo publicado na Nature Astronomy, usando dados combinados dos telescópios Hubble e Gaia, refez as contas incluindo a influência gravitacional das galáxias vizinhas do Grupo Local, como a Grande Nuvem de Magalhães. O resultado: em cerca de metade das simulações as duas galáxias passam uma pela outra sem se fundir nos próximos 10 bilhões de anos. Ao mesmo tempo, o mapeamento do halo de Andrômeda feito com o Hubble mostra que a auréola de gás dela já se estende até cerca de metade do caminho até nós e encosta na nossa.\n\n#andromeda #astronomia #neuralupdate",
-   "curtidas_campo": 51,
+   "curtidas_campo": 50,
    "comentarios_campo": 2,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 1552,
    "reach": 1168,
-   "likes": 51,
+   "likes": 50,
    "comments": 2,
    "shares": 1,
    "saved": 1,
-   "total_interactions": 55,
+   "total_interactions": 54,
    "ig_reels_avg_watch_time": 19633,
    "ig_reels_video_view_total_time": 23893453,
    "reels_skip_rate": 39.3,
@@ -16100,16 +16264,16 @@
    "link": "https://www.instagram.com/reel/Dco3uu_mafS/",
    "titulo": "A Terra vista do céu de Marte: em 2 de julho de 2026, no sol 1.907 da missão, o rover Perseverance apontou a câmera Mastcam-Z para o céu do ",
    "legenda": "A Terra vista do céu de Marte: em 2 de julho de 2026, no sol 1.907 da missão, o rover Perseverance apontou a câmera Mastcam-Z para o céu do entardecer marciano e registrou a Terra desaparecendo atrás de Fobos, a maior das duas luas de Marte. Astrônomos chamam isso de ocultação. A imagem final é a composição de sete fotos, e nosso planeta aparece como um único pixel brilhante a 314 milhões de quilômetros de distância. É a primeira vez na história que uma câmera na superfície de outro planeta registra a Terra sumindo atrás de outro corpo.\n\n#marte #astronomia #neuralupdate",
-   "curtidas_campo": 40,
+   "curtidas_campo": 39,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 1479,
    "reach": 1229,
-   "likes": 40,
+   "likes": 39,
    "comments": 1,
    "shares": 0,
    "saved": 2,
-   "total_interactions": 43,
+   "total_interactions": 42,
    "ig_reels_avg_watch_time": 17685,
    "ig_reels_video_view_total_time": 22231151,
    "reels_skip_rate": 30.2,
@@ -16188,16 +16352,16 @@
    "link": "https://www.instagram.com/reel/DcmuNvSkdTg/",
    "titulo": "Três buracos negros supermassivos na mesma galáxia: anunciado em 12 de agosto de 2026 pelo Instituto Max Planck de Física Extraterrestre, co",
    "legenda": "Três buracos negros supermassivos na mesma galáxia: anunciado em 12 de agosto de 2026 pelo Instituto Max Planck de Física Extraterrestre, com dados do telescópio James Webb. A galáxia J0148-4214 está a mais de 12,5 bilhões de anos-luz, e a vemos como era cerca de 1,2 bilhão de anos depois do Big Bang. Os três estão ativos, devorando matéria. Dois ficam perto do centro, separados por apenas 620 anos-luz, e devem se fundir em algumas centenas de milhões de anos. O terceiro está a cerca de 5.500 anos-luz do centro. É a primeira vez que três buracos negros supermassivos são detectados numa única galáxia, e sugere que fusões foram um atalho para eles crescerem tão rápido no universo jovem.\n\n#buraconegro #astronomia #neuralupdate",
-   "curtidas_campo": 50,
+   "curtidas_campo": 49,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 1615,
    "reach": 1307,
-   "likes": 50,
+   "likes": 49,
    "comments": 1,
    "shares": 4,
    "saved": 3,
-   "total_interactions": 58,
+   "total_interactions": 57,
    "ig_reels_avg_watch_time": 20528,
    "ig_reels_video_view_total_time": 27406057,
    "reels_skip_rate": 35.1,
@@ -17443,17 +17607,17 @@
    "titulo": "Einstein chamou de \"ação fantasmagórica à distância\" e passou a vida tentando provar que era erro. Você separa duas partículas emaranhadas, ",
    "legenda": "Einstein chamou de \"ação fantasmagórica à distância\" e passou a vida tentando provar que era erro. Você separa duas partículas emaranhadas, manda uma pro outro lado do planeta, e mede: no instante da medida, a outra assume o estado oposto. Sem sinal, sem espera.\n\nEm 2022 o Nobel de Física foi para quem provou que ele estava errado. A realidade não é local.\n\n📕 O ebook \"O Lado Sombrio do Universo\" — 21 fenômenos ilustrados, 7 dias de garantia. Link na bio.\n\n#emaranhamento #fisicaquantica #einstein #ciência #universo #neuralupdate",
    "curtidas_campo": 61,
-   "comentarios_campo": 7,
+   "comentarios_campo": 8,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1812,
+   "views": 1813,
    "reach": 1432,
    "likes": 61,
-   "comments": 7,
+   "comments": 8,
    "shares": 2,
    "saved": 8,
-   "total_interactions": 80,
-   "ig_reels_avg_watch_time": 24910,
-   "ig_reels_video_view_total_time": 36718383,
+   "total_interactions": 81,
+   "ig_reels_avg_watch_time": 24903,
+   "ig_reels_video_view_total_time": 36732224,
    "reels_skip_rate": 30,
    "reposts": 2
   },
