@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-16T04:25:51.915Z",
+  "gerado_em": "2026-12-16T12:03:28.966Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 207,
-    "curtidas": 207
+    "seguidores": 208,
+    "curtidas": 208
   },
   "pagina_diaria": [
     {
@@ -733,11 +733,15 @@
     },
     {
       "d": "2026-12-14",
-      "views": 2136
+      "views": 2139
     },
     {
       "d": "2026-12-15",
-      "views": 1360
+      "views": 1366
+    },
+    {
+      "d": "2026-12-16",
+      "views": 49
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1356,12 +1360,43 @@
       "d": "2026-12-15",
       "valor": 0.02,
       "moeda": null
+    },
+    {
+      "d": "2026-12-16",
+      "valor": 0,
+      "moeda": null
     }
   ],
   "ganhos_metrica": "monetization_approximate_earnings",
   "ganhos_resposta_crua": 0.001374,
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
+    {
+      "id": "1472514731695599",
+      "quando": "2026-12-16T11:01:07+0000",
+      "titulo": "A Voyager 1 VOLTOU a falar com a Terra (depois de semanas em silêncio) 📡",
+      "link": "https://www.facebook.com/reel/1472514731695599/",
+      "segundos": 40.666,
+      "curtidas": 0,
+      "comentarios": 0,
+      "views": 79,
+      "alcance": null,
+      "tempo_medio_ms": 671,
+      "interacoes": 0
+    },
+    {
+      "id": "1116145978145651",
+      "quando": "2026-12-16T11:00:57+0000",
+      "titulo": "A Voyager 1 VOLTOU a falar com a Terra (depois de semanas em silêncio) 📡",
+      "link": "https://www.facebook.com/reel/1116145978145651/",
+      "segundos": 40.666,
+      "curtidas": 2,
+      "comentarios": 0,
+      "views": 174,
+      "alcance": null,
+      "tempo_medio_ms": 4042,
+      "interacoes": 0
+    },
     {
       "id": "1691010472464526",
       "quando": "2026-12-15T21:01:31+0000",
@@ -1409,9 +1444,9 @@
       "segundos": 40.833,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 327,
+      "views": 329,
       "alcance": null,
-      "tempo_medio_ms": 3282,
+      "tempo_medio_ms": 3266,
       "interacoes": 0
     },
     {
@@ -1422,9 +1457,9 @@
       "segundos": 40.916,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 278,
+      "views": 279,
       "alcance": null,
-      "tempo_medio_ms": 10500,
+      "tempo_medio_ms": 10598,
       "interacoes": 0
     },
     {
@@ -1461,9 +1496,9 @@
       "segundos": 37.583,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 217,
+      "views": 219,
       "alcance": null,
-      "tempo_medio_ms": 6237,
+      "tempo_medio_ms": 6187,
       "interacoes": 1
     },
     {
@@ -1474,9 +1509,9 @@
       "segundos": 36.291,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 214,
+      "views": 215,
       "alcance": null,
-      "tempo_medio_ms": 10355,
+      "tempo_medio_ms": 10323,
       "interacoes": 1
     },
     {
@@ -1500,9 +1535,9 @@
       "segundos": 39.583,
       "curtidas": 8,
       "comentarios": 0,
-      "views": 425,
+      "views": 428,
       "alcance": null,
-      "tempo_medio_ms": 11309,
+      "tempo_medio_ms": 11312,
       "interacoes": 1
     },
     {
@@ -1578,9 +1613,9 @@
       "segundos": 31.25,
       "curtidas": 24,
       "comentarios": 0,
-      "views": 4949,
+      "views": 4951,
       "alcance": null,
-      "tempo_medio_ms": 14745,
+      "tempo_medio_ms": 14746,
       "interacoes": 0
     },
     {
@@ -1591,9 +1626,9 @@
       "segundos": 31.25,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 1149,
+      "views": 1150,
       "alcance": null,
-      "tempo_medio_ms": 12311,
+      "tempo_medio_ms": 12304,
       "interacoes": 0
     },
     {
@@ -1708,9 +1743,9 @@
       "segundos": 42.333,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 220,
+      "views": 223,
       "alcance": null,
-      "tempo_medio_ms": 8003,
+      "tempo_medio_ms": 7982,
       "interacoes": 0
     },
     {
@@ -1812,9 +1847,9 @@
       "segundos": 40.5,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 731,
+      "views": 732,
       "alcance": null,
-      "tempo_medio_ms": 9214,
+      "tempo_medio_ms": 9201,
       "interacoes": 1
     },
     {
@@ -3935,32 +3970,6 @@
       "alcance": null,
       "tempo_medio_ms": 6282,
       "interacoes": 0
-    },
-    {
-      "id": "1151516210667823",
-      "quando": "2026-11-10T17:11:33+0000",
-      "titulo": "Escola de Astronomia Neural Update · Sistema Solar. Plutão e a lua dele vivem se encarando, sem nunca virar a ",
-      "link": "https://www.facebook.com/reel/1151516210667823/",
-      "segundos": 36.666,
-      "curtidas": 84,
-      "comentarios": 0,
-      "views": 9094,
-      "alcance": null,
-      "tempo_medio_ms": 6600,
-      "interacoes": 1
-    },
-    {
-      "id": "1604208615073265",
-      "quando": "2026-11-10T11:11:59+0000",
-      "titulo": "Num pedaço de asteroide de quatro bilhões e meio de anos, acharam as cinco letras do DNA. A amostra veio do as",
-      "link": "https://www.facebook.com/reel/1604208615073265/",
-      "segundos": 43.6,
-      "curtidas": 29,
-      "comentarios": 0,
-      "views": 2164,
-      "alcance": null,
-      "tempo_medio_ms": 9485,
-      "interacoes": 3
     }
   ],
   "erros": []
