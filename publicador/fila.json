@@ -10103,6 +10103,23 @@
     "status": "agendado"
   },
   {
+    "quando": "2026-12-19T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/60517a34-3861-4d98-beb6-e27ac50c31d5.mp4",
+    "legenda": "O Hubble achou dois OVOS no escuro (e tem estrela nascendo dentro) 🥚\n\nA foto nova do telescópio Hubble mostra duas nuvens escuras de gás e poeira na constelação do Cisne. Os astrônomos apelidaram esse tipo de nuvem de \"ovos\". Duas estrelas gigantes ali do lado estão desmanchando tudo com a luz delas, e por isso a borda das nuvens brilha em vermelho. Os ovos resistem porque são mais densos que o resto, e lá dentro estrelas novas estão se formando. Quando a casca de poeira se desfizer, elas aparecem.\n\n🔖 Salva pra mostrar pra alguém que gosta de espaço.\n👉 Segue pra não perder a próxima notícia.\n\n📚 Fonte: ESA/Hubble, foto do mês (potm2612a).\n\n#hubble #astronomia #espaco #neuralupdate",
+    "slug": "nw-o-hubble-achou-dois-ovos-no-escuro",
+    "status": "agendado",
+    "comentario": "🥚 Dois ovos de poeira com estrelas nascendo dentro. Já tinha visto algo assim? 👇"
+  },
+  {
+    "quando": "2026-12-19T11:05:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-dia/story-noticia-2026-12-19.png",
+    "legenda": "",
+    "slug": "story-noticia-2026-12-19",
+    "status": "agendado"
+  },
+  {
     "quando": "2026-12-19T14:00:00.000Z",
     "tipo": "carrossel",
     "slug": "fb-19dez-eros-o-asteroide-onde-uma-nave-pousou",
