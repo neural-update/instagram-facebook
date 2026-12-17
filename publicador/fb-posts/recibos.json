@@ -2019,5 +2019,18 @@
       "id": "122165557599153806"
     },
     "state": "AGENDADO"
+  },
+  "24dez-de-um-natal-ao-outro": {
+    "quando": "2026-12-24T14:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122165557839153806",
+    "foto_id": "122165557839153806",
+    "readback": {
+      "created_time": "2026-12-17T12:24:11+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122165557839153806&set=p.122165557839153806&type=3",
+      "id": "122165557839153806"
+    },
+    "state": "AGENDADO"
   }
 }
