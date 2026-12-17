@@ -2045,5 +2045,18 @@
       "id": "122165557953153806"
     },
     "state": "AGENDADO"
+  },
+  "24dez-a-lua-da-noite-de-natal": {
+    "quando": "2026-12-24T22:30:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122165558067153806",
+    "foto_id": "122165558067153806",
+    "readback": {
+      "created_time": "2026-12-17T12:24:18+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122165558067153806&set=p.122165558067153806&type=3",
+      "id": "122165558067153806"
+    },
+    "state": "AGENDADO"
   }
 }
