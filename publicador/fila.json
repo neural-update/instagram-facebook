@@ -10145,6 +10145,15 @@
     "status": "agendado"
   },
   {
+    "quando": "2026-12-19T17:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/d77f6796-6879-4798-bd76-a7e7f35a11cd.mp4",
+    "legenda": "Em 1974, a Terra mandou uma CARTA pras estrelas (e ela ainda não chegou) ✉️\n\nEm 1974, uma antena gigante em Porto Rico mandou pro espaço uma mensagem de rádio feita só de zeros e uns. Arrumados numa grade, eles formam um desenho: os números de 1 a 10, o DNA, o Sistema Solar e a própria antena. A mensagem foi mirada num aglomerado de estrelas a uns 25 mil anos-luz daqui, então vai levar 25 mil anos pra chegar, e qualquer resposta levaria o mesmo tanto pra voltar.\n\n🌌 Comenta PROJETOR que eu te mando o link do projetor de galáxia no direct.\n#publi Link de afiliado: posso ganhar uma comissão se você comprar pelo link, sem custo extra pra você.\n\n👉 Segue pra não perder a próxima aula.\n\n📚 Fonte: SETI Institute (mensagem de Arecibo, 1974).\n\n#arecibo #extraterrestres #astronomia #neuralupdate",
+    "slug": "pl134-a-carta-que-a-terra-mandou-pras-estrelas",
+    "status": "agendado",
+    "comentario": "🌌 Comenta PROJETOR que eu te mando o link do projetor de galáxia no direct."
+  },
+  {
     "quando": "2026-12-19T18:30:00.000Z",
     "tipo": "carrossel",
     "slug": "fb-19dez-guia-do-ceu-fim-de-semana",
@@ -10156,6 +10165,14 @@
     "legenda": "O que dá pra ver no céu neste fim de semana, sem telescópio:\n\n🌅 Ao anoitecer, olhando pro oeste: Saturno, um ponto amarelado que não pisca. Ele se põe perto da meia-noite.\n🌙 A Lua está crescendo e fica no céu até a madrugada. A cada noite ela nasce mais tarde e mais cheia.\n🌌 Por volta das 22h30, Júpiter nasce no leste, muito brilhante. Logo depois vem Marte, avermelhado.\n✨ Antes do Sol nascer, no leste: Vênus, o ponto mais brilhante do céu depois da Lua.\n\nOs horários são pra São Paulo. No resto do Brasil mudam pouco, uns minutos pra mais ou pra menos.\n\nE segunda-feira, dia 21, às 17h50, começa o verão. 🔭\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/JPL/Space Science Institute (Saturno fotografado pela sonda Cassini)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
     "comentario": "Vai olhar pro céu no fim de semana? Conta de qual cidade 👇",
     "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-19T19:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-dia/story-aula-2026-12-19.png",
+    "legenda": "",
+    "slug": "story-aula-2026-12-19",
     "status": "agendado"
   },
   {
