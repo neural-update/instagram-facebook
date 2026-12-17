@@ -9970,6 +9970,23 @@
     "status": "agendado"
   },
   {
+    "quando": "2026-12-18T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/f312237a-f1ef-4b75-a70e-762dd6f3f165.mp4",
+    "legenda": "Um asteroide gira rápido demais e NÃO se despedaça (o telescópio achou dezenas) 🪨\n\nUm telescópio novo no Chile encontrou dezenas de asteroides que giram rápido demais. O maior deles tem cerca de 2,5 km e dá uma volta inteira a cada 4 minutos. A maioria dos asteroides é um monte de cascalho solto, que se desmancharia girando assim. Pra aguentar, esses precisam ser rocha maciça, e os pesquisadores acham que podem ser pedaços do miolo de asteroides grandes que se partiram no começo do Sistema Solar.\n\n🔖 Salva pra mostrar pra alguém que gosta de espaço.\n👉 Segue pra não perder a próxima notícia.\n\n📚 Fonte: Quanta Magazine (16/12/2026) e estudo da equipe do Observatório Vera C. Rubin (arXiv).\n\n#asteroide #astronomia #espaco #neuralupdate",
+    "slug": "nw-asteroides-que-giram-rapido-demais",
+    "status": "agendado",
+    "comentario": "🪨 Uma pedra do tamanho de um bairro dando uma volta a cada 4 minutos. Você imaginava isso? 👇"
+  },
+  {
+    "quando": "2026-12-18T11:05:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-dia/story-noticia-2026-12-18.png",
+    "legenda": "",
+    "slug": "story-noticia-2026-12-18",
+    "status": "agendado"
+  },
+  {
     "quando": "2026-12-18T14:00:00.000Z",
     "tipo": "carrossel",
     "slug": "fb-18dez-nebulosa-olho-de-gato",
@@ -9982,6 +9999,15 @@
     "comentario": "O que você enxerga nessa nebulosa? 👇",
     "origem": "carrossel/de-facebook.js",
     "status": "agendado"
+  },
+  {
+    "quando": "2026-12-18T17:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/885f7a9a-1e16-4190-b95f-e39b27af419a.mp4",
+    "legenda": "O primeiro satélite da história NÃO fazia nada (só bip) 📡\n\nEm 4 de outubro de 1957 subiu o Sputnik 1, o primeiro satélite artificial: uma bola de metal de 58 cm com quatro antenas compridas. Ele dava uma volta na Terra a cada 96 minutos e mandava um bip por rádio que qualquer radioamador conseguia ouvir. Depois de três semanas a bateria acabou e ele ficou mudo; em janeiro de 1958 caiu e queimou na atmosfera.\n\n👉 Segue pra não perder a próxima aula.\n\n📚 Fonte: NASA (NSSDC, Sputnik 1).\n\n#sputnik #satelite #astronomia #neuralupdate",
+    "slug": "pl133-o-primeiro-satelite-so-fazia-bip",
+    "status": "agendado",
+    "comentario": "📡 Se você tivesse um rádio em 1957, ia querer ouvir esse bip? 👇"
   },
   {
     "quando": "2026-12-18T18:30:00.000Z",
@@ -9998,6 +10024,23 @@
     "status": "agendado"
   },
   {
+    "quando": "2026-12-18T19:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-dia/story-aula-2026-12-18.png",
+    "legenda": "",
+    "slug": "story-aula-2026-12-18",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-18T21:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/d3e62c31-5f8f-4574-8641-60ca17654c00.mp4",
+    "legenda": "O céu da sua cidade NÃO é vazio (a luz da rua esconde milhares de estrelas) 🌌\n\nNum lugar bem escuro, dá pra ver umas três mil estrelas a olho nu de uma vez. No centro de uma cidade grande, a luz dos postes e prédios clareia o céu e sobram poucas dezenas. A Via Láctea, aquela faixa clara que corta o céu, já não aparece pra boa parte de quem mora em cidade.\n\n🌌 Comenta PROJETOR que eu te mando o link do projetor de galáxia no direct.\n#publi Link de afiliado: posso ganhar uma comissão se você comprar pelo link, sem custo extra pra você.\n\n👉 Segue pra não perder o próximo.\n\n📚 Fonte: Falchi et al., Science Advances (2016), atlas mundial do brilho do céu.\n\n#estrelas #viallactea #astronomia #neuralupdate",
+    "slug": "viral-a-cidade-esconde-as-estrelas",
+    "status": "agendado",
+    "comentario": "🌌 Comenta PROJETOR que eu te mando o link do projetor de galáxia no direct."
+  },
+  {
     "quando": "2026-12-18T22:30:00.000Z",
     "tipo": "carrossel",
     "slug": "fb-18dez-calisto-a-lua-mais-batida",
@@ -10010,6 +10053,14 @@
     "legenda": "Essa é a superfície mais cheia de crateras do Sistema Solar.\n\nÉ Calisto, uma das quatro luas grandes de Júpiter, quase do tamanho de Mercúrio. Cada pontinho claro dessa foto é uma cratera. Não sobrou quase nenhum espaço sem marca.\n\nIsso acontece porque Calisto é um mundo parado. Não tem vulcão, não tem placa se mexendo, não tem chuva. Nada apaga as pancadas, então ela guarda bilhões de anos de impactos.\n\nMesmo assim, as medições da sonda Galileo indicam que pode existir um oceano de água salgada escondido debaixo do gelo. 🧊\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/JPL/DLR (sonda Galileo)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
     "comentario": "Já tinha ouvido falar de Calisto? 👇",
     "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-18T23:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-dia/story-pergunta-2026-12-18.png",
+    "legenda": "",
+    "slug": "story-pergunta-2026-12-18",
     "status": "agendado"
   },
   {
@@ -10479,56 +10530,5 @@
     "slug": "story-produto-antes-depois-telescopio-2026-12-27",
     "status": "agendado",
     "origem": "stories-produto (ferias-de-verao)"
-  },
-  {
-    "quando": "2026-12-18T11:00:00.000Z",
-    "tipo": "reels",
-    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/f312237a-f1ef-4b75-a70e-762dd6f3f165.mp4",
-    "legenda": "Um asteroide gira rápido demais e NÃO se despedaça (o telescópio achou dezenas) 🪨\n\nUm telescópio novo no Chile encontrou dezenas de asteroides que giram rápido demais. O maior deles tem cerca de 2,5 km e dá uma volta inteira a cada 4 minutos. A maioria dos asteroides é um monte de cascalho solto, que se desmancharia girando assim. Pra aguentar, esses precisam ser rocha maciça, e os pesquisadores acham que podem ser pedaços do miolo de asteroides grandes que se partiram no começo do Sistema Solar.\n\n🔖 Salva pra mostrar pra alguém que gosta de espaço.\n👉 Segue pra não perder a próxima notícia.\n\n📚 Fonte: Quanta Magazine (16/12/2026) e estudo da equipe do Observatório Vera C. Rubin (arXiv).\n\n#asteroide #astronomia #espaco #neuralupdate",
-    "slug": "nw-asteroides-que-giram-rapido-demais",
-    "status": "agendado",
-    "comentario": "🪨 Uma pedra do tamanho de um bairro dando uma volta a cada 4 minutos. Você imaginava isso? 👇"
-  },
-  {
-    "quando": "2026-12-18T17:00:00.000Z",
-    "tipo": "reels",
-    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/885f7a9a-1e16-4190-b95f-e39b27af419a.mp4",
-    "legenda": "O primeiro satélite da história NÃO fazia nada (só bip) 📡\n\nEm 4 de outubro de 1957 subiu o Sputnik 1, o primeiro satélite artificial: uma bola de metal de 58 cm com quatro antenas compridas. Ele dava uma volta na Terra a cada 96 minutos e mandava um bip por rádio que qualquer radioamador conseguia ouvir. Depois de três semanas a bateria acabou e ele ficou mudo; em janeiro de 1958 caiu e queimou na atmosfera.\n\n👉 Segue pra não perder a próxima aula.\n\n📚 Fonte: NASA (NSSDC, Sputnik 1).\n\n#sputnik #satelite #astronomia #neuralupdate",
-    "slug": "pl133-o-primeiro-satelite-so-fazia-bip",
-    "status": "agendado",
-    "comentario": "📡 Se você tivesse um rádio em 1957, ia querer ouvir esse bip? 👇"
-  },
-  {
-    "quando": "2026-12-18T21:00:00.000Z",
-    "tipo": "reels",
-    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/d3e62c31-5f8f-4574-8641-60ca17654c00.mp4",
-    "legenda": "O céu da sua cidade NÃO é vazio (a luz da rua esconde milhares de estrelas) 🌌\n\nNum lugar bem escuro, dá pra ver umas três mil estrelas a olho nu de uma vez. No centro de uma cidade grande, a luz dos postes e prédios clareia o céu e sobram poucas dezenas. A Via Láctea, aquela faixa clara que corta o céu, já não aparece pra boa parte de quem mora em cidade.\n\n🌌 Comenta PROJETOR que eu te mando o link do projetor de galáxia no direct.\n#publi Link de afiliado: posso ganhar uma comissão se você comprar pelo link, sem custo extra pra você.\n\n👉 Segue pra não perder o próximo.\n\n📚 Fonte: Falchi et al., Science Advances (2016), atlas mundial do brilho do céu.\n\n#estrelas #viallactea #astronomia #neuralupdate",
-    "slug": "viral-a-cidade-esconde-as-estrelas",
-    "status": "agendado",
-    "comentario": "🌌 Comenta PROJETOR que eu te mando o link do projetor de galáxia no direct."
-  },
-  {
-    "quando": "2026-12-18T11:05:00.000Z",
-    "tipo": "story",
-    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-dia/story-noticia-2026-12-18.png",
-    "legenda": "",
-    "slug": "story-noticia-2026-12-18",
-    "status": "agendado"
-  },
-  {
-    "quando": "2026-12-18T19:00:00.000Z",
-    "tipo": "story",
-    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-dia/story-aula-2026-12-18.png",
-    "legenda": "",
-    "slug": "story-aula-2026-12-18",
-    "status": "agendado"
-  },
-  {
-    "quando": "2026-12-18T23:00:00.000Z",
-    "tipo": "story",
-    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-dia/story-pergunta-2026-12-18.png",
-    "legenda": "",
-    "slug": "story-pergunta-2026-12-18",
-    "status": "agendado"
   }
 ]
