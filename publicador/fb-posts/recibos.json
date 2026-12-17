@@ -1681,5 +1681,18 @@
       "id": "122165554677153806"
     },
     "state": "AGENDADO"
+  },
+  "17dez-ganimedes-a-maior-lua": {
+    "quando": "2026-12-17T22:30:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122165554725153806",
+    "foto_id": "122165554725153806",
+    "readback": {
+      "created_time": "2026-12-17T12:22:41+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122165554725153806&set=p.122165554725153806&type=3",
+      "id": "122165554725153806"
+    },
+    "state": "AGENDADO"
   }
 }
