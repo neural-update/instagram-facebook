@@ -1,147 +1,192 @@
 {
-  "em": "2026-12-12T02:55:35.356Z",
+  "em": "2026-12-17T12:24:23.375Z",
   "agendados": [
     {
-      "id": "962589380261249_122164861851153806",
-      "quando": "2026-12-16T22:30:00.000Z",
-      "inicio": "Por que a Terra é uma bola, mas essa lua de Marte "
+      "id": "962589380261249_122165558067153806",
+      "quando": "2026-12-24T22:30:00.000Z",
+      "inicio": "Olha pro leste hoje à noite: a Lua de Natal vai es"
     },
     {
-      "id": "962589380261249_122164861797153806",
-      "quando": "2026-12-16T18:30:00.000Z",
-      "inicio": "Esse é o lugar com mais vulcões ativos de todo o S"
+      "id": "962589380261249_122165557953153806",
+      "quando": "2026-12-24T18:30:00.000Z",
+      "inicio": "O céu tem uma árvore de Natal. E ela é feita de es"
     },
     {
-      "id": "962589380261249_122164861731153806",
-      "quando": "2026-12-16T14:00:00.000Z",
-      "inicio": "300 milhões de estrelas numa imagem só. Esse é o c"
+      "id": "962589380261249_122165557839153806",
+      "quando": "2026-12-24T14:00:00.000Z",
+      "inicio": "De um Natal até o outro, você vai viajar quase 1 b"
     },
     {
-      "id": "962589380261249_122164861545153806",
-      "quando": "2026-12-16T10:00:00.000Z",
-      "inicio": "Cabem cerca de 1,3 milhão de Terras dentro do Sol."
+      "id": "962589380261249_122165557599153806",
+      "quando": "2026-12-24T10:00:00.000Z",
+      "inicio": "Na véspera de Natal de 1968, três pessoas viram o "
     },
     {
-      "id": "962589380261249_122164861365153806",
-      "quando": "2026-12-15T22:30:00.000Z",
-      "inicio": "Essa lua anda na contramão. E por isso ela pode te"
+      "id": "962589380261249_122165557521153806",
+      "quando": "2026-12-23T22:30:00.000Z",
+      "inicio": "Surpresa: a Lua cheia é a pior hora pra ver as cra"
     },
     {
-      "id": "962589380261249_122164861227153806",
-      "quando": "2026-12-15T18:30:00.000Z",
-      "inicio": "Isso parece uma rosa. Mas são duas galáxias se pux"
+      "id": "962589380261249_122165557455153806",
+      "quando": "2026-12-23T18:30:00.000Z",
+      "inicio": "Hoje tem Superlua. E ela pode morar no seu quarto."
     },
     {
-      "id": "962589380261249_122164861173153806",
-      "quando": "2026-12-15T14:00:00.000Z",
-      "inicio": "De 10 a 15 milhões de estrelas numa foto só. E ess"
+      "id": "962589380261249_122165557329153806",
+      "quando": "2026-12-23T14:00:00.000Z",
+      "inicio": "Com a Lua cheia e perto, as marés ficam mais forte"
     },
     {
-      "id": "962589380261249_122164860963153806",
-      "quando": "2026-12-15T10:00:00.000Z",
-      "inicio": "Esses pontos brilhantes no meio da cratera intriga"
+      "id": "962589380261249_122165557257153806",
+      "quando": "2026-12-23T10:00:00.000Z",
+      "inicio": "Hoje à noite tem Superlua de Natal.\n\nA Lua nasce p"
     },
     {
-      "id": "962589380261249_122164860909153806",
-      "quando": "2026-12-14T22:30:00.000Z",
-      "inicio": "Olha pra cima hoje à noite: Saturno está lá, bem a"
+      "id": "962589380261249_122165557191153806",
+      "quando": "2026-12-22T22:30:00.000Z",
+      "inicio": "Essa galáxia está fabricando estrelas 10 vezes mai"
     },
     {
-      "id": "962589380261249_122164860843153806",
-      "quando": "2026-12-14T18:30:00.000Z",
-      "inicio": "Se o Universo tem bilhões de bilhões de estrelas, "
+      "id": "962589380261249_122165556981153806",
+      "quando": "2026-12-22T18:30:00.000Z",
+      "inicio": "A Estrela Polar não aparece no céu da maior parte "
     },
     {
-      "id": "962589380261249_122164860681153806",
-      "quando": "2026-12-14T14:00:00.000Z",
-      "inicio": "Essa é a Nebulosa de Órion vista pelo telescópio n"
+      "id": "962589380261249_122165556741153806",
+      "quando": "2026-12-22T14:00:00.000Z",
+      "inicio": "A superlua é mesmo maior? É, mas menos do que pare"
     },
     {
-      "id": "962589380261249_122164860615153806",
-      "quando": "2026-12-14T10:00:00.000Z",
-      "inicio": "Esse buraco no deserto foi feito por uma pedra que"
+      "id": "962589380261249_122165556681153806",
+      "quando": "2026-12-22T10:00:00.000Z",
+      "inicio": "Amanhã tem Superlua de Natal: a Lua cheia mais per"
     },
     {
-      "id": "962589380261249_122164860567153806",
-      "quando": "2026-12-13T22:30:00.000Z",
-      "inicio": "Hoje à noite tem chuva de meteoros. E ela vem de u"
+      "id": "962589380261249_122165556531153806",
+      "quando": "2026-12-21T22:30:00.000Z",
+      "inicio": "Essa vista parece de um avião sobrevoando montanha"
     },
     {
-      "id": "962589380261249_122164860519153806",
-      "quando": "2026-12-13T18:30:00.000Z",
-      "inicio": "Essa lua de Saturno espirra água pro espaço.\n\nÉ En"
+      "id": "962589380261249_122165556465153806",
+      "quando": "2026-12-21T18:30:00.000Z",
+      "inicio": "Enquanto o Brasil tem o dia mais longo do ano, o P"
     },
     {
-      "id": "962589380261249_122164860393153806",
-      "quando": "2026-12-13T14:00:00.000Z",
-      "inicio": "Essa foto tem mais de 1 bilhão de pixels. É uma da"
+      "id": "962589380261249_122165556393153806",
+      "quando": "2026-12-21T14:00:00.000Z",
+      "inicio": "Netuno tem os ventos mais rápidos do Sistema Solar"
     },
     {
-      "id": "962589380261249_122164860345153806",
-      "quando": "2026-12-13T10:00:00.000Z",
-      "inicio": "Esse robô tirou uma selfie em Marte. E ninguém seg"
+      "id": "962589380261249_122165556207153806",
+      "quando": "2026-12-21T10:00:00.000Z",
+      "inicio": "Hoje é o dia mais longo do ano no Brasil.\n\nÀs 17h5"
+    },
+    {
+      "id": "962589380261249_122165556081153806",
+      "quando": "2026-12-20T22:30:00.000Z",
+      "inicio": "Essa galáxia parece um girassol visto de perto.\n\nÉ"
+    },
+    {
+      "id": "962589380261249_122165555979153806",
+      "quando": "2026-12-20T18:30:00.000Z",
+      "inicio": "O mesmo quarto. Outra noite.\n\nAntes: teto branco, "
+    },
+    {
+      "id": "962589380261249_122165555913153806",
+      "quando": "2026-12-20T14:00:00.000Z",
+      "inicio": "Amanhã, segunda-feira, às 17h50 (horário de Brasíl"
+    },
+    {
+      "id": "962589380261249_122165555787153806",
+      "quando": "2026-12-20T10:00:00.000Z",
+      "inicio": "Ninguém daqui da Terra consegue ver Júpiter desse "
+    },
+    {
+      "id": "962589380261249_122165555733153806",
+      "quando": "2026-12-19T22:30:00.000Z",
+      "inicio": "O que um telescópio pequeno, de 70 mm, mostra de v"
+    },
+    {
+      "id": "962589380261249_122165555523153806",
+      "quando": "2026-12-19T18:30:00.000Z",
+      "inicio": "O que dá pra ver no céu neste fim de semana, sem t"
+    },
+    {
+      "id": "962589380261249_122165555469153806",
+      "quando": "2026-12-19T14:00:00.000Z",
+      "inicio": "Uma nave pousou nesse asteroide sem ter sido feita"
+    },
+    {
+      "id": "962589380261249_122165555145153806",
+      "quando": "2026-12-19T10:00:00.000Z",
+      "inicio": "Essa lua de Urano parece costurada com pedaços de "
+    },
+    {
+      "id": "962589380261249_122165555085153806",
+      "quando": "2026-12-18T22:30:00.000Z",
+      "inicio": "Essa é a superfície mais cheia de crateras do Sist"
     }
   ],
   "ultimos_publicados": [
     {
-      "id": "962589380261249_122164815327153806",
-      "quando": "2026-12-11T21:02:48+0000",
-      "inicio": "Essa nuvem pesa o mesmo que 100 ELEFANTES (e não c"
+      "id": "962589380261249_122165548845153806",
+      "quando": "2026-12-17T11:01:36+0000",
+      "inicio": "Acharam dois buracos negros GIGANTES quase colados"
     },
     {
-      "id": "962589380261249_122164815303153806",
-      "quando": "2026-12-11T21:02:17+0000",
-      "inicio": "Essa nuvem pesa o mesmo que 100 ELEFANTES (e não c"
+      "id": "962589380261249_122165548779153806",
+      "quando": "2026-12-17T11:01:01+0000",
+      "inicio": "Acharam dois buracos negros GIGANTES quase colados"
     },
     {
-      "id": "962589380261249_122164794849153806",
-      "quando": "2026-12-11T17:01:57+0000",
-      "inicio": "A nave que viveu 25 anos em Marte (sem marcador de"
+      "id": "962589380261249_122164861851153806",
+      "quando": "2026-12-16T22:30:01+0000",
+      "inicio": "Por que a Terra é uma bola, mas essa lua de Marte "
     },
     {
-      "id": "962589380261249_122164760763153806",
-      "quando": "2026-12-11T11:01:40+0000",
-      "inicio": "As primeiras fotos do telescópio Roman saíram (e n"
+      "id": "962589380261249_122165480925153806",
+      "quando": "2026-12-16T21:01:47+0000",
+      "inicio": "(17/12) a Lua fica COLADA em Saturno (olhe pro nor"
     },
     {
-      "id": "962589380261249_122164684455153806",
-      "quando": "2026-12-10T21:01:46+0000",
-      "inicio": "Em São Paulo, a sua SOMBRA some ao meio-dia (e não"
+      "id": "962589380261249_122165480895153806",
+      "quando": "2026-12-16T21:01:18+0000",
+      "inicio": "(17/12) a Lua fica COLADA em Saturno (olhe pro nor"
     },
     {
-      "id": "962589380261249_122164664289153806",
-      "quando": "2026-12-10T17:02:26+0000",
-      "inicio": "As fotos de Plutão levaram MAIS DE UM ANO pra cheg"
+      "id": "962589380261249_122164861797153806",
+      "quando": "2026-12-16T18:30:00+0000",
+      "inicio": "Esse é o lugar com mais vulcões ativos de todo o S"
     },
     {
-      "id": "962589380261249_122164617867153806",
-      "quando": "2026-12-10T11:02:10+0000",
-      "inicio": "Saiu o maior mapa da nossa galáxia: quase 2 BILHÕE"
+      "id": "962589380261249_122165457549153806",
+      "quando": "2026-12-16T17:01:42+0000",
+      "inicio": "A sonda que pousou numa lua de SATURNO (e achou pe"
     },
     {
-      "id": "962589380261249_122164528287153806",
-      "quando": "2026-12-09T21:01:52+0000",
-      "inicio": "O topo do mundo NÃO é o Everest (é uma montanha aq"
+      "id": "962589380261249_122165457495153806",
+      "quando": "2026-12-16T17:01:08+0000",
+      "inicio": "A sonda que pousou numa lua de SATURNO (e achou pe"
     },
     {
-      "id": "962589380261249_122164508427153806",
-      "quando": "2026-12-09T17:02:48+0000",
-      "inicio": "O Hubble foi lançado MÍOPE (e ganhou óculos no esp"
+      "id": "962589380261249_122164861731153806",
+      "quando": "2026-12-16T14:00:01+0000",
+      "inicio": "300 milhões de estrelas numa imagem só. Esse é o c"
     },
     {
-      "id": "962589380261249_122164470063153806",
-      "quando": "2026-12-09T11:03:04+0000",
-      "inicio": "A Amazon vai lançar mais 5 MIL satélites (e o céu "
+      "id": "962589380261249_122165425371153806",
+      "quando": "2026-12-16T11:01:42+0000",
+      "inicio": "A Voyager 1 VOLTOU a falar com a Terra (depois de "
     },
     {
-      "id": "962589380261249_122164377087153806",
-      "quando": "2026-12-08T21:02:08+0000",
-      "inicio": "O Brasil NÃO está livre de furacão (Santa Catarina"
+      "id": "962589380261249_122165425299153806",
+      "quando": "2026-12-16T11:01:05+0000",
+      "inicio": "A Voyager 1 VOLTOU a falar com a Terra (depois de "
     },
     {
-      "id": "962589380261249_122164352133153806",
-      "quando": "2026-12-08T17:02:39+0000",
-      "inicio": "Como voar em MARTE se lá quase não tem ar? 🚁\n\nEm "
+      "id": "962589380261249_122164861545153806",
+      "quando": "2026-12-16T10:00:02+0000",
+      "inicio": "Cabem cerca de 1,3 milhão de Terras dentro do Sol."
     }
   ]
 }
