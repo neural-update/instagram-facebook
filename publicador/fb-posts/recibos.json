@@ -1642,5 +1642,18 @@
       "id": "122164861851153806"
     },
     "state": "AGENDADO"
+  },
+  "17dez-mimas-a-lua-com-uma-cratera-gigante": {
+    "quando": "2026-12-17T14:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122165554569153806",
+    "foto_id": "122165554569153806",
+    "readback": {
+      "created_time": "2026-12-17T12:22:30+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122165554569153806&set=p.122165554569153806&type=3",
+      "id": "122165554569153806"
+    },
+    "state": "AGENDADO"
   }
 }
