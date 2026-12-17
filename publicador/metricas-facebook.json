@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-17T12:18:47.345Z",
+  "gerado_em": "2026-12-17T15:54:14.362Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 212,
-    "curtidas": 212
+    "seguidores": 219,
+    "curtidas": 219
   },
   "pagina_diaria": [
     {
@@ -741,11 +741,11 @@
     },
     {
       "d": "2026-12-16",
-      "views": 1399
+      "views": 1400
     },
     {
       "d": "2026-12-17",
-      "views": 356
+      "views": 1672
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1372,7 +1372,7 @@
     },
     {
       "d": "2026-12-17",
-      "valor": 0,
+      "valor": 0.02,
       "moeda": "USD"
     }
   ],
@@ -1389,12 +1389,12 @@
       "titulo": "Acharam dois buracos negros GIGANTES quase colados (um estava escondido) 🕳️",
       "link": "https://www.facebook.com/reel/1203403872155945/",
       "segundos": 40.25,
-      "curtidas": 2,
+      "curtidas": 25,
       "comentarios": 1,
-      "views": 227,
+      "views": 1560,
       "alcance": null,
-      "tempo_medio_ms": 8859,
-      "interacoes": 1
+      "tempo_medio_ms": 16740,
+      "interacoes": 2
     },
     {
       "id": "2729117150864177",
@@ -1402,12 +1402,12 @@
       "titulo": "Acharam dois buracos negros GIGANTES quase colados (um estava escondido) 🕳️",
       "link": "https://www.facebook.com/reel/2729117150864177/",
       "segundos": 40.25,
-      "curtidas": 0,
+      "curtidas": 1,
       "comentarios": 0,
-      "views": 146,
+      "views": 181,
       "alcance": null,
-      "tempo_medio_ms": 10451,
-      "interacoes": 0
+      "tempo_medio_ms": 11160,
+      "interacoes": 1
     },
     {
       "id": "2275278179719385",
@@ -1417,9 +1417,9 @@
       "segundos": 40.166,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 218,
+      "views": 219,
       "alcance": null,
-      "tempo_medio_ms": 6333,
+      "tempo_medio_ms": 6427,
       "interacoes": 0
     },
     {
@@ -1430,9 +1430,9 @@
       "segundos": 40.166,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 234,
+      "views": 235,
       "alcance": null,
-      "tempo_medio_ms": 7362,
+      "tempo_medio_ms": 7337,
       "interacoes": 0
     },
     {
@@ -1443,9 +1443,9 @@
       "segundos": 42.125,
       "curtidas": 7,
       "comentarios": 0,
-      "views": 209,
+      "views": 211,
       "alcance": null,
-      "tempo_medio_ms": 5332,
+      "tempo_medio_ms": 5313,
       "interacoes": 0
     },
     {
@@ -1456,9 +1456,9 @@
       "segundos": 42.125,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 205,
+      "views": 207,
       "alcance": null,
-      "tempo_medio_ms": 7340,
+      "tempo_medio_ms": 7505,
       "interacoes": 0
     },
     {
@@ -1482,9 +1482,9 @@
       "segundos": 40.666,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 276,
+      "views": 279,
       "alcance": null,
-      "tempo_medio_ms": 9615,
+      "tempo_medio_ms": 9524,
       "interacoes": 0
     },
     {
@@ -1508,9 +1508,9 @@
       "segundos": 39.916,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 36,
+      "views": 37,
       "alcance": null,
-      "tempo_medio_ms": 5586,
+      "tempo_medio_ms": 6567,
       "interacoes": 1
     },
     {
@@ -1521,9 +1521,9 @@
       "segundos": 40.833,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 215,
+      "views": 216,
       "alcance": null,
-      "tempo_medio_ms": 3906,
+      "tempo_medio_ms": 3983,
       "interacoes": 0
     },
     {
@@ -1534,9 +1534,9 @@
       "segundos": 40.833,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 331,
+      "views": 332,
       "alcance": null,
-      "tempo_medio_ms": 3248,
+      "tempo_medio_ms": 3239,
       "interacoes": 0
     },
     {
@@ -1560,9 +1560,9 @@
       "segundos": 40.916,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 260,
+      "views": 261,
       "alcance": null,
-      "tempo_medio_ms": 9260,
+      "tempo_medio_ms": 9381,
       "interacoes": 1
     },
     {
@@ -1599,9 +1599,9 @@
       "segundos": 36.291,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 215,
+      "views": 216,
       "alcance": null,
-      "tempo_medio_ms": 10323,
+      "tempo_medio_ms": 10276,
       "interacoes": 1
     },
     {
@@ -1612,9 +1612,9 @@
       "segundos": 36.291,
       "curtidas": 8,
       "comentarios": 0,
-      "views": 652,
+      "views": 654,
       "alcance": null,
-      "tempo_medio_ms": 13162,
+      "tempo_medio_ms": 13125,
       "interacoes": 0
     },
     {
@@ -1625,9 +1625,9 @@
       "segundos": 39.583,
       "curtidas": 8,
       "comentarios": 0,
-      "views": 431,
+      "views": 432,
       "alcance": null,
-      "tempo_medio_ms": 11265,
+      "tempo_medio_ms": 11238,
       "interacoes": 1
     },
     {
@@ -1690,9 +1690,9 @@
       "segundos": 35.75,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 211,
+      "views": 212,
       "alcance": null,
-      "tempo_medio_ms": 7230,
+      "tempo_medio_ms": 7209,
       "interacoes": 0
     },
     {
@@ -1937,7 +1937,7 @@
       "segundos": 40.5,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 733,
+      "views": 734,
       "alcance": null,
       "tempo_medio_ms": 9189,
       "interacoes": 1
