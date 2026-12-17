@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-16T19:31:44.780Z",
+  "gerado_em": "2026-12-17T12:18:47.345Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 208,
-    "curtidas": 208
+    "seguidores": 212,
+    "curtidas": 212
   },
   "pagina_diaria": [
     {
@@ -737,11 +737,15 @@
     },
     {
       "d": "2026-12-15",
-      "views": 1368
+      "views": 1370
     },
     {
       "d": "2026-12-16",
-      "views": 665
+      "views": 1399
+    },
+    {
+      "d": "2026-12-17",
+      "views": 356
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1363,7 +1367,12 @@
     },
     {
       "d": "2026-12-16",
-      "valor": 0.01,
+      "valor": 0.02,
+      "moeda": "USD"
+    },
+    {
+      "d": "2026-12-17",
+      "valor": 0,
       "moeda": "USD"
     }
   ],
@@ -1375,16 +1384,68 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "1203403872155945",
+      "quando": "2026-12-17T11:01:02+0000",
+      "titulo": "Acharam dois buracos negros GIGANTES quase colados (um estava escondido) 🕳️",
+      "link": "https://www.facebook.com/reel/1203403872155945/",
+      "segundos": 40.25,
+      "curtidas": 2,
+      "comentarios": 1,
+      "views": 227,
+      "alcance": null,
+      "tempo_medio_ms": 8859,
+      "interacoes": 1
+    },
+    {
+      "id": "2729117150864177",
+      "quando": "2026-12-17T11:00:53+0000",
+      "titulo": "Acharam dois buracos negros GIGANTES quase colados (um estava escondido) 🕳️",
+      "link": "https://www.facebook.com/reel/2729117150864177/",
+      "segundos": 40.25,
+      "curtidas": 0,
+      "comentarios": 0,
+      "views": 146,
+      "alcance": null,
+      "tempo_medio_ms": 10451,
+      "interacoes": 0
+    },
+    {
+      "id": "2275278179719385",
+      "quando": "2026-12-16T21:01:19+0000",
+      "titulo": "(17/12) a Lua fica COLADA em Saturno (olhe pro noroeste às 21h) 🌙🪐",
+      "link": "https://www.facebook.com/reel/2275278179719385/",
+      "segundos": 40.166,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 218,
+      "alcance": null,
+      "tempo_medio_ms": 6333,
+      "interacoes": 0
+    },
+    {
+      "id": "2292789651286647",
+      "quando": "2026-12-16T21:01:07+0000",
+      "titulo": "(17/12) a Lua fica COLADA em Saturno (olhe pro noroeste às 21h) 🌙🪐",
+      "link": "https://www.facebook.com/reel/2292789651286647/",
+      "segundos": 40.166,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 234,
+      "alcance": null,
+      "tempo_medio_ms": 7362,
+      "interacoes": 0
+    },
+    {
       "id": "1165166989492209",
       "quando": "2026-12-16T17:01:10+0000",
       "titulo": "A sonda que pousou numa lua de SATURNO (e achou pedras de gelo) 🪐",
       "link": "https://www.facebook.com/reel/1165166989492209/",
       "segundos": 42.125,
-      "curtidas": 3,
+      "curtidas": 7,
       "comentarios": 0,
-      "views": 147,
+      "views": 209,
       "alcance": null,
-      "tempo_medio_ms": 5418,
+      "tempo_medio_ms": 5332,
       "interacoes": 0
     },
     {
@@ -1395,9 +1456,9 @@
       "segundos": 42.125,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 129,
+      "views": 205,
       "alcance": null,
-      "tempo_medio_ms": 13515,
+      "tempo_medio_ms": 7340,
       "interacoes": 0
     },
     {
@@ -1408,9 +1469,9 @@
       "segundos": 40.666,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 224,
+      "views": 227,
       "alcance": null,
-      "tempo_medio_ms": 9352,
+      "tempo_medio_ms": 9286,
       "interacoes": 0
     },
     {
@@ -1419,11 +1480,11 @@
       "titulo": "A Voyager 1 VOLTOU a falar com a Terra (depois de semanas em silêncio) 📡",
       "link": "https://www.facebook.com/reel/1116145978145651/",
       "segundos": 40.666,
-      "curtidas": 3,
+      "curtidas": 4,
       "comentarios": 0,
-      "views": 248,
+      "views": 276,
       "alcance": null,
-      "tempo_medio_ms": 9267,
+      "tempo_medio_ms": 9615,
       "interacoes": 0
     },
     {
@@ -1434,9 +1495,9 @@
       "segundos": 39.916,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 189,
+      "views": 191,
       "alcance": null,
-      "tempo_medio_ms": 9331,
+      "tempo_medio_ms": 9385,
       "interacoes": 0
     },
     {
@@ -1473,9 +1534,9 @@
       "segundos": 40.833,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 330,
+      "views": 331,
       "alcance": null,
-      "tempo_medio_ms": 3257,
+      "tempo_medio_ms": 3248,
       "interacoes": 0
     },
     {
@@ -1486,9 +1547,9 @@
       "segundos": 40.916,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 284,
+      "views": 285,
       "alcance": null,
-      "tempo_medio_ms": 10818,
+      "tempo_medio_ms": 10806,
       "interacoes": 0
     },
     {
@@ -1551,9 +1612,9 @@
       "segundos": 36.291,
       "curtidas": 8,
       "comentarios": 0,
-      "views": 651,
+      "views": 652,
       "alcance": null,
-      "tempo_medio_ms": 13182,
+      "tempo_medio_ms": 13162,
       "interacoes": 0
     },
     {
@@ -1564,9 +1625,9 @@
       "segundos": 39.583,
       "curtidas": 8,
       "comentarios": 0,
-      "views": 428,
+      "views": 431,
       "alcance": null,
-      "tempo_medio_ms": 11285,
+      "tempo_medio_ms": 11265,
       "interacoes": 1
     },
     {
@@ -1642,9 +1703,9 @@
       "segundos": 31.25,
       "curtidas": 24,
       "comentarios": 0,
-      "views": 4953,
+      "views": 4954,
       "alcance": null,
-      "tempo_medio_ms": 14741,
+      "tempo_medio_ms": 14738,
       "interacoes": 0
     },
     {
@@ -1863,9 +1924,9 @@
       "segundos": 40.791,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 5,
+      "views": 6,
       "alcance": null,
-      "tempo_medio_ms": 6595,
+      "tempo_medio_ms": 5890,
       "interacoes": 0
     },
     {
@@ -2019,9 +2080,9 @@
       "segundos": 39.416,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 293,
+      "views": 294,
       "alcance": null,
-      "tempo_medio_ms": 5792,
+      "tempo_medio_ms": 5774,
       "interacoes": 1
     },
     {
@@ -2526,9 +2587,9 @@
       "segundos": 39.208,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 241,
+      "views": 242,
       "alcance": null,
-      "tempo_medio_ms": 6179,
+      "tempo_medio_ms": 6154,
       "interacoes": 0
     },
     {
@@ -2760,9 +2821,9 @@
       "segundos": 18.21,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 3,
+      "views": 5,
       "alcance": null,
-      "tempo_medio_ms": 10344,
+      "tempo_medio_ms": 14208,
       "interacoes": 0
     },
     {
@@ -3501,9 +3562,9 @@
       "segundos": 36.791,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 268,
+      "views": 269,
       "alcance": null,
-      "tempo_medio_ms": 5666,
+      "tempo_medio_ms": 5645,
       "interacoes": 0
     },
     {
@@ -3921,58 +3982,6 @@
       "alcance": null,
       "tempo_medio_ms": 8999,
       "interacoes": 0
-    },
-    {
-      "id": "1843147703497460",
-      "quando": "2026-11-12T17:10:56+0000",
-      "titulo": "Escola de Astronomia Neural Update · Sistema Solar. Esse mundo gelado tem nome de deus da Ilha de Páscoa. É Ma",
-      "link": "https://www.facebook.com/reel/1843147703497460/",
-      "segundos": 36.75,
-      "curtidas": 66,
-      "comentarios": 0,
-      "views": 5282,
-      "alcance": null,
-      "tempo_medio_ms": 6481,
-      "interacoes": 1
-    },
-    {
-      "id": "1671092501068991",
-      "quando": "2026-11-12T11:11:46+0000",
-      "titulo": "Buracos negros podem se partir em dois. Até agora, a física dizia que isso era proibido: um buraco negro nunca",
-      "link": "https://www.facebook.com/reel/1671092501068991/",
-      "segundos": 48.3,
-      "curtidas": 32,
-      "comentarios": 1,
-      "views": 2783,
-      "alcance": null,
-      "tempo_medio_ms": 6744,
-      "interacoes": 1
-    },
-    {
-      "id": "2042179853150041",
-      "quando": "2026-11-11T21:11:35+0000",
-      "titulo": "Hoje, logo depois do pôr do sol, a Lua volta pro céu, fininha. Ela vai estar só sete por cento acesa, baixinha",
-      "link": "https://www.facebook.com/reel/2042179853150041/",
-      "segundos": 44.866,
-      "curtidas": 47,
-      "comentarios": 0,
-      "views": 6167,
-      "alcance": null,
-      "tempo_medio_ms": 7647,
-      "interacoes": 0
-    },
-    {
-      "id": "2185042108781347",
-      "quando": "2026-11-11T17:10:55+0000",
-      "titulo": "Escola de Astronomia Neural Update · Sistema Solar. Um mundo gelado tirou Plutão da lista dos planetas. É Éris",
-      "link": "https://www.facebook.com/reel/2185042108781347/",
-      "segundos": 40.791,
-      "curtidas": 95,
-      "comentarios": 0,
-      "views": 6805,
-      "alcance": null,
-      "tempo_medio_ms": 7111,
-      "interacoes": 1
     }
   ],
   "erros": []
