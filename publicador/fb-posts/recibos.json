@@ -1785,5 +1785,18 @@
       "id": "122165555523153806"
     },
     "state": "AGENDADO"
+  },
+  "19dez-o-que-um-telescopio-de-70mm-mostra": {
+    "quando": "2026-12-19T22:30:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122165555733153806",
+    "foto_id": "122165555733153806",
+    "readback": {
+      "created_time": "2026-12-17T12:23:09+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122165555733153806&set=p.122165555733153806&type=3",
+      "id": "122165555733153806"
+    },
+    "state": "AGENDADO"
   }
 }
