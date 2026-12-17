@@ -1941,5 +1941,18 @@
       "id": "122165556981153806"
     },
     "state": "AGENDADO"
+  },
+  "22dez-galaxia-do-charuto": {
+    "quando": "2026-12-22T22:30:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122165557191153806",
+    "foto_id": "122165557191153806",
+    "readback": {
+      "created_time": "2026-12-17T12:23:50+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122165557191153806&set=p.122165557191153806&type=3",
+      "id": "122165557191153806"
+    },
+    "state": "AGENDADO"
   }
 }
