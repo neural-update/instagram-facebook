@@ -1655,5 +1655,18 @@
       "id": "122165554569153806"
     },
     "state": "AGENDADO"
+  },
+  "17dez-venus-a-luz-antes-do-sol": {
+    "quando": "2026-12-17T16:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122165554629153806",
+    "foto_id": "122165554629153806",
+    "readback": {
+      "created_time": "2026-12-17T12:22:34+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122165554629153806&set=p.122165554629153806&type=3",
+      "id": "122165554629153806"
+    },
+    "state": "AGENDADO"
   }
 }
