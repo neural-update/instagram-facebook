@@ -1720,5 +1720,18 @@
       "id": "122165554893153806"
     },
     "state": "AGENDADO"
+  },
+  "18dez-presente-lua-3d": {
+    "quando": "2026-12-18T18:30:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122165555025153806",
+    "foto_id": "122165555025153806",
+    "readback": {
+      "created_time": "2026-12-17T12:22:52+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122165555025153806&set=p.122165555025153806&type=3",
+      "id": "122165555025153806"
+    },
+    "state": "AGENDADO"
   }
 }
