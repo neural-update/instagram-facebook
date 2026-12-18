@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-17T15:54:14.362Z",
+  "gerado_em": "2026-12-18T13:41:32.120Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 219,
-    "curtidas": 219
+    "seguidores": 225,
+    "curtidas": 225
   },
   "pagina_diaria": [
     {
@@ -741,11 +741,15 @@
     },
     {
       "d": "2026-12-16",
-      "views": 1400
+      "views": 1404
     },
     {
       "d": "2026-12-17",
-      "views": 1672
+      "views": 5030
+    },
+    {
+      "d": "2026-12-18",
+      "views": 387
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1372,7 +1376,12 @@
     },
     {
       "d": "2026-12-17",
-      "valor": 0.02,
+      "valor": 0.09,
+      "moeda": "USD"
+    },
+    {
+      "d": "2026-12-18",
+      "valor": 0,
       "moeda": "USD"
     }
   ],
@@ -1384,16 +1393,94 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "2336522423808505",
+      "quando": "2026-12-18T11:01:27+0000",
+      "titulo": "Um asteroide gira rápido demais e NÃO se despedaça (o telescópio achou dezenas) 🪨",
+      "link": "https://www.facebook.com/reel/2336522423808505/",
+      "segundos": 38.791,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 180,
+      "alcance": null,
+      "tempo_medio_ms": 11597,
+      "interacoes": 0
+    },
+    {
+      "id": "1867255884415476",
+      "quando": "2026-12-18T11:01:14+0000",
+      "titulo": "Um asteroide gira rápido demais e NÃO se despedaça (o telescópio achou dezenas) 🪨",
+      "link": "https://www.facebook.com/reel/1867255884415476/",
+      "segundos": 38.791,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 340,
+      "alcance": null,
+      "tempo_medio_ms": 10259,
+      "interacoes": 0
+    },
+    {
+      "id": "1830660851539936",
+      "quando": "2026-12-17T21:01:21+0000",
+      "titulo": "1859, a NOITE virou manhã (e os telégrafos funcionaram sem bateria) ⚡",
+      "link": "https://www.facebook.com/reel/1830660851539936/",
+      "segundos": 41.583,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 251,
+      "alcance": null,
+      "tempo_medio_ms": 7253,
+      "interacoes": 0
+    },
+    {
+      "id": "1863425488039489",
+      "quando": "2026-12-17T21:01:11+0000",
+      "titulo": "1859, a NOITE virou manhã (e os telégrafos funcionaram sem bateria) ⚡",
+      "link": "https://www.facebook.com/reel/1863425488039489/",
+      "segundos": 41.583,
+      "curtidas": 5,
+      "comentarios": 0,
+      "views": 235,
+      "alcance": null,
+      "tempo_medio_ms": 9063,
+      "interacoes": 0
+    },
+    {
+      "id": "2004471970751420",
+      "quando": "2026-12-17T17:01:43+0000",
+      "titulo": "A primeira foto do OUTRO lado da Lua (e ela tinha outra cara) 🌕",
+      "link": "https://www.facebook.com/reel/2004471970751420/",
+      "segundos": 42.333,
+      "curtidas": 12,
+      "comentarios": 0,
+      "views": 227,
+      "alcance": null,
+      "tempo_medio_ms": 12579,
+      "interacoes": 0
+    },
+    {
+      "id": "2668469100248323",
+      "quando": "2026-12-17T17:01:30+0000",
+      "titulo": "A primeira foto do OUTRO lado da Lua (e ela tinha outra cara) 🌕",
+      "link": "https://www.facebook.com/reel/2668469100248323/",
+      "segundos": 42.333,
+      "curtidas": 6,
+      "comentarios": 0,
+      "views": 242,
+      "alcance": null,
+      "tempo_medio_ms": 8808,
+      "interacoes": 0
+    },
+    {
       "id": "1203403872155945",
       "quando": "2026-12-17T11:01:02+0000",
       "titulo": "Acharam dois buracos negros GIGANTES quase colados (um estava escondido) 🕳️",
       "link": "https://www.facebook.com/reel/1203403872155945/",
       "segundos": 40.25,
-      "curtidas": 25,
+      "curtidas": 60,
       "comentarios": 1,
-      "views": 1560,
+      "views": 3792,
       "alcance": null,
-      "tempo_medio_ms": 16740,
+      "tempo_medio_ms": 15971,
       "interacoes": 2
     },
     {
@@ -1402,11 +1489,11 @@
       "titulo": "Acharam dois buracos negros GIGANTES quase colados (um estava escondido) 🕳️",
       "link": "https://www.facebook.com/reel/2729117150864177/",
       "segundos": 40.25,
-      "curtidas": 1,
+      "curtidas": 2,
       "comentarios": 0,
-      "views": 181,
+      "views": 226,
       "alcance": null,
-      "tempo_medio_ms": 11160,
+      "tempo_medio_ms": 10718,
       "interacoes": 1
     },
     {
@@ -1415,11 +1502,11 @@
       "titulo": "(17/12) a Lua fica COLADA em Saturno (olhe pro noroeste às 21h) 🌙🪐",
       "link": "https://www.facebook.com/reel/2275278179719385/",
       "segundos": 40.166,
-      "curtidas": 3,
+      "curtidas": 4,
       "comentarios": 0,
-      "views": 219,
+      "views": 225,
       "alcance": null,
-      "tempo_medio_ms": 6427,
+      "tempo_medio_ms": 6916,
       "interacoes": 0
     },
     {
@@ -1428,11 +1515,11 @@
       "titulo": "(17/12) a Lua fica COLADA em Saturno (olhe pro noroeste às 21h) 🌙🪐",
       "link": "https://www.facebook.com/reel/2292789651286647/",
       "segundos": 40.166,
-      "curtidas": 1,
+      "curtidas": 2,
       "comentarios": 0,
-      "views": 235,
+      "views": 240,
       "alcance": null,
-      "tempo_medio_ms": 7337,
+      "tempo_medio_ms": 7242,
       "interacoes": 0
     },
     {
@@ -1443,9 +1530,9 @@
       "segundos": 42.125,
       "curtidas": 7,
       "comentarios": 0,
-      "views": 211,
+      "views": 213,
       "alcance": null,
-      "tempo_medio_ms": 5313,
+      "tempo_medio_ms": 5455,
       "interacoes": 0
     },
     {
@@ -1456,9 +1543,9 @@
       "segundos": 42.125,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 207,
+      "views": 208,
       "alcance": null,
-      "tempo_medio_ms": 7505,
+      "tempo_medio_ms": 7607,
       "interacoes": 0
     },
     {
@@ -1469,9 +1556,9 @@
       "segundos": 40.666,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 227,
+      "views": 228,
       "alcance": null,
-      "tempo_medio_ms": 9286,
+      "tempo_medio_ms": 9246,
       "interacoes": 0
     },
     {
@@ -1482,9 +1569,9 @@
       "segundos": 40.666,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 279,
+      "views": 281,
       "alcance": null,
-      "tempo_medio_ms": 9524,
+      "tempo_medio_ms": 9614,
       "interacoes": 0
     },
     {
@@ -1495,9 +1582,9 @@
       "segundos": 39.916,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 191,
+      "views": 199,
       "alcance": null,
-      "tempo_medio_ms": 9385,
+      "tempo_medio_ms": 9479,
       "interacoes": 0
     },
     {
@@ -1508,9 +1595,9 @@
       "segundos": 39.916,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 37,
+      "views": 38,
       "alcance": null,
-      "tempo_medio_ms": 6567,
+      "tempo_medio_ms": 6415,
       "interacoes": 1
     },
     {
@@ -1521,9 +1608,9 @@
       "segundos": 40.833,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 216,
+      "views": 217,
       "alcance": null,
-      "tempo_medio_ms": 3983,
+      "tempo_medio_ms": 3973,
       "interacoes": 0
     },
     {
@@ -1534,9 +1621,9 @@
       "segundos": 40.833,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 332,
+      "views": 333,
       "alcance": null,
-      "tempo_medio_ms": 3239,
+      "tempo_medio_ms": 3230,
       "interacoes": 0
     },
     {
@@ -1547,9 +1634,9 @@
       "segundos": 40.916,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 285,
+      "views": 286,
       "alcance": null,
-      "tempo_medio_ms": 10806,
+      "tempo_medio_ms": 10768,
       "interacoes": 0
     },
     {
@@ -1612,9 +1699,9 @@
       "segundos": 36.291,
       "curtidas": 8,
       "comentarios": 0,
-      "views": 654,
+      "views": 657,
       "alcance": null,
-      "tempo_medio_ms": 13125,
+      "tempo_medio_ms": 13089,
       "interacoes": 0
     },
     {
@@ -1651,9 +1738,9 @@
       "segundos": 33.25,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 320,
+      "views": 321,
       "alcance": null,
-      "tempo_medio_ms": 6379,
+      "tempo_medio_ms": 6357,
       "interacoes": 2
     },
     {
@@ -1701,11 +1788,11 @@
       "titulo": "A China encostou na MINI-LUA da Terra (e ela pode ser um pedaço da Lua) 🌙",
       "link": "https://www.facebook.com/reel/1729278665587840/",
       "segundos": 31.25,
-      "curtidas": 24,
+      "curtidas": 25,
       "comentarios": 0,
-      "views": 4954,
+      "views": 4956,
       "alcance": null,
-      "tempo_medio_ms": 14738,
+      "tempo_medio_ms": 14739,
       "interacoes": 0
     },
     {
@@ -1846,9 +1933,9 @@
       "segundos": 40.791,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 218,
+      "views": 222,
       "alcance": null,
-      "tempo_medio_ms": 7121,
+      "tempo_medio_ms": 7081,
       "interacoes": 0
     },
     {
@@ -1859,9 +1946,9 @@
       "segundos": 36.125,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 274,
+      "views": 275,
       "alcance": null,
-      "tempo_medio_ms": 4722,
+      "tempo_medio_ms": 4708,
       "interacoes": 0
     },
     {
@@ -1939,7 +2026,7 @@
       "comentarios": 0,
       "views": 734,
       "alcance": null,
-      "tempo_medio_ms": 9189,
+      "tempo_medio_ms": 9183,
       "interacoes": 1
     },
     {
@@ -3903,84 +3990,6 @@
       "views": 291,
       "alcance": null,
       "tempo_medio_ms": 7205,
-      "interacoes": 0
-    },
-    {
-      "id": "1166500492490784",
-      "quando": "2026-11-14T17:11:08+0000",
-      "titulo": "Imagina dois carros na mesma pista, quase encostando.",
-      "link": "https://www.facebook.com/reel/1166500492490784/",
-      "segundos": 40.625,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 321,
-      "alcance": null,
-      "tempo_medio_ms": 5852,
-      "interacoes": 0
-    },
-    {
-      "id": "1398012885746247",
-      "quando": "2026-11-14T11:11:06+0000",
-      "titulo": "Marte pode não estar tão morto quanto a gente pensava.",
-      "link": "https://www.facebook.com/reel/1398012885746247/",
-      "segundos": 41.333,
-      "curtidas": 6,
-      "comentarios": 0,
-      "views": 384,
-      "alcance": null,
-      "tempo_medio_ms": 9780,
-      "interacoes": 0
-    },
-    {
-      "id": "970815465710684",
-      "quando": "2026-11-14T00:10:57+0000",
-      "titulo": "Tem uma estrela que explode a cada 113 dias e continua viva.",
-      "link": "https://www.facebook.com/reel/970815465710684/",
-      "segundos": 39.125,
-      "curtidas": 4,
-      "comentarios": 1,
-      "views": 362,
-      "alcance": null,
-      "tempo_medio_ms": 9454,
-      "interacoes": 1
-    },
-    {
-      "id": "1006779125115405",
-      "quando": "2026-11-13T21:10:54+0000",
-      "titulo": "Amanhã cedo, a estrela mais brilhante do céu não é estrela.",
-      "link": "https://www.facebook.com/reel/1006779125115405/",
-      "segundos": 34.125,
-      "curtidas": 12,
-      "comentarios": 0,
-      "views": 541,
-      "alcance": null,
-      "tempo_medio_ms": 8748,
-      "interacoes": 3
-    },
-    {
-      "id": "1124336103824297",
-      "quando": "2026-11-13T17:11:15+0000",
-      "titulo": "Parece montagem, mas é foto de verdade, da sonda Cassini: uma lua com formato de pastel.",
-      "link": "https://www.facebook.com/reel/1124336103824297/",
-      "segundos": 39.625,
-      "curtidas": 6,
-      "comentarios": 0,
-      "views": 350,
-      "alcance": null,
-      "tempo_medio_ms": 7516,
-      "interacoes": 0
-    },
-    {
-      "id": "1130067386542232",
-      "quando": "2026-11-12T21:11:16+0000",
-      "titulo": "Na madrugada de terça pra quarta, dia dezessete, tem chuva de meteoros. São as Leônidas: pedaços de um cometa ",
-      "link": "https://www.facebook.com/reel/1130067386542232/",
-      "segundos": 33.51,
-      "curtidas": 33,
-      "comentarios": 0,
-      "views": 2076,
-      "alcance": null,
-      "tempo_medio_ms": 8999,
       "interacoes": 0
     }
   ],
