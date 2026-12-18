@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-18T13:41:32.120Z",
+  "gerado_em": "2026-12-18T15:51:01.192Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 225,
-    "curtidas": 225
+    "seguidores": 226,
+    "curtidas": 226
   },
   "pagina_diaria": [
     {
@@ -749,7 +749,7 @@
     },
     {
       "d": "2026-12-18",
-      "views": 387
+      "views": 598
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1381,7 +1381,7 @@
     },
     {
       "d": "2026-12-18",
-      "valor": 0,
+      "valor": 0.01,
       "moeda": "USD"
     }
   ],
@@ -1400,9 +1400,9 @@
       "segundos": 38.791,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 180,
+      "views": 230,
       "alcance": null,
-      "tempo_medio_ms": 11597,
+      "tempo_medio_ms": 12152,
       "interacoes": 0
     },
     {
@@ -1411,11 +1411,11 @@
       "titulo": "Um asteroide gira rápido demais e NÃO se despedaça (o telescópio achou dezenas) 🪨",
       "link": "https://www.facebook.com/reel/1867255884415476/",
       "segundos": 38.791,
-      "curtidas": 3,
+      "curtidas": 4,
       "comentarios": 0,
-      "views": 340,
+      "views": 351,
       "alcance": null,
-      "tempo_medio_ms": 10259,
+      "tempo_medio_ms": 11090,
       "interacoes": 0
     },
     {
@@ -1426,9 +1426,9 @@
       "segundos": 41.583,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 251,
+      "views": 253,
       "alcance": null,
-      "tempo_medio_ms": 7253,
+      "tempo_medio_ms": 7318,
       "interacoes": 0
     },
     {
@@ -1478,9 +1478,9 @@
       "segundos": 40.25,
       "curtidas": 60,
       "comentarios": 1,
-      "views": 3792,
+      "views": 3793,
       "alcance": null,
-      "tempo_medio_ms": 15971,
+      "tempo_medio_ms": 15964,
       "interacoes": 2
     },
     {
@@ -1491,9 +1491,9 @@
       "segundos": 40.25,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 226,
+      "views": 228,
       "alcance": null,
-      "tempo_medio_ms": 10718,
+      "tempo_medio_ms": 10641,
       "interacoes": 1
     },
     {
@@ -1517,9 +1517,9 @@
       "segundos": 40.166,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 240,
+      "views": 241,
       "alcance": null,
-      "tempo_medio_ms": 7242,
+      "tempo_medio_ms": 7211,
       "interacoes": 0
     },
     {
@@ -1712,9 +1712,9 @@
       "segundos": 39.583,
       "curtidas": 8,
       "comentarios": 0,
-      "views": 432,
+      "views": 434,
       "alcance": null,
-      "tempo_medio_ms": 11238,
+      "tempo_medio_ms": 11212,
       "interacoes": 1
     },
     {
