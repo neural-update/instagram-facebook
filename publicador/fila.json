@@ -10229,6 +10229,23 @@
     "status": "agendado"
   },
   {
+    "quando": "2026-12-20T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/a28bca8d-8040-4710-bd4b-2fc9ebb0e015.mp4",
+    "legenda": "Uma nave olhou pra Terra de longe e viu o MAR brilhar (é assim que vão achar oceanos lá fora) 🌊\n\nA nave OSIRIS-APEX, da NASA, que está indo para o asteroide Apófis, olhou para a Terra de uns 16 milhões de quilômetros. Desse ângulo só uma fatia fina do planeta estava iluminada, e os instrumentos captaram o reflexo do Sol nos oceanos. Esse brilho é um dos sinais que os cientistas querem procurar em planetas de outras estrelas: se um planeta distante brilhar assim, pode ter mar de verdade.\n\n🔖 Salva pra mostrar pra alguém que gosta de espaço.\n👉 Segue pra não perder a próxima notícia.\n\n📚 Fonte: Universidade do Arizona e NASA, estudo na Nature (dezembro de 2026).\n\n#nasa #terra #oceano #astronomia #neuralupdate",
+    "slug": "nw-uma-nave-viu-o-mar-da-terra-brilhar",
+    "status": "agendado",
+    "comentario": "🌊 De longe, o mar da Terra brilha como um espelho. Você imaginava que dava pra ver isso do espaço? 👇"
+  },
+  {
+    "quando": "2026-12-20T11:05:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-dia/story-noticia-2026-12-20.png",
+    "legenda": "",
+    "slug": "story-noticia-2026-12-20",
+    "status": "agendado"
+  },
+  {
     "quando": "2026-12-20T14:00:00.000Z",
     "tipo": "carrossel",
     "slug": "fb-20dez-amanha-comeca-o-verao",
