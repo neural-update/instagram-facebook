@@ -9978,7 +9978,10 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/natal-telescopio.jpg",
     "legenda": "",
     "slug": "story-produto-natal-telescopio-2026-12-17",
-    "status": "agendado"
+    "status": "publicado",
+    "id_instagram": "18135807262873944",
+    "publicado_em": "2026-12-18T00:00:50.058Z",
+    "id_facebook": "30176031608674839"
   },
   {
     "quando": "2026-12-18T10:00:00.000Z",
