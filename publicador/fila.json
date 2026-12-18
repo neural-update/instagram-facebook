@@ -10278,6 +10278,15 @@
     "status": "agendado"
   },
   {
+    "quando": "2026-12-20T17:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/804269a0-9783-4b94-9ad5-189a4205dc6a.mp4",
+    "legenda": "\"Houston, tivemos um problema\": a nave que EXPLODIU a caminho da Lua (e voltou) 🚀\n\nEm abril de 1970, a Apolo 13 seguia para a Lua quando um tanque de oxigênio explodiu. O pouso foi cancelado. Os três astronautas passaram para o módulo lunar e usaram a pequena nave como bote salva-vidas, com frio e pouca energia. Contornaram a Lua para pegar o caminho de volta e, quatro dias depois da explosão, caíram no mar, vivos. No caminho, chegaram a 400 mil km da Terra, mais longe do que qualquer pessoa até então. Esse recorde só caiu em abril de 2026, com a Artemis II.\n\n🔖 Salva pra mostrar pra alguém que gosta de espaço.\n👉 Segue pra não perder a próxima aula.\n\n📚 Fonte: NASA, história da missão Apollo 13.\n\n#apollo13 #nasa #lua #astronomia #neuralupdate",
+    "slug": "pl135-houston-tivemos-um-problema",
+    "status": "agendado",
+    "comentario": "🚀 Uma nave quebrada que bateu recorde de distância e voltou pra casa. Você conhecia essa história? 👇"
+  },
+  {
     "quando": "2026-12-20T18:30:00.000Z",
     "tipo": "carrossel",
     "slug": "fb-20dez-presente-projetor-teto-de-galaxia",
@@ -10290,6 +10299,14 @@
     "legenda": "O mesmo quarto. Outra noite.\n\nAntes: teto branco, quarto comum. Depois: uma nebulosa inteira em cima da cama, com estrelas espalhadas pelas paredes.\n\nÉ o projetor de galáxia em forma de astronauta. Tem controle remoto, muda as cores, gira a nebulosa devagar e desliga sozinho no timer. É um presente que agrada qualquer adulto que nunca deixou de olhar pro céu.\n\nAinda dá tempo de pedir pra chegar perto das festas, dependendo da loja e da sua cidade.\n\n💬 Comenta PROJETOR que eu te mando o link.\n\nLink de afiliado: posso receber comissão, sem custo extra pra você.\n#publi\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
     "comentario": "Comenta PROJETOR que eu te mando o link 💬",
     "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-20T19:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-dia/story-aula-2026-12-20.png",
+    "legenda": "",
+    "slug": "story-aula-2026-12-20",
     "status": "agendado"
   },
   {
