@@ -10429,6 +10429,15 @@
     "status": "agendado"
   },
   {
+    "quando": "2026-12-21T17:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/4787c640-6520-48dc-acc1-f0550396f0b3.mp4",
+    "legenda": "Os primeiros a dar a volta na Lua NÃO foram astronautas (foram duas tartarugas) 🐢\n\nEm setembro de 1968, a nave soviética Zond 5 decolou sem ninguém a bordo, levando duas tartarugas, moscas, larvas e plantas. Ela contornou a Lua e voltou direto pra Terra, caindo no Oceano Índico, onde foi resgatada por um navio. As tartarugas voltaram vivas, só um pouco mais magras. Chegaram lá três meses antes dos astronautas da Apollo 8.\n\n🔖 Salva pra contar isso pra alguém.\n👉 Segue o @neuralupdate pra não perder a próxima aula.\n\n📚 Fonte: NASA (NSSDC, ficha da Zond 5).\n\n#lua #espaço #astronomia #ciência #neuralupdate",
+    "slug": "pl136-as-tartarugas-que-deram-a-volta-na-lua",
+    "status": "agendado",
+    "comentario": "🐢 Você sabia que os primeiros a dar a volta na Lua foram duas tartarugas? 👇"
+  },
+  {
     "quando": "2026-12-21T18:30:00.000Z",
     "tipo": "carrossel",
     "slug": "fb-21dez-o-polo-sul-tem-sol-24-horas",
@@ -10440,6 +10449,14 @@
     "legenda": "Enquanto o Brasil tem o dia mais longo do ano, o Polo Sul tem Sol 24 horas por dia.\n\nNo Polo Sul, o Sol não se põe do fim de setembro até o fim de março. Ele fica dando voltas no céu, baixinho, sem nunca sumir no horizonte. É o chamado Sol da meia-noite.\n\nEm compensação, de março a setembro é o contrário: meses de noite sem fim.\n\nTudo isso acontece por causa da inclinação do eixo da Terra, a mesma que faz hoje ser o primeiro dia do verão aqui. Na foto, a Antártida inteira vista de satélite: um continente maior que o Brasil, coberto por uma camada de gelo que em alguns pontos passa de 4 km de espessura. 🧊\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA (mosaico de satélite da Antártida)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
     "comentario": "Você dormiria com Sol 24 horas? 👇",
     "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-21T19:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-dia/story-aula-2026-12-21.png",
+    "legenda": "",
+    "slug": "story-aula-2026-12-21",
     "status": "agendado"
   },
   {
