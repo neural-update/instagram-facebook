@@ -10131,7 +10131,10 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/natal-projetor.jpg",
     "legenda": "",
     "slug": "story-produto-natal-projetor-2026-12-18",
-    "status": "agendado"
+    "status": "publicado",
+    "id_instagram": "18113147915625637",
+    "publicado_em": "2026-12-19T00:00:35.133Z",
+    "id_facebook": "1435280055346004"
   },
   {
     "quando": "2026-12-19T10:00:00.000Z",
