@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T13:41:32.912Z",
+  "gerado_em": "2026-12-19T15:04:00.252Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
@@ -753,7 +753,7 @@
     },
     {
       "d": "2026-12-19",
-      "views": 407
+      "views": 436
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1411,7 +1411,7 @@
       "comentarios": 0,
       "views": 206,
       "alcance": null,
-      "tempo_medio_ms": 6837,
+      "tempo_medio_ms": 6827,
       "interacoes": 0
     },
     {
@@ -1420,11 +1420,11 @@
       "titulo": "O Hubble achou dois OVOS no escuro (e tem estrela nascendo dentro) 🥚",
       "link": "https://www.facebook.com/reel/1650089472906545/",
       "segundos": 41.833,
-      "curtidas": 2,
+      "curtidas": 4,
       "comentarios": 0,
-      "views": 147,
+      "views": 163,
       "alcance": null,
-      "tempo_medio_ms": 8076,
+      "tempo_medio_ms": 8209,
       "interacoes": 0
     },
     {
@@ -1461,9 +1461,9 @@
       "segundos": 36.416,
       "curtidas": 10,
       "comentarios": 0,
-      "views": 270,
+      "views": 271,
       "alcance": null,
-      "tempo_medio_ms": 11280,
+      "tempo_medio_ms": 11233,
       "interacoes": 1
     },
     {
@@ -1474,9 +1474,9 @@
       "segundos": 36.416,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 448,
+      "views": 456,
       "alcance": null,
-      "tempo_medio_ms": 7808,
+      "tempo_medio_ms": 7847,
       "interacoes": 0
     },
     {
@@ -1541,7 +1541,7 @@
       "comentarios": 0,
       "views": 229,
       "alcance": null,
-      "tempo_medio_ms": 12540,
+      "tempo_medio_ms": 12591,
       "interacoes": 0
     },
     {
@@ -1760,9 +1760,9 @@
       "segundos": 37.583,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 219,
+      "views": 220,
       "alcance": null,
-      "tempo_medio_ms": 6187,
+      "tempo_medio_ms": 6161,
       "interacoes": 1
     },
     {
