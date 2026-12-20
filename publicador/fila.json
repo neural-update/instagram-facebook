@@ -10680,6 +10680,23 @@
     "status": "agendado"
   },
   {
+    "quando": "2026-12-23T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/ea42d686-c278-499a-8170-15511dc77ee1.mp4",
+    "slug": "nw-a-gaia-apontou-milhares-de-planetas-novos",
+    "status": "agendado",
+    "legenda": "Um telescópio achou MILHARES de possíveis planetas novos (sem ver nenhum deles) 🪐\n\nA nova liberação de dados do telescópio Gaia, da Agência Espacial Europeia, trouxe um catálogo com milhares de candidatos a planetas fora do Sistema Solar. Quando um planeta grande gira em volta de uma estrela, ele puxa a estrela de leve, e ela faz um pequeno balanço no céu. Foi esse balanço que a Gaia mediu. Agora outros telescópios vão confirmar quais são planetas de verdade.\n\n📤 Manda pra quem curte espaço.\n👉 Segue o @neuralupdate.\n\n📚 Fonte: ESA (Gaia DR4).\n\n#gaia #exoplanetas #astronomia #ciência #neuralupdate",
+    "comentario": "🪐 Quantos desses você acha que vão virar planeta de verdade? 👇"
+  },
+  {
+    "quando": "2026-12-23T11:05:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-dia/story-noticia-2026-12-23.png",
+    "legenda": "",
+    "slug": "story-noticia-2026-12-23",
+    "status": "agendado"
+  },
+  {
     "quando": "2026-12-23T14:00:00.000Z",
     "tipo": "carrossel",
     "slug": "fb-23dez-a-lua-puxa-o-mar",
@@ -10789,6 +10806,23 @@
     "legenda": "Na véspera de Natal de 1968, três pessoas viram o lado oculto da Lua com os próprios olhos.\n\nFoi a Apollo 8, a primeira nave tripulada a dar a volta na Lua. Ela entrou em órbita no dia 24 de dezembro. Cada vez que passava atrás da Lua, perdia o contato com a Terra por uns 45 minutos.\n\nLá atrás, os astronautas viram uma paisagem que nenhum ser humano tinha visto antes: cheia de crateras e quase sem os mares escuros do lado que a gente conhece. É o que aparece nesta foto, feita por eles.\n\nNa mesma viagem eles fizeram a famosa foto da Terra nascendo no horizonte da Lua. 🚀\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA (foto feita pela tripulação da Apollo 8)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
     "comentario": "Já conhecia essa história do Natal de 1968? 👇",
     "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-24T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/f54b5981-d6a2-4688-8a80-fa4259af58ae.mp4",
+    "slug": "nw-luas-nascendo-abaixo-das-tres-marias",
+    "status": "agendado",
+    "legenda": "O Webb pode ter visto LUAS nascendo (logo abaixo das Três Marias) 🌙\n\nAstrônomos usaram o telescópio James Webb pra observar o coração da Nebulosa de Órion, que fica logo abaixo das Três Marias. Em volta de um planeta gigante e muito jovem, que ainda brilha de calor, eles viram pequenas quedas de brilho que podem ser três luas passando na frente dele. Se forem luas, seriam maiores que a Terra e teriam só cerca de um milhão de anos. Ainda falta confirmar.\n\n🔖 Salva pra olhar Órion no Natal.\n👉 Segue o @neuralupdate.\n\n📚 Fonte: Center for Astrophysics | Harvard & Smithsonian.\n\n#webb #orion #astronomia #ciência #neuralupdate",
+    "comentario": "🌙 Você já achou as Três Marias no céu? 👇"
+  },
+  {
+    "quando": "2026-12-24T11:05:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-dia/story-noticia-2026-12-24.png",
+    "legenda": "",
+    "slug": "story-noticia-2026-12-24",
     "status": "agendado"
   },
   {
