@@ -10819,5 +10819,14 @@
     "slug": "story-produto-pergunta-telescopio-2026-12-29",
     "status": "agendado",
     "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2026-12-31T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-projetor.jpg",
+    "legenda": "",
+    "slug": "story-produto-pergunta-projetor-2026-12-30",
+    "status": "agendado",
+    "origem": "stories-produto (ferias-de-verao)"
   }
 ]
