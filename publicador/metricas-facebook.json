@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T15:04:00.252Z",
+  "gerado_em": "2026-12-20T12:21:52.335Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
@@ -753,7 +753,11 @@
     },
     {
       "d": "2026-12-19",
-      "views": 436
+      "views": 1579
+    },
+    {
+      "d": "2026-12-20",
+      "views": 289
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1390,6 +1394,11 @@
     },
     {
       "d": "2026-12-19",
+      "valor": 0.02,
+      "moeda": "USD"
+    },
+    {
+      "d": "2026-12-20",
       "valor": 0,
       "moeda": "USD"
     }
@@ -1402,6 +1411,84 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "1834864480929712",
+      "quando": "2026-12-20T11:01:58+0000",
+      "titulo": "Uma nave olhou pra Terra de longe e viu o MAR brilhar (é assim que vão achar oceanos lá fora) 🌊",
+      "link": "https://www.facebook.com/reel/1834864480929712/",
+      "segundos": 36.166,
+      "curtidas": 0,
+      "comentarios": 0,
+      "views": 211,
+      "alcance": null,
+      "tempo_medio_ms": 8718,
+      "interacoes": 0
+    },
+    {
+      "id": "1191653220387022",
+      "quando": "2026-12-20T11:01:48+0000",
+      "titulo": "Uma nave olhou pra Terra de longe e viu o MAR brilhar (é assim que vão achar oceanos lá fora) 🌊",
+      "link": "https://www.facebook.com/reel/1191653220387022/",
+      "segundos": 36.166,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 150,
+      "alcance": null,
+      "tempo_medio_ms": 8558,
+      "interacoes": 0
+    },
+    {
+      "id": "1472297491684910",
+      "quando": "2026-12-19T21:01:14+0000",
+      "titulo": "E se a Terra PARASSE de girar de repente? (o chão para, você não) 🌍",
+      "link": "https://www.facebook.com/reel/1472297491684910/",
+      "segundos": 36.208,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 293,
+      "alcance": null,
+      "tempo_medio_ms": 8109,
+      "interacoes": 0
+    },
+    {
+      "id": "1012670591502161",
+      "quando": "2026-12-19T21:01:00+0000",
+      "titulo": "E se a Terra PARASSE de girar de repente? (o chão para, você não) 🌍",
+      "link": "https://www.facebook.com/reel/1012670591502161/",
+      "segundos": 36.208,
+      "curtidas": 2,
+      "comentarios": 0,
+      "views": 262,
+      "alcance": null,
+      "tempo_medio_ms": 7694,
+      "interacoes": 0
+    },
+    {
+      "id": "1185224827205136",
+      "quando": "2026-12-19T17:02:27+0000",
+      "titulo": "Em 1974, a Terra mandou uma CARTA pras estrelas (e ela ainda não chegou) ✉️",
+      "link": "https://www.facebook.com/reel/1185224827205136/",
+      "segundos": 35,
+      "curtidas": 2,
+      "comentarios": 0,
+      "views": 294,
+      "alcance": null,
+      "tempo_medio_ms": 7510,
+      "interacoes": 0
+    },
+    {
+      "id": "4653212694953515",
+      "quando": "2026-12-19T17:02:15+0000",
+      "titulo": "Em 1974, a Terra mandou uma CARTA pras estrelas (e ela ainda não chegou) ✉️",
+      "link": "https://www.facebook.com/reel/4653212694953515/",
+      "segundos": 35,
+      "curtidas": 2,
+      "comentarios": 0,
+      "views": 203,
+      "alcance": null,
+      "tempo_medio_ms": 6735,
+      "interacoes": 0
+    },
+    {
       "id": "985658424627611",
       "quando": "2026-12-19T11:02:24+0000",
       "titulo": "O Hubble achou dois OVOS no escuro (e tem estrela nascendo dentro) 🥚",
@@ -1409,9 +1496,9 @@
       "segundos": 41.833,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 206,
+      "views": 210,
       "alcance": null,
-      "tempo_medio_ms": 6827,
+      "tempo_medio_ms": 6889,
       "interacoes": 0
     },
     {
@@ -1420,11 +1507,11 @@
       "titulo": "O Hubble achou dois OVOS no escuro (e tem estrela nascendo dentro) 🥚",
       "link": "https://www.facebook.com/reel/1650089472906545/",
       "segundos": 41.833,
-      "curtidas": 4,
+      "curtidas": 5,
       "comentarios": 0,
-      "views": 163,
+      "views": 212,
       "alcance": null,
-      "tempo_medio_ms": 8209,
+      "tempo_medio_ms": 8114,
       "interacoes": 0
     },
     {
@@ -1435,9 +1522,9 @@
       "segundos": 38.833,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 232,
+      "views": 233,
       "alcance": null,
-      "tempo_medio_ms": 23724,
+      "tempo_medio_ms": 23626,
       "interacoes": 0
     },
     {
@@ -1448,9 +1535,9 @@
       "segundos": 38.833,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 230,
+      "views": 232,
       "alcance": null,
-      "tempo_medio_ms": 4110,
+      "tempo_medio_ms": 4182,
       "interacoes": 0
     },
     {
@@ -1461,9 +1548,9 @@
       "segundos": 36.416,
       "curtidas": 10,
       "comentarios": 0,
-      "views": 271,
+      "views": 273,
       "alcance": null,
-      "tempo_medio_ms": 11233,
+      "tempo_medio_ms": 11148,
       "interacoes": 1
     },
     {
@@ -1474,9 +1561,9 @@
       "segundos": 36.416,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 456,
+      "views": 470,
       "alcance": null,
-      "tempo_medio_ms": 7847,
+      "tempo_medio_ms": 7944,
       "interacoes": 0
     },
     {
@@ -1487,9 +1574,9 @@
       "segundos": 38.791,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 238,
+      "views": 239,
       "alcance": null,
-      "tempo_medio_ms": 12293,
+      "tempo_medio_ms": 12263,
       "interacoes": 0
     },
     {
@@ -1500,9 +1587,9 @@
       "segundos": 38.791,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 364,
+      "views": 365,
       "alcance": null,
-      "tempo_medio_ms": 10831,
+      "tempo_medio_ms": 10798,
       "interacoes": 0
     },
     {
@@ -1552,9 +1639,9 @@
       "segundos": 42.333,
       "curtidas": 6,
       "comentarios": 0,
-      "views": 245,
+      "views": 247,
       "alcance": null,
-      "tempo_medio_ms": 8751,
+      "tempo_medio_ms": 8687,
       "interacoes": 0
     },
     {
@@ -1565,9 +1652,9 @@
       "segundos": 40.25,
       "curtidas": 60,
       "comentarios": 1,
-      "views": 3800,
+      "views": 3805,
       "alcance": null,
-      "tempo_medio_ms": 15942,
+      "tempo_medio_ms": 15920,
       "interacoes": 2
     },
     {
@@ -1799,9 +1886,9 @@
       "segundos": 39.583,
       "curtidas": 8,
       "comentarios": 0,
-      "views": 434,
+      "views": 435,
       "alcance": null,
-      "tempo_medio_ms": 11212,
+      "tempo_medio_ms": 11184,
       "interacoes": 1
     },
     {
@@ -1877,9 +1964,9 @@
       "segundos": 31.25,
       "curtidas": 25,
       "comentarios": 0,
-      "views": 4964,
+      "views": 4967,
       "alcance": null,
-      "tempo_medio_ms": 14735,
+      "tempo_medio_ms": 14728,
       "interacoes": 0
     },
     {
@@ -2046,9 +2133,9 @@
       "segundos": 37.416,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 250,
+      "views": 251,
       "alcance": null,
-      "tempo_medio_ms": 8272,
+      "tempo_medio_ms": 8242,
       "interacoes": 0
     },
     {
@@ -2254,9 +2341,9 @@
       "segundos": 39.416,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 294,
+      "views": 295,
       "alcance": null,
-      "tempo_medio_ms": 5774,
+      "tempo_medio_ms": 5753,
       "interacoes": 1
     },
     {
@@ -2410,9 +2497,9 @@
       "segundos": 16.42,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 3,
+      "views": 4,
       "alcance": null,
-      "tempo_medio_ms": 1065,
+      "tempo_medio_ms": 1643,
       "interacoes": 0
     },
     {
@@ -2735,9 +2822,9 @@
       "segundos": 18.125,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 277,
+      "views": 278,
       "alcance": null,
-      "tempo_medio_ms": 6287,
+      "tempo_medio_ms": 6264,
       "interacoes": 0
     },
     {
@@ -2800,9 +2887,9 @@
       "segundos": 39.333,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 297,
+      "views": 298,
       "alcance": null,
-      "tempo_medio_ms": 10013,
+      "tempo_medio_ms": 9977,
       "interacoes": 1
     },
     {
@@ -3921,84 +4008,6 @@
       "views": 2,
       "alcance": null,
       "tempo_medio_ms": 2274,
-      "interacoes": 0
-    },
-    {
-      "id": "1014724724237948",
-      "quando": "2026-11-15T03:10:16+0000",
-      "titulo": "Um robô acabou de bater o recorde de quem mais andou fora da Terra.",
-      "link": "https://www.facebook.com/reel/1014724724237948/",
-      "segundos": 38.71,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 3168,
-      "interacoes": 0
-    },
-    {
-      "id": "1555884936303016",
-      "quando": "2026-11-15T02:23:09+0000",
-      "titulo": "No vácuo, a luz se propaga; o som precisa de um meio material. Visual ilustrativo. Siga o Neural Update!",
-      "link": "https://www.facebook.com/reel/1555884936303016/",
-      "segundos": 12,
-      "curtidas": 1,
-      "comentarios": 0,
-      "views": 9,
-      "alcance": null,
-      "tempo_medio_ms": 11720,
-      "interacoes": 0
-    },
-    {
-      "id": "1815472976424272",
-      "quando": "2026-11-15T02:21:08+0000",
-      "titulo": "Depois do Sol, Próxima Centauri é a estrela mais próxima da Terra, a aproximadamente 4,24 anos-luz. Siga o Neu",
-      "link": "https://www.facebook.com/reel/1815472976424272/",
-      "segundos": 12,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 9,
-      "alcance": null,
-      "tempo_medio_ms": 7877,
-      "interacoes": 0
-    },
-    {
-      "id": "1398954878705920",
-      "quando": "2026-11-15T02:19:09+0000",
-      "titulo": "A Terra viaja ao redor do Sol a cerca de 107 mil km/h. Velocidade sempre depende do referencial. Siga o Neural",
-      "link": "https://www.facebook.com/reel/1398954878705920/",
-      "segundos": 12,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 6,
-      "alcance": null,
-      "tempo_medio_ms": 5514,
-      "interacoes": 0
-    },
-    {
-      "id": "988362684341467",
-      "quando": "2026-11-15T02:18:11+0000",
-      "titulo": "Saturno tem densidade média menor que a água. A piscina gigante é apenas uma comparação imaginária. 🪐 Siga o ",
-      "link": "https://www.facebook.com/reel/988362684341467/",
-      "segundos": 12,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 6,
-      "alcance": null,
-      "tempo_medio_ms": 4742,
-      "interacoes": 0
-    },
-    {
-      "id": "1826705551711362",
-      "quando": "2026-11-15T02:17:07+0000",
-      "titulo": "Estimativas da quantidade de estrelas no universo observável ficam na ordem de 10²² a 10²⁴. Não é uma contagem",
-      "link": "https://www.facebook.com/reel/1826705551711362/",
-      "segundos": 12,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 6,
-      "alcance": null,
-      "tempo_medio_ms": 6747,
       "interacoes": 0
     }
   ],
