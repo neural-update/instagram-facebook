@@ -10722,6 +10722,15 @@
     "status": "agendado"
   },
   {
+    "quando": "2026-12-23T21:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/9eb4f99d-c0bf-4721-a7f2-d084207384b3.mp4",
+    "legenda": "A Lua que você vê NÃO é a de agora (é de um segundo atrás) 🌕\n\nA luz viaja a quase 300 mil km por segundo. A Lua está a cerca de 384 mil km da Terra (e a uns 357 mil km na Superlua desta noite), então a luz dela leva pouco mais de 1 segundo pra chegar até você. A luz do Sol leva cerca de 8 minutos. Tudo o que vemos no céu é uma imagem do passado.\n\n📤 Manda pra quem vai olhar a Superlua hoje.\n👉 Segue o @neuralupdate.\n\n#lua #superlua #astronomia #ciência #neuralupdate",
+    "slug": "viral-a-lua-que-voce-ve-e-de-um-segundo-atras",
+    "status": "agendado",
+    "comentario": "🌕 Você vai olhar a Superlua hoje à noite? 👇"
+  },
+  {
     "quando": "2026-12-23T22:30:00.000Z",
     "tipo": "carrossel",
     "slug": "fb-23dez-lua-cheia-e-a-pior-hora-pras-crateras",
@@ -10734,6 +10743,14 @@
     "legenda": "Surpresa: a Lua cheia é a pior hora pra ver as crateras.\n\nNa Lua cheia, o Sol bate de frente na Lua, como um flash. Sem sombra, o relevo some e as crateras quase não aparecem. Sobra o contraste entre as partes claras e os mares escuros.\n\nO melhor momento é perto da linha que separa o dia da noite na Lua, quando ela está crescente ou minguante. Ali o Sol bate de lado, as sombras ficam compridas e cada cratera vira um buraco bem marcado, como na foto.\n\nEntão hoje vale olhar a Superlua pelo brilho e pela cor no horizonte. E daqui a uma semana, com binóculo, vale olhar de novo pelas crateras. 🌗\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA (foto feita pela tripulação da Artemis II)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
     "comentario": "Sabia que a Lua cheia esconde as crateras? 👇",
     "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-23T23:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-dia/story-pergunta-2026-12-23.png",
+    "legenda": "",
+    "slug": "story-pergunta-2026-12-23",
     "status": "agendado"
   },
   {
