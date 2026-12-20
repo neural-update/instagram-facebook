@@ -10284,7 +10284,10 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/natal-lua-3d.jpg",
     "legenda": "",
     "slug": "story-produto-natal-lua-3d-2026-12-19",
-    "status": "agendado"
+    "status": "publicado",
+    "id_instagram": "18479777923188374",
+    "publicado_em": "2026-12-20T00:00:39.395Z",
+    "id_facebook": "1191442953825797"
   },
   {
     "quando": "2026-12-20T10:00:00.000Z",
