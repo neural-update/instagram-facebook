@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-21T12:47:34.139Z",
+  "gerado_em": "2026-12-21T19:10:04.966Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
@@ -761,7 +761,7 @@
     },
     {
       "d": "2026-12-21",
-      "views": 449
+      "views": 675
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1403,12 +1403,12 @@
     },
     {
       "d": "2026-12-20",
-      "valor": 0.03,
+      "valor": 0.0301,
       "moeda": "USD"
     },
     {
       "d": "2026-12-21",
-      "valor": 0,
+      "valor": 0.01,
       "moeda": "USD"
     }
   ],
@@ -1420,16 +1420,42 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "4700412036946364",
+      "quando": "2026-12-21T17:02:07+0000",
+      "titulo": "Os primeiros a dar a volta na Lua NÃO foram astronautas (foram duas tartarugas) 🐢",
+      "link": "https://www.facebook.com/reel/4700412036946364/",
+      "segundos": 34.083,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 42,
+      "alcance": null,
+      "tempo_medio_ms": 4888,
+      "interacoes": 0
+    },
+    {
+      "id": "2375243036589870",
+      "quando": "2026-12-21T17:01:54+0000",
+      "titulo": "Os primeiros a dar a volta na Lua NÃO foram astronautas (foram duas tartarugas) 🐢",
+      "link": "https://www.facebook.com/reel/2375243036589870/",
+      "segundos": 34.083,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 107,
+      "alcance": null,
+      "tempo_medio_ms": 5411,
+      "interacoes": 0
+    },
+    {
       "id": "4362178610711808",
       "quando": "2026-12-21T11:01:15+0000",
       "titulo": "Pode ter um planeta ESCONDIDO no nosso Sistema Solar (e ninguém viu ainda) 🪐",
       "link": "https://www.facebook.com/reel/4362178610711808/",
       "segundos": 42.041,
-      "curtidas": 1,
+      "curtidas": 4,
       "comentarios": 0,
-      "views": 153,
+      "views": 220,
       "alcance": null,
-      "tempo_medio_ms": 6848,
+      "tempo_medio_ms": 7580,
       "interacoes": 0
     },
     {
@@ -1438,11 +1464,11 @@
       "titulo": "Pode ter um planeta ESCONDIDO no nosso Sistema Solar (e ninguém viu ainda) 🪐",
       "link": "https://www.facebook.com/reel/1177846741268581/",
       "segundos": 42.041,
-      "curtidas": 5,
+      "curtidas": 6,
       "comentarios": 0,
-      "views": 226,
+      "views": 249,
       "alcance": null,
-      "tempo_medio_ms": 6580,
+      "tempo_medio_ms": 6416,
       "interacoes": 1
     },
     {
@@ -1453,9 +1479,9 @@
       "segundos": 40.791,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 438,
+      "views": 476,
       "alcance": null,
-      "tempo_medio_ms": 9803,
+      "tempo_medio_ms": 9615,
       "interacoes": 1
     },
     {
@@ -1466,9 +1492,9 @@
       "segundos": 40.791,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 308,
+      "views": 309,
       "alcance": null,
-      "tempo_medio_ms": 8676,
+      "tempo_medio_ms": 8648,
       "interacoes": 0
     },
     {
@@ -1479,9 +1505,9 @@
       "segundos": 37.625,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 239,
+      "views": 240,
       "alcance": null,
-      "tempo_medio_ms": 10784,
+      "tempo_medio_ms": 10714,
       "interacoes": 0
     },
     {
@@ -1492,9 +1518,9 @@
       "segundos": 37.625,
       "curtidas": 3,
       "comentarios": 1,
-      "views": 335,
+      "views": 341,
       "alcance": null,
-      "tempo_medio_ms": 11910,
+      "tempo_medio_ms": 12081,
       "interacoes": 2
     },
     {
@@ -3923,7 +3949,7 @@
       "segundos": 41.333,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 316,
+      "views": 317,
       "alcance": null,
       "tempo_medio_ms": 6605,
       "interacoes": 0
@@ -3991,32 +4017,6 @@
       "views": 261,
       "alcance": null,
       "tempo_medio_ms": 6722,
-      "interacoes": 0
-    },
-    {
-      "id": "4672055283034075",
-      "quando": "2026-11-17T11:11:03+0000",
-      "titulo": "Aprendemos que os cometas trouxeram os ingredientes da vida.",
-      "link": "https://www.facebook.com/reel/4672055283034075/",
-      "segundos": 41.541,
-      "curtidas": 1,
-      "comentarios": 0,
-      "views": 319,
-      "alcance": null,
-      "tempo_medio_ms": 3802,
-      "interacoes": 0
-    },
-    {
-      "id": "1196407699612926",
-      "quando": "2026-11-16T21:11:18+0000",
-      "titulo": "Esta madrugada tem chuva de meteoros: as Leônidas.",
-      "link": "https://www.facebook.com/reel/1196407699612926/",
-      "segundos": 34.88,
-      "curtidas": 1,
-      "comentarios": 0,
-      "views": 322,
-      "alcance": null,
-      "tempo_medio_ms": 6555,
       "interacoes": 0
     }
   ],

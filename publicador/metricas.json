@@ -1,9 +1,9 @@
 {
-  "gerado_em": "2026-12-21T12:46:11.912Z",
+  "gerado_em": "2026-12-21T19:07:55.590Z",
   "conta": {
     "username": "neuralupdate",
     "seguidores": 1342,
-    "publicacoes": 1389
+    "publicacoes": 1394
   },
   "conta_diaria": [
     {
@@ -879,9 +879,62 @@
       "views": 2447
     }
   ],
-  "conta_diaria_modo": "total por dia",
+  "conta_diaria_modo": null,
   "conta_diaria_erro": "(#100) The following metrics (views) should be specified with parameter metric_type=total_value",
   "itens": [
+    {
+      "id": "18392283601235290",
+      "quando": "2026-12-21T18:30:50+0000",
+      "tipo": "FEED",
+      "link": "https://www.instagram.com/p/DhOIFQUiV7C/",
+      "titulo": "Enquanto o Brasil tem o dia mais longo do ano, o Polo Sul tem Sol 24 horas por dia.",
+      "pede_quero": false,
+      "views": 14,
+      "reach": 5,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "pedidos_dm": 0
+    },
+    {
+      "id": "18104888234080706",
+      "quando": "2026-12-21T17:01:48+0000",
+      "tipo": "REELS",
+      "link": "https://www.instagram.com/reel/DhN93Mpzyy_/",
+      "titulo": "Os primeiros a dar a volta na Lua NÃO foram astronautas (foram duas tartarugas) 🐢",
+      "pede_quero": false,
+      "views": 9,
+      "reach": 7,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "pedidos_dm": 0,
+      "ig_reels_avg_watch_time": 1688,
+      "ig_reels_video_view_total_time": 11819,
+      "reels_skip_rate": 75,
+      "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z"
+    },
+    {
+      "id": "18143549635713971",
+      "quando": "2026-12-21T14:01:16+0000",
+      "tipo": "FEED",
+      "link": "https://www.instagram.com/p/DhNpO3gmEh5/",
+      "titulo": "Netuno tem os ventos mais rápidos do Sistema Solar.",
+      "pede_quero": false,
+      "views": 35,
+      "reach": 13,
+      "likes": 2,
+      "comments": 1,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 3,
+      "pedidos_dm": 0
+    },
     {
       "id": "17994965715088095",
       "quando": "2026-12-21T11:01:01+0000",
@@ -889,19 +942,19 @@
       "link": "https://www.instagram.com/reel/DhNUkpRBZE1/",
       "titulo": "Pode ter um planeta ESCONDIDO no nosso Sistema Solar (e ninguém viu ainda) 🪐",
       "pede_quero": false,
-      "views": 249,
-      "reach": 171,
+      "views": 302,
+      "reach": 239,
       "likes": 6,
       "comments": 1,
-      "shares": 0,
+      "shares": 1,
       "saved": 0,
-      "total_interactions": 8,
+      "total_interactions": 9,
       "pedidos_dm": 0,
-      "ig_reels_avg_watch_time": 18048,
-      "ig_reels_video_view_total_time": 3248678,
-      "reels_skip_rate": 50.2,
+      "ig_reels_avg_watch_time": 14747,
+      "ig_reels_video_view_total_time": 3731067,
+      "reels_skip_rate": 59.5,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z"
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "17945924034398803",
@@ -910,8 +963,8 @@
       "link": "https://www.instagram.com/p/DhNNwKPHmHT/",
       "titulo": "Hoje é o dia mais longo do ano no Brasil.",
       "pede_quero": false,
-      "views": 10,
-      "reach": 6,
+      "views": 12,
+      "reach": 7,
       "likes": 2,
       "comments": 2,
       "shares": 0,
@@ -926,7 +979,7 @@
       "link": "https://www.instagram.com/p/DhMCNQmDbv1/",
       "titulo": "Essa galáxia parece um girassol visto de perto.",
       "pede_quero": false,
-      "views": 47,
+      "views": 51,
       "reach": 25,
       "likes": 1,
       "comments": 1,
@@ -942,19 +995,19 @@
       "link": "https://www.instagram.com/reel/DhL0duqzNMC/",
       "titulo": "AMANHÃ (21/12) é o dia MAIS LONGO do ano (e o verão começa às 17h50) ☀️",
       "pede_quero": false,
-      "views": 1500,
-      "reach": 1238,
+      "views": 1558,
+      "reach": 1303,
       "likes": 29,
       "comments": 1,
       "shares": 13,
-      "saved": 1,
-      "total_interactions": 46,
+      "saved": 2,
+      "total_interactions": 47,
       "pedidos_dm": 0,
-      "ig_reels_avg_watch_time": 12923,
-      "ig_reels_video_view_total_time": 16503049,
-      "reels_skip_rate": 49.3,
+      "ig_reels_avg_watch_time": 12663,
+      "ig_reels_video_view_total_time": 16956429,
+      "reels_skip_rate": 50.6,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z"
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18128772017016881",
@@ -979,19 +1032,19 @@
       "link": "https://www.instagram.com/reel/DhLY92EoURr/",
       "titulo": "\"Houston, tivemos um problema\": a nave que EXPLODIU a caminho da Lua (e voltou) 🚀",
       "pede_quero": false,
-      "views": 1331,
-      "reach": 1069,
+      "views": 1334,
+      "reach": 1073,
       "likes": 24,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 26,
       "pedidos_dm": 0,
-      "ig_reels_avg_watch_time": 15811,
-      "ig_reels_video_view_total_time": 16918151,
-      "reels_skip_rate": 39.1,
+      "ig_reels_avg_watch_time": 15803,
+      "ig_reels_video_view_total_time": 16957671,
+      "reels_skip_rate": 39.2,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z"
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18477048802186496",
@@ -1024,11 +1077,11 @@
       "saved": 0,
       "total_interactions": 2,
       "pedidos_dm": 0,
-      "ig_reels_avg_watch_time": 9994,
-      "ig_reels_video_view_total_time": 2478700,
+      "ig_reels_avg_watch_time": 9955,
+      "ig_reels_video_view_total_time": 2478925,
       "reels_skip_rate": 53.4,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z"
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18138454423664856",
@@ -1069,19 +1122,19 @@
       "link": "https://www.instagram.com/reel/DhJPoY6R57o/",
       "titulo": "E se a Terra PARASSE de girar de repente? (o chão para, você não) 🌍",
       "pede_quero": false,
-      "views": 163,
-      "reach": 121,
+      "views": 164,
+      "reach": 122,
       "likes": 1,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
       "pedidos_dm": 0,
-      "ig_reels_avg_watch_time": 13581,
-      "ig_reels_video_view_total_time": 1670464,
-      "reels_skip_rate": 49.2,
+      "ig_reels_avg_watch_time": 13762,
+      "ig_reels_video_view_total_time": 1706566,
+      "reels_skip_rate": 48.8,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z"
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18108732947019026",
@@ -1090,7 +1143,7 @@
       "link": "https://www.instagram.com/p/DhI-fi_CX6F/",
       "titulo": "O que dá pra ver no céu neste fim de semana, sem telescópio:",
       "pede_quero": false,
-      "views": 29,
+      "views": 30,
       "reach": 14,
       "likes": 1,
       "comments": 1,
@@ -1118,7 +1171,7 @@
       "ig_reels_video_view_total_time": 985726,
       "reels_skip_rate": 62.6,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z"
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18139499092785099",
@@ -1155,7 +1208,7 @@
       "ig_reels_video_view_total_time": 1400521,
       "reels_skip_rate": 50.3,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z"
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18118600013180273",
@@ -1164,7 +1217,7 @@
       "link": "https://www.instagram.com/p/DhIEJE7oLhN/",
       "titulo": "Essa lua de Urano parece costurada com pedaços de mundos diferentes.",
       "pede_quero": false,
-      "views": 27,
+      "views": 32,
       "reach": 15,
       "likes": 0,
       "comments": 1,
@@ -1180,8 +1233,8 @@
       "link": "https://www.instagram.com/p/DhG1KfoDldg/",
       "titulo": "Essa é a superfície mais cheia de crateras do Sistema Solar.",
       "pede_quero": false,
-      "views": 38,
-      "reach": 17,
+      "views": 39,
+      "reach": 18,
       "likes": 0,
       "comments": 1,
       "shares": 0,
@@ -1208,7 +1261,7 @@
       "ig_reels_video_view_total_time": 780341,
       "reels_skip_rate": 66.2,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z"
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18133843912884235",
@@ -1245,7 +1298,7 @@
       "ig_reels_video_view_total_time": 4083068,
       "reels_skip_rate": 48.4,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z"
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18444097327198603",
@@ -1291,7 +1344,7 @@
       "link": "https://www.instagram.com/p/DhFfWOeGqmn/",
       "titulo": "Bom dia. Lá na Estação Espacial, o Sol nasce 16 vezes por dia.",
       "pede_quero": false,
-      "views": 17,
+      "views": 19,
       "reach": 7,
       "likes": 0,
       "comments": 1,
@@ -1413,7 +1466,7 @@
       "link": "https://www.instagram.com/reel/DhDBXh7xD8T/",
       "titulo": "Acharam dois buracos negros GIGANTES quase colados (um estava escondido) 🕳️",
       "pede_quero": false,
-      "views": 687,
+      "views": 688,
       "reach": 616,
       "likes": 16,
       "comments": 1,
@@ -1450,7 +1503,7 @@
       "link": "https://www.instagram.com/reel/DhBhQ8qA_PF/",
       "titulo": "(17/12) a Lua fica COLADA em Saturno (olhe pro noroeste às 21h) 🌙🪐",
       "pede_quero": false,
-      "views": 1546,
+      "views": 1547,
       "reach": 1249,
       "likes": 55,
       "comments": 1,
@@ -1472,7 +1525,7 @@
       "titulo": "Esse é o lugar com mais vulcões ativos de todo o Sistema Solar. E ele é uma lua.",
       "pede_quero": false,
       "views": 29,
-      "reach": 17,
+      "reach": 18,
       "likes": 0,
       "comments": 1,
       "shares": 0,
@@ -1508,8 +1561,8 @@
       "link": "https://www.instagram.com/p/DhAxM2amyuT/",
       "titulo": "300 milhões de estrelas numa imagem só. Esse é o centro da nossa galáxia.",
       "pede_quero": false,
-      "views": 48,
-      "reach": 21,
+      "views": 50,
+      "reach": 22,
       "likes": 1,
       "comments": 5,
       "shares": 0,
@@ -1561,8 +1614,8 @@
       "link": "https://www.instagram.com/p/Dg_GxsHmmbE/",
       "titulo": "Essa lua anda na contramão. E por isso ela pode ter vindo de fora.",
       "pede_quero": false,
-      "views": 53,
-      "reach": 27,
+      "views": 55,
+      "reach": 28,
       "likes": 0,
       "comments": 1,
       "shares": 0,
@@ -1733,64 +1786,6 @@
       "saved": 0,
       "total_interactions": 2,
       "pedidos_dm": 0
-    },
-    {
-      "id": "18082917080750390",
-      "quando": "2026-12-14T17:12:16+0000",
-      "tipo": "REELS",
-      "link": "https://www.instagram.com/reel/Dg79dhuozu3/",
-      "titulo": "Em 1976 a NASA fotografou um ROSTO em Marte (e depois ele sumiu) 👁️",
-      "pede_quero": false,
-      "views": 966,
-      "reach": 820,
-      "likes": 20,
-      "comments": 1,
-      "shares": 0,
-      "saved": 2,
-      "total_interactions": 23,
-      "pedidos_dm": 0,
-      "ig_reels_avg_watch_time": 14971,
-      "ig_reels_video_view_total_time": 12815792,
-      "reels_skip_rate": 43,
-      "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-17T15:51:52.411Z"
-    },
-    {
-      "id": "18022128653745880",
-      "quando": "2026-12-14T14:01:24+0000",
-      "tipo": "FEED",
-      "link": "https://www.instagram.com/p/Dg7nrixD5k8/",
-      "titulo": "Essa é a Nebulosa de Órion vista pelo telescópio novo da NASA. E você consegue achar ela no céu hoje à noite.",
-      "pede_quero": false,
-      "views": 27,
-      "reach": 10,
-      "likes": 1,
-      "comments": 1,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 2,
-      "pedidos_dm": 0
-    },
-    {
-      "id": "18054432683823829",
-      "quando": "2026-12-14T13:46:03+0000",
-      "tipo": "REELS",
-      "link": "https://www.instagram.com/reel/Dg7l5QOsPgR/",
-      "titulo": "A NASA mapeou a BOLHA que protege a Terra (e achou um fio que ninguém tinha visto) 🫧",
-      "pede_quero": false,
-      "views": 1236,
-      "reach": 1040,
-      "likes": 34,
-      "comments": 3,
-      "shares": 0,
-      "saved": 2,
-      "total_interactions": 41,
-      "pedidos_dm": 0,
-      "ig_reels_avg_watch_time": 15751,
-      "ig_reels_video_view_total_time": 16948829,
-      "reels_skip_rate": 35.7,
-      "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-17T15:51:52.411Z"
     }
   ],
   "acervo": [
@@ -2691,7 +2686,7 @@
       "link": "https://www.instagram.com/p/DaK2B6cEcPa/",
       "titulo": "🔥 AVAN�O DA HUAWEI AMEA�A DOM�NIO",
       "views": 16,
-      "atualizado": "2026-12-14T01:03:45.017Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "reach": 6,
       "shares": 0,
       "likes": 0,
@@ -2705,7 +2700,7 @@
       "link": "https://www.instagram.com/p/DaLfMmjDQoM/",
       "titulo": "💡 WhatsApp ganha nomes de usuário e vai dispensar número para começar conversa;... não é só mais um movimento",
       "views": 6,
-      "atualizado": "2026-12-14T01:03:45.017Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "reach": 4,
       "shares": 0,
       "likes": 0,
@@ -2719,7 +2714,7 @@
       "link": "https://www.instagram.com/p/DaNZ4kxFy-4/",
       "titulo": "💡 Gemini 3 vs GPT-5: o comparativo direto de 2026 não é só uma manchete solta: é um sinal de como infraestrut",
       "views": 5,
-      "atualizado": "2026-12-14T01:03:45.017Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "reach": 4,
       "shares": 0,
       "likes": 0,
@@ -2733,7 +2728,7 @@
       "link": "https://www.instagram.com/reel/DaNhqetj_gi/",
       "titulo": "Einstein Equacao",
       "views": 173,
-      "atualizado": "2026-12-14T01:03:45.017Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "reach": 135,
       "shares": 0,
       "likes": 6,
@@ -2752,7 +2747,7 @@
       "link": "https://www.instagram.com/reel/DaNttELE2wz/",
       "titulo": "Essa luminaria de lua muda totalmente o clima do quarto.",
       "views": 88,
-      "atualizado": "2026-12-14T01:03:45.017Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "reach": 73,
       "shares": 0,
       "likes": 2,
@@ -2771,7 +2766,7 @@
       "link": "https://www.instagram.com/reel/DaOW40Jjz-M/",
       "titulo": "Colisao Buracos Negros",
       "views": 1683,
-      "atualizado": "2026-12-14T01:03:45.017Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "reach": 1207,
       "shares": 8,
       "likes": 60,
@@ -2790,7 +2785,7 @@
       "link": "https://www.instagram.com/p/DaP_l6ZCBRc/",
       "titulo": "Essa surpresa na retórica dos CEOs de IA não é um acaso. A narrativa de \"demissões em massa\" prometida por alg",
       "views": 9,
-      "atualizado": "2026-12-14T01:03:45.017Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "reach": 7,
       "shares": 0,
       "likes": 0,
@@ -2804,7 +2799,7 @@
       "link": "https://www.instagram.com/reel/DaQEwJXlIV5/",
       "titulo": "Estrela Hipervelocidade",
       "views": 360,
-      "atualizado": "2026-12-14T01:03:45.017Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "reach": 257,
       "shares": 1,
       "likes": 15,
@@ -2823,7 +2818,7 @@
       "link": "https://www.instagram.com/reel/DaQSfBtGrM5/",
       "titulo": "Um detalhe pequeno, mas que deixa o ambiente com cara de cena de filme.",
       "views": 100,
-      "atualizado": "2026-12-14T01:03:45.017Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "reach": 94,
       "shares": 0,
       "likes": 1,
@@ -2842,7 +2837,7 @@
       "link": "https://www.instagram.com/p/DaQoyj6HCxz/",
       "titulo": "O futuro do ChatGPT aponta para capacidades que vão muito além da conversação. Em 2026, o GPT-5.5 está redefin",
       "views": 11,
-      "atualizado": "2026-12-14T01:03:45.017Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "reach": 8,
       "shares": 0,
       "likes": 1,
@@ -2856,7 +2851,7 @@
       "link": "https://www.instagram.com/reel/DaQ7sw1Efpc/",
       "titulo": "Marie Curie",
       "views": 218,
-      "atualizado": "2026-12-14T01:03:45.017Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "reach": 168,
       "shares": 4,
       "likes": 7,
@@ -6060,7 +6055,7 @@
       "saved": 2,
       "comments": 0,
       "likes": 5,
-      "retencao_atualizado": "2026-11-24T20:12:42.491Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
       "ig_reels_avg_watch_time": 13455,
       "ig_reels_video_view_total_time": 1601261,
       "reels_skip_rate": 53,
@@ -6079,7 +6074,7 @@
       "saved": 2,
       "comments": 0,
       "likes": 66,
-      "retencao_atualizado": "2026-11-24T20:12:42.491Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
       "ig_reels_avg_watch_time": 33433,
       "ig_reels_video_view_total_time": 38348552,
       "reels_skip_rate": 32.6,
@@ -6098,7 +6093,7 @@
       "saved": 1,
       "comments": 0,
       "likes": 11,
-      "retencao_atualizado": "2026-11-24T20:12:42.491Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
       "ig_reels_avg_watch_time": 14151,
       "ig_reels_video_view_total_time": 2858537,
       "reels_skip_rate": 54.2,
@@ -6117,7 +6112,7 @@
       "saved": 1,
       "comments": 0,
       "likes": 10,
-      "retencao_atualizado": "2026-11-24T20:12:42.491Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
       "ig_reels_avg_watch_time": 12399,
       "ig_reels_video_view_total_time": 4339838,
       "reels_skip_rate": 41.4,
@@ -6136,7 +6131,7 @@
       "saved": 3,
       "comments": 2,
       "likes": 16,
-      "retencao_atualizado": "2026-11-24T20:12:42.491Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
       "ig_reels_avg_watch_time": 17234,
       "ig_reels_video_view_total_time": 9220324,
       "reels_skip_rate": 39,
@@ -6155,7 +6150,7 @@
       "saved": 13,
       "comments": 2,
       "likes": 74,
-      "retencao_atualizado": "2026-11-24T20:12:42.491Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
       "ig_reels_avg_watch_time": 17350,
       "ig_reels_video_view_total_time": 27309794,
       "reels_skip_rate": 32.7,
@@ -6174,7 +6169,7 @@
       "saved": 0,
       "comments": 0,
       "likes": 7,
-      "retencao_atualizado": "2026-11-24T20:12:42.491Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
       "ig_reels_avg_watch_time": 13884,
       "ig_reels_video_view_total_time": 1707758,
       "reels_skip_rate": 46.6,
@@ -7503,7 +7498,7 @@
       "likes": 50,
       "saved": 3,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-15T06:46:48.607Z",
       "ig_reels_avg_watch_time": 18757,
       "ig_reels_video_view_total_time": 27011019,
@@ -7522,7 +7517,7 @@
       "likes": 2,
       "saved": 2,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18115924345767032",
@@ -7985,7 +7980,7 @@
       "likes": 12,
       "saved": 1,
       "comments": 3,
-      "atualizado": "2026-12-13T01:16:10.309Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-15T06:46:48.607Z",
       "ig_reels_avg_watch_time": 15621,
       "ig_reels_video_view_total_time": 2858748,
@@ -8001,10 +7996,10 @@
       "views": 34,
       "reach": 24,
       "shares": 0,
-      "likes": 1,
+      "likes": 0,
       "saved": 1,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "17930481405405513",
@@ -8502,7 +8497,7 @@
       "saved": 0,
       "comments": 1,
       "atualizado": "2026-12-15T06:46:48.607Z",
-      "retencao_atualizado": "2026-11-25T18:08:47.358Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
       "ig_reels_avg_watch_time": 10273,
       "ig_reels_video_view_total_time": 1551266,
       "reels_skip_rate": 53.7,
@@ -8535,7 +8530,7 @@
       "saved": 1,
       "comments": 1,
       "atualizado": "2026-12-15T12:15:57.736Z",
-      "retencao_atualizado": "2026-11-25T18:08:47.358Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
       "ig_reels_avg_watch_time": 12459,
       "ig_reels_video_view_total_time": 3949745,
       "reels_skip_rate": 55.6,
@@ -8966,7 +8961,7 @@
       "likes": 25,
       "saved": 4,
       "comments": 5,
-      "atualizado": "2026-12-13T01:16:10.309Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-02T07:00:44.443Z",
       "ig_reels_avg_watch_time": 21279,
       "ig_reels_video_view_total_time": 19640676,
@@ -8985,7 +8980,7 @@
       "likes": 5,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-03T10:44:12.081Z",
       "ig_reels_avg_watch_time": 7154,
       "ig_reels_video_view_total_time": 1552577,
@@ -9004,7 +8999,7 @@
       "likes": 6,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-03T10:44:12.081Z",
       "ig_reels_avg_watch_time": 10684,
       "ig_reels_video_view_total_time": 2799353,
@@ -9574,7 +9569,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-12T12:20:01.553Z",
       "ig_reels_avg_watch_time": 8889,
       "ig_reels_video_view_total_time": 311143,
@@ -9593,7 +9588,7 @@
       "likes": 5,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-12T12:20:01.553Z",
       "ig_reels_avg_watch_time": 9510,
       "ig_reels_video_view_total_time": 1730857,
@@ -9612,7 +9607,7 @@
       "likes": 3,
       "saved": 1,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-13T01:16:10.309Z",
       "ig_reels_avg_watch_time": 7873,
       "ig_reels_video_view_total_time": 992081,
@@ -10220,8 +10215,8 @@
       "likes": 5,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z",
-      "retencao_atualizado": "2026-11-25T18:08:47.358Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
       "ig_reels_avg_watch_time": 9900,
       "ig_reels_video_view_total_time": 3603884,
       "reels_skip_rate": 51.8,
@@ -10556,13 +10551,13 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/DfMmCAVh4ul/",
       "titulo": "A poeira de Marte é tão fina que pode chegar até o sangue de um astronauta. 😷",
-      "views": 1315,
+      "views": 1316,
       "reach": 1100,
       "shares": 2,
       "likes": 40,
       "saved": 2,
       "comments": 5,
-      "atualizado": "2026-12-13T01:16:10.309Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-11-28T17:37:45.440Z",
       "ig_reels_avg_watch_time": 17169,
       "ig_reels_video_view_total_time": 20500593,
@@ -10581,7 +10576,7 @@
       "likes": 31,
       "saved": 2,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-11-29T17:56:44.464Z",
       "ig_reels_avg_watch_time": 15843,
       "ig_reels_video_view_total_time": 22798392,
@@ -12169,13 +12164,13 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/DgGUNwMRwMo/",
       "titulo": "AMANHÃ tem SUPERLUA (e a do Natal vai ser ainda maior) 🌕",
-      "views": 233,
-      "reach": 186,
+      "views": 234,
+      "reach": 187,
       "shares": 0,
       "likes": 8,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-11-30T14:45:10.094Z",
       "ig_reels_avg_watch_time": 10218,
       "ig_reels_video_view_total_time": 2033515,
@@ -12194,7 +12189,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18122302931062239",
@@ -12208,7 +12203,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18137452693594534",
@@ -12222,7 +12217,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18185985526432597",
@@ -12236,7 +12231,7 @@
       "likes": 8,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-11-30T14:45:10.094Z",
       "ig_reels_avg_watch_time": 11270,
       "ig_reels_video_view_total_time": 2502049,
@@ -12255,7 +12250,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18135086359795447",
@@ -12269,7 +12264,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "17959098441281036",
@@ -12283,7 +12278,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18078089168759539",
@@ -12297,7 +12292,7 @@
       "likes": 3,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-11-30T14:45:10.094Z",
       "ig_reels_avg_watch_time": 8531,
       "ig_reels_video_view_total_time": 733725,
@@ -12909,7 +12904,7 @@
       "likes": 3,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-05T18:07:16.294Z",
       "ig_reels_avg_watch_time": 15424,
       "ig_reels_video_view_total_time": 2977000,
@@ -12922,13 +12917,13 @@
       "tipo": "FEED",
       "link": "https://www.instagram.com/p/Dgdz7irD9yY/",
       "titulo": "A Lua está indo embora. Devagar, mas está.",
-      "views": 30,
-      "reach": 12,
+      "views": 31,
+      "reach": 13,
       "shares": 0,
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18147785116606730",
@@ -12942,7 +12937,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18089229749545573",
@@ -12950,13 +12945,13 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/Dge_jlANNoz/",
       "titulo": "O buraco na camada de ozônio deste ano foi do tamanho de mais de 3 BRASIS 🌍",
-      "views": 140,
-      "reach": 123,
+      "views": 141,
+      "reach": 124,
       "shares": 0,
       "likes": 3,
       "saved": 0,
       "comments": 3,
-      "atualizado": "2026-12-13T01:16:10.309Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-06T12:09:39.335Z",
       "ig_reels_avg_watch_time": 12169,
       "ig_reels_video_view_total_time": 1496874,
@@ -12975,7 +12970,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18048960566827630",
@@ -12989,7 +12984,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18169659466489225",
@@ -13003,7 +12998,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-13T01:16:10.309Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "17985764451131522",
@@ -13943,7 +13938,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18142578349644625",
@@ -13957,7 +13952,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-17T15:51:52.411Z",
       "ig_reels_avg_watch_time": 10917,
       "ig_reels_video_view_total_time": 371195,
@@ -13976,7 +13971,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18237009088332529",
@@ -13990,7 +13985,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18159782641532057",
@@ -14004,7 +13999,7 @@
       "likes": 4,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-18T15:49:23.783Z",
       "ig_reels_avg_watch_time": 10923,
       "ig_reels_video_view_total_time": 2414083,
@@ -14023,7 +14018,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18180763042460294",
@@ -14037,7 +14032,7 @@
       "likes": 2,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-18T15:49:23.783Z",
       "ig_reels_avg_watch_time": 9988,
       "ig_reels_video_view_total_time": 1278490,
@@ -14056,7 +14051,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18141410962813552",
@@ -14070,7 +14065,7 @@
       "likes": 2,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-18T15:49:23.783Z",
       "ig_reels_avg_watch_time": 12684,
       "ig_reels_video_view_total_time": 646918,
@@ -14083,13 +14078,13 @@
       "tipo": "FEED",
       "link": "https://www.instagram.com/p/Dg_GxsHmmbE/",
       "titulo": "Essa lua anda na contramão. E por isso ela pode ter vindo de fora.",
-      "views": 53,
-      "reach": 27,
+      "views": 55,
+      "reach": 28,
       "shares": 0,
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18031438430921446",
@@ -14103,7 +14098,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 3,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18031661174946076",
@@ -14117,7 +14112,7 @@
       "likes": 4,
       "saved": 1,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-19T15:02:07.442Z",
       "ig_reels_avg_watch_time": 11151,
       "ig_reels_video_view_total_time": 2520348,
@@ -14130,13 +14125,13 @@
       "tipo": "FEED",
       "link": "https://www.instagram.com/p/DhAxM2amyuT/",
       "titulo": "300 milhões de estrelas numa imagem só. Esse é o centro da nossa galáxia.",
-      "views": 48,
-      "reach": 21,
+      "views": 50,
+      "reach": 22,
       "shares": 0,
       "likes": 1,
       "saved": 0,
       "comments": 5,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18053855756822038",
@@ -14150,7 +14145,7 @@
       "likes": 5,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-19T15:02:07.442Z",
       "ig_reels_avg_watch_time": 8158,
       "ig_reels_video_view_total_time": 1501177,
@@ -14164,12 +14159,12 @@
       "link": "https://www.instagram.com/p/DhBQHsCDzZp/",
       "titulo": "Esse é o lugar com mais vulcões ativos de todo o Sistema Solar. E ele é uma lua.",
       "views": 29,
-      "reach": 17,
+      "reach": 18,
       "shares": 0,
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18101625257138774",
@@ -14177,13 +14172,13 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/DhBhQ8qA_PF/",
       "titulo": "(17/12) a Lua fica COLADA em Saturno (olhe pro noroeste às 21h) 🌙🪐",
-      "views": 1546,
+      "views": 1547,
       "reach": 1249,
       "shares": 36,
       "likes": 55,
       "saved": 5,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-19T15:02:07.442Z",
       "ig_reels_avg_watch_time": 11014,
       "ig_reels_video_view_total_time": 14671007,
@@ -14202,7 +14197,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18020251055992918",
@@ -14210,13 +14205,13 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/DhDBXh7xD8T/",
       "titulo": "Acharam dois buracos negros GIGANTES quase colados (um estava escondido) 🕳️",
-      "views": 687,
+      "views": 688,
       "reach": 616,
       "shares": 0,
       "likes": 16,
       "saved": 1,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-20T15:17:43.943Z",
       "ig_reels_avg_watch_time": 15507,
       "ig_reels_video_view_total_time": 9149152,
@@ -14235,7 +14230,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "17896444266619839",
@@ -14249,7 +14244,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18102736154103687",
@@ -14263,7 +14258,7 @@
       "likes": 4,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-20T15:17:43.943Z",
       "ig_reels_avg_watch_time": 11339,
       "ig_reels_video_view_total_time": 1893676,
@@ -14282,7 +14277,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18111727847205776",
@@ -14296,7 +14291,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-20T15:17:43.943Z",
       "ig_reels_avg_watch_time": 5879,
       "ig_reels_video_view_total_time": 52919,
@@ -14315,7 +14310,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "17921792928263174",
@@ -14323,13 +14318,13 @@
       "tipo": "FEED",
       "link": "https://www.instagram.com/p/DhFfWOeGqmn/",
       "titulo": "Bom dia. Lá na Estação Espacial, o Sol nasce 16 vezes por dia.",
-      "views": 17,
+      "views": 19,
       "reach": 7,
       "shares": 0,
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18366023290219213",
@@ -14343,7 +14338,7 @@
       "likes": 5,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
       "retencao_atualizado": "2026-12-21T12:45:43.283Z",
       "ig_reels_avg_watch_time": 18309,
       "ig_reels_video_view_total_time": 4595736,
@@ -14362,7 +14357,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18062015003573907",
@@ -14376,8 +14371,8 @@
       "likes": 5,
       "saved": 1,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
       "ig_reels_avg_watch_time": 18991,
       "ig_reels_video_view_total_time": 4083068,
       "reels_skip_rate": 48.4,
@@ -14395,7 +14390,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18083487221732484",
@@ -14409,8 +14404,8 @@
       "likes": 2,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
       "ig_reels_avg_watch_time": 5613,
       "ig_reels_video_view_total_time": 780341,
       "reels_skip_rate": 66.2,
@@ -14422,13 +14417,13 @@
       "tipo": "FEED",
       "link": "https://www.instagram.com/p/DhG1KfoDldg/",
       "titulo": "Essa é a superfície mais cheia de crateras do Sistema Solar.",
-      "views": 38,
-      "reach": 17,
+      "views": 39,
+      "reach": 18,
       "shares": 0,
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18118600013180273",
@@ -14436,13 +14431,13 @@
       "tipo": "FEED",
       "link": "https://www.instagram.com/p/DhIEJE7oLhN/",
       "titulo": "Essa lua de Urano parece costurada com pedaços de mundos diferentes.",
-      "views": 27,
+      "views": 32,
       "reach": 15,
       "shares": 0,
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18086149490380919",
@@ -14456,8 +14451,8 @@
       "likes": 2,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
       "ig_reels_avg_watch_time": 8386,
       "ig_reels_video_view_total_time": 1400521,
       "reels_skip_rate": 50.3,
@@ -14475,7 +14470,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18044354969836275",
@@ -14489,8 +14484,8 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z",
+      "atualizado": "2026-12-21T19:07:11.222Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
       "ig_reels_avg_watch_time": 8014,
       "ig_reels_video_view_total_time": 985726,
       "reels_skip_rate": 62.6,
@@ -14502,13 +14497,13 @@
       "tipo": "FEED",
       "link": "https://www.instagram.com/p/DhI-fi_CX6F/",
       "titulo": "O que dá pra ver no céu neste fim de semana, sem telescópio:",
-      "views": 29,
+      "views": 30,
       "reach": 14,
       "shares": 0,
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18186385006432593",
@@ -14516,17 +14511,17 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/DhJPoY6R57o/",
       "titulo": "E se a Terra PARASSE de girar de repente? (o chão para, você não) 🌍",
-      "views": 163,
-      "reach": 121,
+      "views": 164,
+      "reach": 122,
       "shares": 0,
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z",
-      "ig_reels_avg_watch_time": 13581,
-      "ig_reels_video_view_total_time": 1670464,
-      "reels_skip_rate": 49.2,
+      "atualizado": "2026-12-21T19:07:11.222Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
+      "ig_reels_avg_watch_time": 13762,
+      "ig_reels_video_view_total_time": 1706566,
+      "reels_skip_rate": 48.8,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate"
     },
     {
@@ -14541,7 +14536,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18138454423664856",
@@ -14555,7 +14550,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18025743365952201",
@@ -14569,10 +14564,10 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z",
-      "ig_reels_avg_watch_time": 9994,
-      "ig_reels_video_view_total_time": 2478700,
+      "atualizado": "2026-12-21T19:07:11.222Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
+      "ig_reels_avg_watch_time": 9955,
+      "ig_reels_video_view_total_time": 2478925,
       "reels_skip_rate": 53.4,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate"
     },
@@ -14588,7 +14583,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "17992452684093731",
@@ -14596,17 +14591,17 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/DhLY92EoURr/",
       "titulo": "\"Houston, tivemos um problema\": a nave que EXPLODIU a caminho da Lua (e voltou) 🚀",
-      "views": 1331,
-      "reach": 1069,
+      "views": 1334,
+      "reach": 1073,
       "shares": 0,
       "likes": 24,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z",
-      "ig_reels_avg_watch_time": 15811,
-      "ig_reels_video_view_total_time": 16918151,
-      "reels_skip_rate": 39.1,
+      "atualizado": "2026-12-21T19:07:11.222Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
+      "ig_reels_avg_watch_time": 15803,
+      "ig_reels_video_view_total_time": 16957671,
+      "reels_skip_rate": 39.2,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate"
     },
     {
@@ -14621,7 +14616,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "18123583027785920",
@@ -14629,17 +14624,17 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/DhL0duqzNMC/",
       "titulo": "AMANHÃ (21/12) é o dia MAIS LONGO do ano (e o verão começa às 17h50) ☀️",
-      "views": 1500,
-      "reach": 1238,
+      "views": 1558,
+      "reach": 1303,
       "shares": 13,
       "likes": 29,
-      "saved": 1,
+      "saved": 2,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z",
-      "ig_reels_avg_watch_time": 12923,
-      "ig_reels_video_view_total_time": 16503049,
-      "reels_skip_rate": 49.3,
+      "atualizado": "2026-12-21T19:07:11.222Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
+      "ig_reels_avg_watch_time": 12663,
+      "ig_reels_video_view_total_time": 16956429,
+      "reels_skip_rate": 50.6,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate"
     },
     {
@@ -14648,13 +14643,13 @@
       "tipo": "FEED",
       "link": "https://www.instagram.com/p/DhMCNQmDbv1/",
       "titulo": "Essa galáxia parece um girassol visto de perto.",
-      "views": 47,
+      "views": 51,
       "reach": 25,
       "shares": 0,
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "17945924034398803",
@@ -14662,13 +14657,13 @@
       "tipo": "FEED",
       "link": "https://www.instagram.com/p/DhNNwKPHmHT/",
       "titulo": "Hoje é o dia mais longo do ano no Brasil.",
-      "views": 10,
-      "reach": 6,
+      "views": 12,
+      "reach": 7,
       "shares": 0,
       "likes": 2,
       "saved": 0,
       "comments": 2,
-      "atualizado": "2026-12-21T12:45:43.283Z"
+      "atualizado": "2026-12-21T19:07:11.222Z"
     },
     {
       "id": "17994965715088095",
@@ -14676,24 +14671,71 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/DhNUkpRBZE1/",
       "titulo": "Pode ter um planeta ESCONDIDO no nosso Sistema Solar (e ninguém viu ainda) 🪐",
-      "views": 249,
-      "reach": 171,
-      "shares": 0,
+      "views": 302,
+      "reach": 239,
+      "shares": 1,
       "likes": 6,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-21T12:45:43.283Z",
-      "retencao_atualizado": "2026-12-21T12:45:43.283Z",
-      "ig_reels_avg_watch_time": 18048,
-      "ig_reels_video_view_total_time": 3248678,
-      "reels_skip_rate": 50.2,
+      "atualizado": "2026-12-21T19:07:11.222Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
+      "ig_reels_avg_watch_time": 14747,
+      "ig_reels_video_view_total_time": 3731067,
+      "reels_skip_rate": 59.5,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate"
+    },
+    {
+      "id": "18143549635713971",
+      "quando": "2026-12-21T14:01:16+0000",
+      "tipo": "FEED",
+      "link": "https://www.instagram.com/p/DhNpO3gmEh5/",
+      "titulo": "Netuno tem os ventos mais rápidos do Sistema Solar.",
+      "views": 35,
+      "reach": 13,
+      "shares": 0,
+      "likes": 2,
+      "saved": 0,
+      "comments": 1,
+      "atualizado": "2026-12-21T19:07:11.222Z"
+    },
+    {
+      "id": "18104888234080706",
+      "quando": "2026-12-21T17:01:48+0000",
+      "tipo": "REELS",
+      "link": "https://www.instagram.com/reel/DhN93Mpzyy_/",
+      "titulo": "Os primeiros a dar a volta na Lua NÃO foram astronautas (foram duas tartarugas) 🐢",
+      "views": 9,
+      "reach": 7,
+      "shares": 0,
+      "likes": 0,
+      "saved": 0,
+      "comments": 1,
+      "atualizado": "2026-12-21T19:07:11.222Z",
+      "retencao_atualizado": "2026-12-21T19:07:11.222Z",
+      "ig_reels_avg_watch_time": 1688,
+      "ig_reels_video_view_total_time": 11819,
+      "reels_skip_rate": 75,
+      "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate"
+    },
+    {
+      "id": "18392283601235290",
+      "quando": "2026-12-21T18:30:50+0000",
+      "tipo": "FEED",
+      "link": "https://www.instagram.com/p/DhOIFQUiV7C/",
+      "titulo": "Enquanto o Brasil tem o dia mais longo do ano, o Polo Sul tem Sol 24 horas por dia.",
+      "views": 14,
+      "reach": 5,
+      "shares": 0,
+      "likes": 0,
+      "saved": 0,
+      "comments": 1,
+      "atualizado": "2026-12-21T19:07:11.222Z"
     }
   ],
   "retencao_coleta": {
-    "reels_com_watch_time": 535,
-    "reels_com_tempo_total": 535,
-    "reels_com_skip_rate": 535,
+    "reels_com_watch_time": 536,
+    "reels_com_tempo_total": 536,
+    "reels_com_skip_rate": 536,
     "reels_com_erro": 0
   }
 }
