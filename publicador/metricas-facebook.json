@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-20T15:19:40.823Z",
+  "gerado_em": "2026-12-21T12:47:34.139Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 228,
-    "curtidas": 228
+    "seguidores": 232,
+    "curtidas": 232
   },
   "pagina_diaria": [
     {
@@ -753,11 +753,15 @@
     },
     {
       "d": "2026-12-19",
-      "views": 1579
+      "views": 1580
     },
     {
       "d": "2026-12-20",
-      "views": 458
+      "views": 1749
+    },
+    {
+      "d": "2026-12-21",
+      "views": 449
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1399,7 +1403,12 @@
     },
     {
       "d": "2026-12-20",
-      "valor": 0.01,
+      "valor": 0.03,
+      "moeda": "USD"
+    },
+    {
+      "d": "2026-12-21",
+      "valor": 0,
       "moeda": "USD"
     }
   ],
@@ -1411,6 +1420,84 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "4362178610711808",
+      "quando": "2026-12-21T11:01:15+0000",
+      "titulo": "Pode ter um planeta ESCONDIDO no nosso Sistema Solar (e ninguém viu ainda) 🪐",
+      "link": "https://www.facebook.com/reel/4362178610711808/",
+      "segundos": 42.041,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 153,
+      "alcance": null,
+      "tempo_medio_ms": 6848,
+      "interacoes": 0
+    },
+    {
+      "id": "1177846741268581",
+      "quando": "2026-12-21T11:01:06+0000",
+      "titulo": "Pode ter um planeta ESCONDIDO no nosso Sistema Solar (e ninguém viu ainda) 🪐",
+      "link": "https://www.facebook.com/reel/1177846741268581/",
+      "segundos": 42.041,
+      "curtidas": 5,
+      "comentarios": 0,
+      "views": 226,
+      "alcance": null,
+      "tempo_medio_ms": 6580,
+      "interacoes": 1
+    },
+    {
+      "id": "1062698976873208",
+      "quando": "2026-12-20T21:01:35+0000",
+      "titulo": "AMANHÃ (21/12) é o dia MAIS LONGO do ano (e o verão começa às 17h50) ☀️",
+      "link": "https://www.facebook.com/reel/1062698976873208/",
+      "segundos": 40.791,
+      "curtidas": 11,
+      "comentarios": 0,
+      "views": 438,
+      "alcance": null,
+      "tempo_medio_ms": 9803,
+      "interacoes": 1
+    },
+    {
+      "id": "2570409196801499",
+      "quando": "2026-12-20T21:01:20+0000",
+      "titulo": "AMANHÃ (21/12) é o dia MAIS LONGO do ano (e o verão começa às 17h50) ☀️",
+      "link": "https://www.facebook.com/reel/2570409196801499/",
+      "segundos": 40.791,
+      "curtidas": 5,
+      "comentarios": 0,
+      "views": 308,
+      "alcance": null,
+      "tempo_medio_ms": 8676,
+      "interacoes": 0
+    },
+    {
+      "id": "1170247449312727",
+      "quando": "2026-12-20T17:01:34+0000",
+      "titulo": "\"Houston, tivemos um problema\": a nave que EXPLODIU a caminho da Lua (e voltou) 🚀",
+      "link": "https://www.facebook.com/reel/1170247449312727/",
+      "segundos": 37.625,
+      "curtidas": 5,
+      "comentarios": 0,
+      "views": 239,
+      "alcance": null,
+      "tempo_medio_ms": 10784,
+      "interacoes": 0
+    },
+    {
+      "id": "1665381437924370",
+      "quando": "2026-12-20T17:01:23+0000",
+      "titulo": "\"Houston, tivemos um problema\": a nave que EXPLODIU a caminho da Lua (e voltou) 🚀",
+      "link": "https://www.facebook.com/reel/1665381437924370/",
+      "segundos": 37.625,
+      "curtidas": 3,
+      "comentarios": 1,
+      "views": 335,
+      "alcance": null,
+      "tempo_medio_ms": 11910,
+      "interacoes": 2
+    },
+    {
       "id": "1834864480929712",
       "quando": "2026-12-20T11:01:58+0000",
       "titulo": "Uma nave olhou pra Terra de longe e viu o MAR brilhar (é assim que vão achar oceanos lá fora) 🌊",
@@ -1418,9 +1505,9 @@
       "segundos": 36.166,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 237,
+      "views": 242,
       "alcance": null,
-      "tempo_medio_ms": 9689,
+      "tempo_medio_ms": 9877,
       "interacoes": 0
     },
     {
@@ -1431,9 +1518,9 @@
       "segundos": 36.166,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 211,
+      "views": 214,
       "alcance": null,
-      "tempo_medio_ms": 8870,
+      "tempo_medio_ms": 8949,
       "interacoes": 0
     },
     {
@@ -1444,9 +1531,9 @@
       "segundos": 36.208,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 294,
+      "views": 295,
       "alcance": null,
-      "tempo_medio_ms": 8167,
+      "tempo_medio_ms": 8145,
       "interacoes": 0
     },
     {
@@ -1457,9 +1544,9 @@
       "segundos": 36.208,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 265,
+      "views": 274,
       "alcance": null,
-      "tempo_medio_ms": 7724,
+      "tempo_medio_ms": 7780,
       "interacoes": 0
     },
     {
@@ -1509,9 +1596,9 @@
       "segundos": 41.833,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 212,
+      "views": 213,
       "alcance": null,
-      "tempo_medio_ms": 8114,
+      "tempo_medio_ms": 8072,
       "interacoes": 0
     },
     {
@@ -1548,9 +1635,9 @@
       "segundos": 36.416,
       "curtidas": 10,
       "comentarios": 0,
-      "views": 273,
+      "views": 276,
       "alcance": null,
-      "tempo_medio_ms": 11148,
+      "tempo_medio_ms": 11014,
       "interacoes": 1
     },
     {
@@ -1561,9 +1648,9 @@
       "segundos": 36.416,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 470,
+      "views": 471,
       "alcance": null,
-      "tempo_medio_ms": 7944,
+      "tempo_medio_ms": 7927,
       "interacoes": 0
     },
     {
@@ -1587,9 +1674,9 @@
       "segundos": 38.791,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 365,
+      "views": 366,
       "alcance": null,
-      "tempo_medio_ms": 10798,
+      "tempo_medio_ms": 10785,
       "interacoes": 0
     },
     {
@@ -1600,9 +1687,9 @@
       "segundos": 41.583,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 255,
+      "views": 256,
       "alcance": null,
-      "tempo_medio_ms": 7470,
+      "tempo_medio_ms": 7452,
       "interacoes": 0
     },
     {
@@ -1652,9 +1739,9 @@
       "segundos": 40.25,
       "curtidas": 60,
       "comentarios": 1,
-      "views": 3806,
+      "views": 3809,
       "alcance": null,
-      "tempo_medio_ms": 15915,
+      "tempo_medio_ms": 15913,
       "interacoes": 2
     },
     {
@@ -1873,9 +1960,9 @@
       "segundos": 36.291,
       "curtidas": 8,
       "comentarios": 0,
-      "views": 657,
+      "views": 658,
       "alcance": null,
-      "tempo_medio_ms": 13089,
+      "tempo_medio_ms": 13068,
       "interacoes": 0
     },
     {
@@ -1912,9 +1999,9 @@
       "segundos": 33.25,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 321,
+      "views": 323,
       "alcance": null,
-      "tempo_medio_ms": 6357,
+      "tempo_medio_ms": 6317,
       "interacoes": 2
     },
     {
@@ -1964,9 +2051,9 @@
       "segundos": 31.25,
       "curtidas": 25,
       "comentarios": 0,
-      "views": 4967,
+      "views": 4969,
       "alcance": null,
-      "tempo_medio_ms": 14728,
+      "tempo_medio_ms": 14734,
       "interacoes": 0
     },
     {
@@ -2133,9 +2220,9 @@
       "segundos": 37.416,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 251,
+      "views": 253,
       "alcance": null,
-      "tempo_medio_ms": 8242,
+      "tempo_medio_ms": 8211,
       "interacoes": 0
     },
     {
@@ -2198,9 +2285,9 @@
       "segundos": 40.5,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 734,
+      "views": 735,
       "alcance": null,
-      "tempo_medio_ms": 9183,
+      "tempo_medio_ms": 9170,
       "interacoes": 1
     },
     {
@@ -2614,9 +2701,9 @@
       "segundos": 19.63,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 0,
+      "views": 2,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 506,
       "interacoes": 0
     },
     {
@@ -2627,9 +2714,9 @@
       "segundos": 15.333,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 1,
+      "views": 2,
       "alcance": null,
-      "tempo_medio_ms": 53,
+      "tempo_medio_ms": 383,
       "interacoes": 0
     },
     {
@@ -2822,9 +2909,9 @@
       "segundos": 18.125,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 278,
+      "views": 279,
       "alcance": null,
-      "tempo_medio_ms": 6264,
+      "tempo_medio_ms": 6240,
       "interacoes": 0
     },
     {
@@ -2848,9 +2935,9 @@
       "segundos": 39.208,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 242,
+      "views": 243,
       "alcance": null,
-      "tempo_medio_ms": 6154,
+      "tempo_medio_ms": 6126,
       "interacoes": 0
     },
     {
@@ -3930,84 +4017,6 @@
       "views": 322,
       "alcance": null,
       "tempo_medio_ms": 6555,
-      "interacoes": 0
-    },
-    {
-      "id": "1110309931810871",
-      "quando": "2026-11-16T17:12:16+0000",
-      "titulo": "No polo norte de Saturno tem uma tempestade de seis lados, igual favo de mel.",
-      "link": "https://www.facebook.com/reel/1110309931810871/",
-      "segundos": 35.833,
-      "curtidas": 3,
-      "comentarios": 0,
-      "views": 321,
-      "alcance": null,
-      "tempo_medio_ms": 7163,
-      "interacoes": 0
-    },
-    {
-      "id": "1848593656184693",
-      "quando": "2026-11-16T11:11:06+0000",
-      "titulo": "Um telescópio novo no Chile, com brasileiros no time, achou dois vizinhos escondidos da Via Láctea.",
-      "link": "https://www.facebook.com/reel/1848593656184693/",
-      "segundos": 41.708,
-      "curtidas": 2,
-      "comentarios": 0,
-      "views": 336,
-      "alcance": null,
-      "tempo_medio_ms": 5345,
-      "interacoes": 0
-    },
-    {
-      "id": "989208417070438",
-      "quando": "2026-11-15T21:12:00+0000",
-      "titulo": "Marte encosta em Júpiter. Amanhã, antes do sol nascer.",
-      "link": "https://www.facebook.com/reel/989208417070438/",
-      "segundos": 39.791,
-      "curtidas": 23,
-      "comentarios": 0,
-      "views": 2586,
-      "alcance": null,
-      "tempo_medio_ms": 13056,
-      "interacoes": 1
-    },
-    {
-      "id": "1834714474229085",
-      "quando": "2026-11-15T17:11:14+0000",
-      "titulo": "Até 1993, ninguém sabia se asteroide tinha lua.",
-      "link": "https://www.facebook.com/reel/1834714474229085/",
-      "segundos": 40,
-      "curtidas": 2,
-      "comentarios": 0,
-      "views": 413,
-      "alcance": null,
-      "tempo_medio_ms": 10059,
-      "interacoes": 0
-    },
-    {
-      "id": "29763092446662167",
-      "quando": "2026-11-15T11:12:05+0000",
-      "titulo": "A água do mar pode ter nascido do fogo, e não de cometa.",
-      "link": "https://www.facebook.com/reel/29763092446662167/",
-      "segundos": 39.958,
-      "curtidas": 5,
-      "comentarios": 0,
-      "views": 288,
-      "alcance": null,
-      "tempo_medio_ms": 7422,
-      "interacoes": 0
-    },
-    {
-      "id": "1487690023267598",
-      "quando": "2026-11-15T03:10:35+0000",
-      "titulo": "Astronautas viram clarões na Lua, e as fotos acabaram de sair.",
-      "link": "https://www.facebook.com/reel/1487690023267598/",
-      "segundos": 41.512,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 2,
-      "alcance": null,
-      "tempo_medio_ms": 2274,
       "interacoes": 0
     }
   ],
