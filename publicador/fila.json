@@ -10592,7 +10592,10 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-projetor.jpg",
     "legenda": "",
     "slug": "story-produto-pergunta-projetor-2026-12-21",
-    "status": "agendado"
+    "status": "publicado",
+    "id_instagram": "18136611229704240",
+    "publicado_em": "2026-12-22T00:00:51.628Z",
+    "id_facebook": "1485588783552454"
   },
   {
     "quando": "2026-12-22T10:00:00.000Z",
