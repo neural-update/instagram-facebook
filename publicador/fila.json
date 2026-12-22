@@ -10691,7 +10691,10 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-dia/story-aula-2026-12-22.png",
     "legenda": "",
     "slug": "story-aula-2026-12-22",
-    "status": "agendado"
+    "status": "publicado",
+    "id_instagram": "17900126913428546",
+    "publicado_em": "2026-12-22T19:00:58.976Z",
+    "id_facebook": "2152415665401469"
   },
   {
     "quando": "2026-12-22T21:00:00.000Z",
