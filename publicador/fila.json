@@ -11045,5 +11045,14 @@
     "slug": "story-produto-pergunta-telescopio-2026-12-31",
     "status": "agendado",
     "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2027-01-02T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-lua-3d.jpg",
+    "legenda": "",
+    "slug": "story-produto-pergunta-lua-3d-2027-01-01",
+    "status": "agendado",
+    "origem": "stories-produto (ferias-de-verao)"
   }
 ]
