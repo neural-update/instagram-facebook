@@ -10732,7 +10732,10 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-dia/story-pergunta-2026-12-22.png",
     "legenda": "",
     "slug": "story-pergunta-2026-12-22",
-    "status": "agendado"
+    "status": "publicado",
+    "id_instagram": "18358621024269856",
+    "publicado_em": "2026-12-22T23:01:18.889Z",
+    "id_facebook": "1184017344211725"
   },
   {
     "quando": "2026-12-23T00:00:00.000Z",
