@@ -49,9 +49,15 @@ const TK = pag.access_token;
 const reels = [];
 // curtidas e comentários vêm na própria lista (summary), sem chamada extra por Reel (14/09/2026)
 let r = await get(`/${FB_PAGE_ID}/video_reels`, { fields: 'id,description,created_time,permalink_url,length,likes.summary(true).limit(0),comments.summary(true).limit(0)', limit: '50' }, TK);
-for (let i = 0; i < 4; i++) {
+// 22/12/2026: antes parava em 4 páginas (200 Reels, só até 18/11) e o placar comparava 1 mês do Face
+// com 6 das outras redes. Agora vai até o 1º dia com público na Página (03/11, quando o app saiu do
+// modo Development; antes disso as views eram zero de verdade). Teto de 15 páginas por segurança.
+const FB_INICIO = '2026-11-03';
+for (let i = 0; i < 15; i++) {
   if (r.error) { erros.push(`video_reels: ${r.error.message}`); break; }
-  reels.push(...(r.data || []));
+  const lote = r.data || [];
+  reels.push(...lote.filter(v => (v.created_time || '') >= FB_INICIO));
+  if (lote.some(v => (v.created_time || '9') < FB_INICIO)) break;   // já passou de 03/11
   if (!r.paging?.next) break;
   r = await (await fetch(r.paging.next)).json();
 }
