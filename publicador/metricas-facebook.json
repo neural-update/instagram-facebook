@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-22T12:13:25.432Z",
+  "gerado_em": "2026-12-22T16:56:49.127Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
@@ -765,7 +765,7 @@
     },
     {
       "d": "2026-12-22",
-      "views": 108
+      "views": 464
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1434,11 +1434,11 @@
       "titulo": "Acharam num asteroide as peças da ENERGIA que te mantém vivo (e não foi na Terra) ☄️",
       "link": "https://www.facebook.com/reel/2013991966643525/",
       "segundos": 38.291,
-      "curtidas": 1,
+      "curtidas": 2,
       "comentarios": 0,
-      "views": 90,
+      "views": 213,
       "alcance": null,
-      "tempo_medio_ms": 8741,
+      "tempo_medio_ms": 8568,
       "interacoes": 0
     },
     {
@@ -1449,9 +1449,9 @@
       "segundos": 38.291,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 229,
+      "views": 235,
       "alcance": null,
-      "tempo_medio_ms": 5862,
+      "tempo_medio_ms": 5913,
       "interacoes": 0
     },
     {
@@ -1475,9 +1475,9 @@
       "segundos": 32.416,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 344,
+      "views": 347,
       "alcance": null,
-      "tempo_medio_ms": 4864,
+      "tempo_medio_ms": 4844,
       "interacoes": 0
     },
     {
@@ -1540,9 +1540,9 @@
       "segundos": 40.791,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 478,
+      "views": 479,
       "alcance": null,
-      "tempo_medio_ms": 9710,
+      "tempo_medio_ms": 9689,
       "interacoes": 1
     },
     {
