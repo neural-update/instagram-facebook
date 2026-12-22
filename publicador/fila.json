@@ -10663,8 +10663,9 @@
     "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/68c42619-b264-4643-ba81-c2a169ae2e51.mp4",
     "legenda": "O primeiro carro em Marte NÃO era grande (era do tamanho de um micro-ondas) 🚙\n\nEm 4 de julho de 1997, a missão Mars Pathfinder pousou em Marte protegida por airbags gigantes. Lá de dentro saiu o Sojourner, um jipinho de 6 rodas e uns 10 kg, do tamanho de um forno de micro-ondas. Ele andava a cerca de 1 cm por segundo, mais devagar que uma formiga. Foi planejado pra funcionar uma semana e funcionou quase três meses. Foi o primeiro veículo com rodas a rodar em outro planeta.\n\n🔖 Salva pra mostrar pra alguém que gosta de Marte.\n👉 Segue o @neuralupdate pra não perder a próxima aula.\n\n📚 Fonte: NASA/JPL (missão Mars Pathfinder).\n\n#marte #nasa #astronomia #ciência #neuralupdate",
     "slug": "pl137-o-carrinho-do-tamanho-de-um-micro-ondas-em-marte",
-    "status": "agendado",
-    "comentario": "🚙 Você sabia que o primeiro carro em Marte era do tamanho de um micro-ondas? 👇"
+    "status": "falhou",
+    "comentario": "🚙 Você sabia que o primeiro carro em Marte era do tamanho de um micro-ondas? 👇",
+    "erro": "Unexpected non-whitespace character after JSON at position 182 (line 1 column 183)"
   },
   {
     "quando": "2026-12-22T18:30:00.000Z",
