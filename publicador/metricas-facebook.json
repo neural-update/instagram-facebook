@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-21T19:10:04.966Z",
+  "gerado_em": "2026-12-22T12:00:19.386Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 232,
-    "curtidas": 232
+    "seguidores": 231,
+    "curtidas": 231
   },
   "pagina_diaria": [
     {
@@ -761,7 +761,11 @@
     },
     {
       "d": "2026-12-21",
-      "views": 675
+      "views": 1707
+    },
+    {
+      "d": "2026-12-22",
+      "views": 108
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1410,6 +1414,11 @@
       "d": "2026-12-21",
       "valor": 0.01,
       "moeda": "USD"
+    },
+    {
+      "d": "2026-12-22",
+      "valor": 0,
+      "moeda": "USD"
     }
   ],
   "ganhos_metrica": "content_monetization_earnings",
@@ -1420,16 +1429,68 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "2013991966643525",
+      "quando": "2026-12-22T11:01:39+0000",
+      "titulo": "Acharam num asteroide as peças da ENERGIA que te mantém vivo (e não foi na Terra) ☄️",
+      "link": "https://www.facebook.com/reel/2013991966643525/",
+      "segundos": 38.291,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 76,
+      "alcance": null,
+      "tempo_medio_ms": 8741,
+      "interacoes": 0
+    },
+    {
+      "id": "2552121231950269",
+      "quando": "2026-12-22T11:01:30+0000",
+      "titulo": "Acharam num asteroide as peças da ENERGIA que te mantém vivo (e não foi na Terra) ☄️",
+      "link": "https://www.facebook.com/reel/2552121231950269/",
+      "segundos": 38.291,
+      "curtidas": 2,
+      "comentarios": 0,
+      "views": 157,
+      "alcance": null,
+      "tempo_medio_ms": 5862,
+      "interacoes": 0
+    },
+    {
+      "id": "1914101770036196",
+      "quando": "2026-12-21T21:02:24+0000",
+      "titulo": "Júpiter tem 4 luas que você VÊ do seu quintal (Galileu viu com uma luneta) 🔭",
+      "link": "https://www.facebook.com/reel/1914101770036196/",
+      "segundos": 32.416,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 259,
+      "alcance": null,
+      "tempo_medio_ms": 5277,
+      "interacoes": 0
+    },
+    {
+      "id": "30128603733461840",
+      "quando": "2026-12-21T21:02:15+0000",
+      "titulo": "Júpiter tem 4 luas que você VÊ do seu quintal (Galileu viu com uma luneta) 🔭",
+      "link": "https://www.facebook.com/reel/30128603733461840/",
+      "segundos": 32.416,
+      "curtidas": 4,
+      "comentarios": 0,
+      "views": 344,
+      "alcance": null,
+      "tempo_medio_ms": 4864,
+      "interacoes": 0
+    },
+    {
       "id": "4700412036946364",
       "quando": "2026-12-21T17:02:07+0000",
       "titulo": "Os primeiros a dar a volta na Lua NÃO foram astronautas (foram duas tartarugas) 🐢",
       "link": "https://www.facebook.com/reel/4700412036946364/",
       "segundos": 34.083,
-      "curtidas": 1,
+      "curtidas": 2,
       "comentarios": 0,
-      "views": 42,
+      "views": 251,
       "alcance": null,
-      "tempo_medio_ms": 4888,
+      "tempo_medio_ms": 5761,
       "interacoes": 0
     },
     {
@@ -1438,11 +1499,11 @@
       "titulo": "Os primeiros a dar a volta na Lua NÃO foram astronautas (foram duas tartarugas) 🐢",
       "link": "https://www.facebook.com/reel/2375243036589870/",
       "segundos": 34.083,
-      "curtidas": 1,
+      "curtidas": 3,
       "comentarios": 0,
-      "views": 107,
+      "views": 232,
       "alcance": null,
-      "tempo_medio_ms": 5411,
+      "tempo_medio_ms": 6798,
       "interacoes": 0
     },
     {
@@ -1453,9 +1514,9 @@
       "segundos": 42.041,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 220,
+      "views": 224,
       "alcance": null,
-      "tempo_medio_ms": 7580,
+      "tempo_medio_ms": 7749,
       "interacoes": 0
     },
     {
@@ -1466,9 +1527,9 @@
       "segundos": 42.041,
       "curtidas": 6,
       "comentarios": 0,
-      "views": 249,
+      "views": 255,
       "alcance": null,
-      "tempo_medio_ms": 6416,
+      "tempo_medio_ms": 6375,
       "interacoes": 1
     },
     {
@@ -1479,9 +1540,9 @@
       "segundos": 40.791,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 476,
+      "views": 478,
       "alcance": null,
-      "tempo_medio_ms": 9615,
+      "tempo_medio_ms": 9710,
       "interacoes": 1
     },
     {
@@ -1518,9 +1579,9 @@
       "segundos": 37.625,
       "curtidas": 3,
       "comentarios": 1,
-      "views": 341,
+      "views": 343,
       "alcance": null,
-      "tempo_medio_ms": 12081,
+      "tempo_medio_ms": 12019,
       "interacoes": 2
     },
     {
@@ -1544,9 +1605,9 @@
       "segundos": 36.166,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 214,
+      "views": 215,
       "alcance": null,
-      "tempo_medio_ms": 8949,
+      "tempo_medio_ms": 8934,
       "interacoes": 0
     },
     {
@@ -1557,9 +1618,9 @@
       "segundos": 36.208,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 295,
+      "views": 296,
       "alcance": null,
-      "tempo_medio_ms": 8145,
+      "tempo_medio_ms": 8121,
       "interacoes": 0
     },
     {
@@ -1570,9 +1631,9 @@
       "segundos": 36.208,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 274,
+      "views": 276,
       "alcance": null,
-      "tempo_medio_ms": 7780,
+      "tempo_medio_ms": 7729,
       "interacoes": 0
     },
     {
@@ -1609,9 +1670,9 @@
       "segundos": 41.833,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 210,
+      "views": 211,
       "alcance": null,
-      "tempo_medio_ms": 6889,
+      "tempo_medio_ms": 6857,
       "interacoes": 0
     },
     {
@@ -1648,9 +1709,9 @@
       "segundos": 38.833,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 232,
+      "views": 233,
       "alcance": null,
-      "tempo_medio_ms": 4182,
+      "tempo_medio_ms": 4166,
       "interacoes": 0
     },
     {
@@ -1661,9 +1722,9 @@
       "segundos": 36.416,
       "curtidas": 10,
       "comentarios": 0,
-      "views": 276,
+      "views": 278,
       "alcance": null,
-      "tempo_medio_ms": 11014,
+      "tempo_medio_ms": 10927,
       "interacoes": 1
     },
     {
@@ -1765,9 +1826,9 @@
       "segundos": 40.25,
       "curtidas": 60,
       "comentarios": 1,
-      "views": 3809,
+      "views": 3810,
       "alcance": null,
-      "tempo_medio_ms": 15913,
+      "tempo_medio_ms": 15920,
       "interacoes": 2
     },
     {
@@ -1999,9 +2060,9 @@
       "segundos": 39.583,
       "curtidas": 8,
       "comentarios": 0,
-      "views": 435,
+      "views": 436,
       "alcance": null,
-      "tempo_medio_ms": 11184,
+      "tempo_medio_ms": 11159,
       "interacoes": 1
     },
     {
@@ -2103,9 +2164,9 @@
       "segundos": 36.75,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 282,
+      "views": 283,
       "alcance": null,
-      "tempo_medio_ms": 4398,
+      "tempo_medio_ms": 4391,
       "interacoes": 0
     },
     {
@@ -2116,7 +2177,7 @@
       "segundos": 36.75,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 266,
+      "views": 268,
       "alcance": null,
       "tempo_medio_ms": 4047,
       "interacoes": 0
@@ -2220,9 +2281,9 @@
       "segundos": 40.791,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 223,
+      "views": 224,
       "alcance": null,
-      "tempo_medio_ms": 7063,
+      "tempo_medio_ms": 7052,
       "interacoes": 0
     },
     {
@@ -2311,9 +2372,9 @@
       "segundos": 40.5,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 735,
+      "views": 736,
       "alcance": null,
-      "tempo_medio_ms": 9170,
+      "tempo_medio_ms": 9156,
       "interacoes": 1
     },
     {
@@ -3728,9 +3789,9 @@
       "segundos": 11.583,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 2,
+      "views": 3,
       "alcance": null,
-      "tempo_medio_ms": 3910,
+      "tempo_medio_ms": 3324,
       "interacoes": 0
     },
     {
@@ -3951,7 +4012,7 @@
       "comentarios": 0,
       "views": 317,
       "alcance": null,
-      "tempo_medio_ms": 6605,
+      "tempo_medio_ms": 6582,
       "interacoes": 0
     },
     {
@@ -3965,58 +4026,6 @@
       "views": 363,
       "alcance": null,
       "tempo_medio_ms": 6811,
-      "interacoes": 0
-    },
-    {
-      "id": "984901574274971",
-      "quando": "2026-11-18T17:11:55+0000",
-      "titulo": "Esse cometa tem formato de patinho de borracha, com cabeça e corpo.",
-      "link": "https://www.facebook.com/reel/984901574274971/",
-      "segundos": 36.333,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 3,
-      "alcance": null,
-      "tempo_medio_ms": 13325,
-      "interacoes": 0
-    },
-    {
-      "id": "1158037476722006",
-      "quando": "2026-11-18T11:11:08+0000",
-      "titulo": "Hoje de manhã, às 7h16, a Voyager 1 chegou a um dia-luz da Terra.",
-      "link": "https://www.facebook.com/reel/1158037476722006/",
-      "segundos": 39.583,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 229,
-      "alcance": null,
-      "tempo_medio_ms": 5002,
-      "interacoes": 2
-    },
-    {
-      "id": "4192705441028093",
-      "quando": "2026-11-17T21:11:03+0000",
-      "titulo": "A Lua nascendo parece enorme, mas ela não aumentou nada.",
-      "link": "https://www.facebook.com/reel/4192705441028093/",
-      "segundos": 34.041,
-      "curtidas": 2,
-      "comentarios": 0,
-      "views": 323,
-      "alcance": null,
-      "tempo_medio_ms": 7663,
-      "interacoes": 0
-    },
-    {
-      "id": "1635810534949674",
-      "quando": "2026-11-17T17:11:03+0000",
-      "titulo": "Esse anel não devia existir, e quem achou foi um astrônomo brasileiro.",
-      "link": "https://www.facebook.com/reel/1635810534949674/",
-      "segundos": 38.125,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 261,
-      "alcance": null,
-      "tempo_medio_ms": 6722,
       "interacoes": 0
     }
   ],
