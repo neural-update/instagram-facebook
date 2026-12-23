@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-22T16:56:49.127Z",
+  "gerado_em": "2026-12-23T01:27:39.633Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 231,
-    "curtidas": 231
+    "seguidores": 234,
+    "curtidas": 234
   },
   "pagina_diaria": [
     {
@@ -765,7 +765,7 @@
     },
     {
       "d": "2026-12-22",
-      "views": 464
+      "views": 1288
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1417,7 +1417,7 @@
     },
     {
       "d": "2026-12-22",
-      "valor": 0,
+      "valor": 0.01,
       "moeda": "USD"
     }
   ],
@@ -1429,6 +1429,45 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "1899746791060111",
+      "quando": "2026-12-22T21:01:29+0000",
+      "titulo": "Quarta, 23/12, tem SUPERLUA de Natal (a Lua cheia mais perto do ano) 🌕",
+      "link": "https://www.facebook.com/reel/1899746791060111/",
+      "segundos": 36.916,
+      "curtidas": 6,
+      "comentarios": 0,
+      "views": 219,
+      "alcance": null,
+      "tempo_medio_ms": 7459,
+      "interacoes": 0
+    },
+    {
+      "id": "1622273413271399",
+      "quando": "2026-12-22T21:01:19+0000",
+      "titulo": "Quarta, 23/12, tem SUPERLUA de Natal (a Lua cheia mais perto do ano) 🌕",
+      "link": "https://www.facebook.com/reel/1622273413271399/",
+      "segundos": 36.916,
+      "curtidas": 4,
+      "comentarios": 0,
+      "views": 218,
+      "alcance": null,
+      "tempo_medio_ms": 9851,
+      "interacoes": 0
+    },
+    {
+      "id": "2997959100590338",
+      "quando": "2026-12-22T17:01:16+0000",
+      "titulo": "O primeiro carro em Marte NÃO era grande (era do tamanho de um micro-ondas) 🚙",
+      "link": "https://www.facebook.com/reel/2997959100590338/",
+      "segundos": 35.5,
+      "curtidas": 5,
+      "comentarios": 0,
+      "views": 373,
+      "alcance": null,
+      "tempo_medio_ms": 10722,
+      "interacoes": 0
+    },
+    {
       "id": "2013991966643525",
       "quando": "2026-12-22T11:01:39+0000",
       "titulo": "Acharam num asteroide as peças da ENERGIA que te mantém vivo (e não foi na Terra) ☄️",
@@ -1436,9 +1475,9 @@
       "segundos": 38.291,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 213,
+      "views": 215,
       "alcance": null,
-      "tempo_medio_ms": 8568,
+      "tempo_medio_ms": 8642,
       "interacoes": 0
     },
     {
@@ -1449,9 +1488,9 @@
       "segundos": 38.291,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 235,
+      "views": 239,
       "alcance": null,
-      "tempo_medio_ms": 5913,
+      "tempo_medio_ms": 5881,
       "interacoes": 0
     },
     {
@@ -1475,9 +1514,9 @@
       "segundos": 32.416,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 347,
+      "views": 349,
       "alcance": null,
-      "tempo_medio_ms": 4844,
+      "tempo_medio_ms": 4847,
       "interacoes": 0
     },
     {
@@ -1501,9 +1540,9 @@
       "segundos": 34.083,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 232,
+      "views": 233,
       "alcance": null,
-      "tempo_medio_ms": 6798,
+      "tempo_medio_ms": 6778,
       "interacoes": 0
     },
     {
@@ -1943,9 +1982,9 @@
       "segundos": 39.916,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 38,
+      "views": 39,
       "alcance": null,
-      "tempo_medio_ms": 6415,
+      "tempo_medio_ms": 6252,
       "interacoes": 1
     },
     {
@@ -3061,9 +3100,9 @@
       "segundos": 39.333,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 298,
+      "views": 299,
       "alcance": null,
-      "tempo_medio_ms": 9977,
+      "tempo_medio_ms": 9940,
       "interacoes": 1
     },
     {
@@ -3217,9 +3256,9 @@
       "segundos": 16.75,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 6,
+      "views": 7,
       "alcance": null,
-      "tempo_medio_ms": 3227,
+      "tempo_medio_ms": 2920,
       "interacoes": 0
     },
     {
@@ -3828,9 +3867,9 @@
       "segundos": 12.71,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 2,
+      "views": 3,
       "alcance": null,
-      "tempo_medio_ms": 6475,
+      "tempo_medio_ms": 4503,
       "interacoes": 0
     },
     {
