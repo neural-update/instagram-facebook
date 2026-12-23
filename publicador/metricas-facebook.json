@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-23T13:42:57.723Z",
+  "gerado_em": "2026-12-23T16:43:50.181Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
@@ -765,11 +765,11 @@
     },
     {
       "d": "2026-12-22",
-      "views": 1309
+      "views": 1312
     },
     {
       "d": "2026-12-23",
-      "views": 428
+      "views": 446
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1445,9 +1445,9 @@
       "segundos": 37.416,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 208,
+      "views": 214,
       "alcance": null,
-      "tempo_medio_ms": 4183,
+      "tempo_medio_ms": 4173,
       "interacoes": 0
     },
     {
@@ -1458,9 +1458,9 @@
       "segundos": 37.416,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 217,
+      "views": 220,
       "alcance": null,
-      "tempo_medio_ms": 4319,
+      "tempo_medio_ms": 4475,
       "interacoes": 0
     },
     {
@@ -1471,7 +1471,7 @@
       "segundos": 36.916,
       "curtidas": 6,
       "comentarios": 0,
-      "views": 224,
+      "views": 225,
       "alcance": null,
       "tempo_medio_ms": 7322,
       "interacoes": 0
@@ -1484,9 +1484,9 @@
       "segundos": 36.916,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 223,
+      "views": 226,
       "alcance": null,
-      "tempo_medio_ms": 9640,
+      "tempo_medio_ms": 9554,
       "interacoes": 0
     },
     {
@@ -1497,9 +1497,9 @@
       "segundos": 35.5,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 383,
+      "views": 385,
       "alcance": null,
-      "tempo_medio_ms": 10639,
+      "tempo_medio_ms": 10615,
       "interacoes": 0
     },
     {
@@ -1616,7 +1616,7 @@
       "comentarios": 0,
       "views": 480,
       "alcance": null,
-      "tempo_medio_ms": 9689,
+      "tempo_medio_ms": 9695,
       "interacoes": 1
     },
     {
@@ -2303,9 +2303,9 @@
       "segundos": 40.375,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 237,
+      "views": 238,
       "alcance": null,
-      "tempo_medio_ms": 7237,
+      "tempo_medio_ms": 7204,
       "interacoes": 0
     },
     {
