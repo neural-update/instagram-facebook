@@ -10796,7 +10796,10 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-dia/story-noticia-2026-12-23.png",
     "legenda": "",
     "slug": "story-noticia-2026-12-23",
-    "status": "agendado"
+    "status": "publicado",
+    "id_instagram": "17893649376666341",
+    "publicado_em": "2026-12-23T11:11:16.947Z",
+    "id_facebook": "2217881798797832"
   },
   {
     "quando": "2026-12-23T14:00:00.000Z",
