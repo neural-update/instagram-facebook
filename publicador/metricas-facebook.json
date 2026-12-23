@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-23T01:27:39.633Z",
+  "gerado_em": "2026-12-23T13:42:57.723Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
@@ -765,7 +765,11 @@
     },
     {
       "d": "2026-12-22",
-      "views": 1288
+      "views": 1309
+    },
+    {
+      "d": "2026-12-23",
+      "views": 428
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1419,6 +1423,11 @@
       "d": "2026-12-22",
       "valor": 0.01,
       "moeda": "USD"
+    },
+    {
+      "d": "2026-12-23",
+      "valor": 0,
+      "moeda": "USD"
     }
   ],
   "ganhos_metrica": "content_monetization_earnings",
@@ -1429,6 +1438,32 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "1472769348364081",
+      "quando": "2026-12-23T11:01:12+0000",
+      "titulo": "Um telescópio achou MILHARES de possíveis planetas novos (sem ver nenhum deles) 🪐",
+      "link": "https://www.facebook.com/reel/1472769348364081/",
+      "segundos": 37.416,
+      "curtidas": 4,
+      "comentarios": 0,
+      "views": 208,
+      "alcance": null,
+      "tempo_medio_ms": 4183,
+      "interacoes": 0
+    },
+    {
+      "id": "2121195158561621",
+      "quando": "2026-12-23T11:01:03+0000",
+      "titulo": "Um telescópio achou MILHARES de possíveis planetas novos (sem ver nenhum deles) 🪐",
+      "link": "https://www.facebook.com/reel/2121195158561621/",
+      "segundos": 37.416,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 217,
+      "alcance": null,
+      "tempo_medio_ms": 4319,
+      "interacoes": 0
+    },
+    {
       "id": "1899746791060111",
       "quando": "2026-12-22T21:01:29+0000",
       "titulo": "Quarta, 23/12, tem SUPERLUA de Natal (a Lua cheia mais perto do ano) 🌕",
@@ -1436,9 +1471,9 @@
       "segundos": 36.916,
       "curtidas": 6,
       "comentarios": 0,
-      "views": 219,
+      "views": 224,
       "alcance": null,
-      "tempo_medio_ms": 7459,
+      "tempo_medio_ms": 7322,
       "interacoes": 0
     },
     {
@@ -1449,9 +1484,9 @@
       "segundos": 36.916,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 218,
+      "views": 223,
       "alcance": null,
-      "tempo_medio_ms": 9851,
+      "tempo_medio_ms": 9640,
       "interacoes": 0
     },
     {
@@ -1462,9 +1497,9 @@
       "segundos": 35.5,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 373,
+      "views": 383,
       "alcance": null,
-      "tempo_medio_ms": 10722,
+      "tempo_medio_ms": 10639,
       "interacoes": 0
     },
     {
@@ -1540,9 +1575,9 @@
       "segundos": 34.083,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 233,
+      "views": 234,
       "alcance": null,
-      "tempo_medio_ms": 6778,
+      "tempo_medio_ms": 6762,
       "interacoes": 0
     },
     {
@@ -1579,7 +1614,7 @@
       "segundos": 40.791,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 479,
+      "views": 480,
       "alcance": null,
       "tempo_medio_ms": 9689,
       "interacoes": 1
@@ -1670,9 +1705,9 @@
       "segundos": 36.208,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 276,
+      "views": 277,
       "alcance": null,
-      "tempo_medio_ms": 7729,
+      "tempo_medio_ms": 7763,
       "interacoes": 0
     },
     {
@@ -1904,9 +1939,9 @@
       "segundos": 40.166,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 241,
+      "views": 242,
       "alcance": null,
-      "tempo_medio_ms": 7211,
+      "tempo_medio_ms": 7236,
       "interacoes": 0
     },
     {
@@ -2177,9 +2212,9 @@
       "segundos": 31.25,
       "curtidas": 25,
       "comentarios": 0,
-      "views": 4969,
+      "views": 4970,
       "alcance": null,
-      "tempo_medio_ms": 14734,
+      "tempo_medio_ms": 14730,
       "interacoes": 0
     },
     {
@@ -3321,9 +3356,9 @@
       "segundos": 17.88,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 3,
+      "views": 4,
       "alcance": null,
-      "tempo_medio_ms": 3244,
+      "tempo_medio_ms": 2449,
       "interacoes": 0
     },
     {
@@ -3592,7 +3627,7 @@
       "titulo": "Uma nave chegou pra ver o ESTRAGO no asteroide que a gente empurrou (amanhã tem foto ao vivo) ☄️",
       "link": "https://www.facebook.com/reel/1511604417747646/",
       "segundos": 42.25,
-      "curtidas": 9,
+      "curtidas": 8,
       "comentarios": 0,
       "views": 504,
       "alcance": null,
