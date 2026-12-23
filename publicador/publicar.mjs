@@ -14,6 +14,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { legendaFacebook } from './legenda-facebook.mjs';
+import { achaPublicado, leJson } from './resposta-meta.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const FILA = path.join(AQUI, 'fila.json');
@@ -114,7 +115,26 @@ async function post(url, params) {
   const u = new URL(url);
   for (const [k, v] of Object.entries(params)) u.searchParams.set(k, v);
   const r = await fetch(u, { method: 'POST' });
-  return r.json();
+  return leJson(r);
+}
+
+// 23/12/2026: em 22/12 o Reel das 14h SAIU no Insta, mas a Meta respondeu ao media_publish com um
+// texto que não era JSON válido. O robô marcou "falhou" num post que estava no ar, e quem lesse a
+// fila publicaria de novo. Agora, na dúvida, ele pergunta ao Instagram antes de dizer que falhou.
+async function jaEstaNoAr(item, desde) {
+  if (item.tipo === 'story') return null;   // Story não tem legenda pra comparar
+  for (let i = 0; i < 3; i++) {
+    await dorme(10000);
+    try {
+      const u = new URL(`${API}/${IG_USER_ID}/media`);
+      u.searchParams.set('fields', 'id,caption,timestamp');
+      u.searchParams.set('limit', '10');
+      u.searchParams.set('access_token', IG_TOKEN);
+      const id = achaPublicado((await leJson(await fetch(u))).data, item.legenda, desde);
+      if (id) return id;
+    } catch (e) { console.error(`  não deu pra conferir no Instagram: ${e.message}`); }
+  }
+  return null;
 }
 
 // Confere de quem é o token ANTES de publicar. Vale o round-trip: é o que
@@ -123,7 +143,7 @@ async function confereConta() {
   const u = new URL(`${API}/${IG_USER_ID}`);
   u.searchParams.set('fields', 'username');
   u.searchParams.set('access_token', IG_TOKEN);
-  const d = await (await fetch(u)).json();
+  const d = await leJson(await fetch(u));
   if (d.error) throw new Error(`token inválido: ${d.error.message}`);
   if (d.username !== CONTA) {
     throw new Error(`ABORTADO: o token é da conta @${d.username}, mas esperávamos @${CONTA}.`);
@@ -156,7 +176,7 @@ async function criaCarrossel(item) {
     const u = new URL(`${API}/${c.id}`);
     u.searchParams.set('fields', 'status_code');
     u.searchParams.set('access_token', IG_TOKEN);
-    const s = await (await fetch(u)).json();
+    const s = await leJson(await fetch(u));
     if (s.status_code === 'FINISHED') break;
     if (s.status_code === 'ERROR') throw new Error('processamento do carrossel falhou');
     await dorme(5000);
@@ -203,7 +223,7 @@ async function publica(item) {
       const u = new URL(`${API}/${creation}`);
       u.searchParams.set('fields', 'status_code');
       u.searchParams.set('access_token', IG_TOKEN);
-      const s = await (await fetch(u)).json();
+      const s = await leJson(await fetch(u));
       if (s.status_code === 'FINISHED') break;
       if (s.status_code === 'ERROR') throw new Error('processamento do vídeo falhou');
       if (i === 59) throw new Error('tempo esgotado esperando o vídeo processar');
@@ -236,7 +256,7 @@ async function tokenDaPagina() {
   const u = new URL(`${API}/${PAGINA_FB}`);
   u.searchParams.set('fields', 'access_token');
   u.searchParams.set('access_token', IG_TOKEN);
-  const d = await (await fetch(u)).json();
+  const d = await leJson(await fetch(u));
   if (!d.access_token) throw new Error(`token da Página: ${d.error?.message || 'não veio'}`);
   tokenPagina = d.access_token;
   return tokenPagina;
@@ -275,7 +295,7 @@ async function statusDoVideo(videoId, tk) {
   const u = new URL(`${API}/${videoId}`);
   u.searchParams.set('fields', 'status');
   u.searchParams.set('access_token', tk);
-  return (await (await fetch(u)).json()).status || {};
+  return (await leJson(await fetch(u))).status || {};
 }
 
 async function esperaProcessar(videoId, tk) {
@@ -315,9 +335,9 @@ async function publicaNoFacebook(item) {
   const ini = await post(`${API}/${PAGINA_FB}/video_reels`, { upload_phase: 'start', access_token: tk });
   if (!ini.video_id) throw new Error(`start: ${JSON.stringify(ini).slice(0, 200)}`);
   const midiaFb = item.midia_facebook || item.midia;
-  const up = await (await fetch(`https://rupload.facebook.com/video-upload/v21.0/${ini.video_id}`, {
+  const up = await leJson(await fetch(`https://rupload.facebook.com/video-upload/v21.0/${ini.video_id}`, {
     method: 'POST', headers: { Authorization: `OAuth ${tk}`, file_url: midiaFb },
-  })).json();
+  }));
   if (!up.success) throw new Error(`upload: ${JSON.stringify(up).slice(0, 200)}`);
   await esperaProcessar(ini.video_id, tk);   // NUNCA publicar antes disso - e a causa dos 0 views
   const fim = await post(`${API}/${PAGINA_FB}/video_reels`, {
@@ -426,9 +446,18 @@ for (const item of vencidos) {
     mudou = true;
     continue;
   }
+  const inicio = Date.now();
   try {
     console.log(`publicando ${item.quando} (${item.tipo})…`);
-    const id = await publica(item);
+    let id;
+    try {
+      id = await publica(item);
+    } catch (e) {
+      id = await jaEstaNoAr(item, inicio);
+      if (!id) throw e;
+      item.aviso = `a Meta respondeu com erro, mas o post está no ar: ${String(e.message || e).slice(0, 200)}`;
+      console.error(`  ⚠️ ${item.aviso}`);
+    }
     item.status = 'publicado';
     item.id_instagram = id;
     item.publicado_em = new Date().toISOString();
