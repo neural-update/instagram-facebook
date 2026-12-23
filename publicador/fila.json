@@ -10753,8 +10753,11 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-lua-3d.jpg",
     "legenda": "",
     "slug": "story-produto-pergunta-lua-3d-2026-12-22",
-    "status": "agendado",
-    "origem": "stories-produto (padrao)"
+    "status": "publicado",
+    "origem": "stories-produto (padrao)",
+    "id_instagram": "18447059920197809",
+    "publicado_em": "2026-12-23T00:00:44.177Z",
+    "id_facebook": "1885830779281270"
   },
   {
     "quando": "2026-12-23T10:00:00.000Z",
