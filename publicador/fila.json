@@ -11183,5 +11183,39 @@
     "slug": "story-produto-antes-depois-projetor-2027-01-03",
     "status": "agendado",
     "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2026-12-25T17:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/6d8cd452-dd02-4b10-9781-109e0e57b1a3.mp4",
+    "slug": "pl140-o-telescopio-lancado-no-natal",
+    "status": "agendado",
+    "legenda": "O maior telescópio do espaço foi um PRESENTE DE NATAL (e podia não ter aberto) 🎁\n\nO James Webb foi lançado em 25 de dezembro de 2021, num foguete que saiu da Guiana Francesa, vizinha do Amapá. Ele era grande demais pra caber no foguete, então foi dobrado e se abriu no espaço, a caminho de um ponto a 1,5 milhão de km da Terra, longe demais pra uma missão de conserto. Deu certo, e as primeiras imagens saíram em julho de 2022.\n\n🔖 Salva essa aula.\n👉 Segue o @neuralupdate.\n\n📚 Fonte: NASA e ESA (missão Webb).\n📷 NASA/Chris Gunn; NASA/Bill Ingalls; NASA, ESA, CSA, STScI; animações NASA's Goddard Space Flight Center e NASA/Goddard Conceptual Image Lab. Última cena ilustrada por IA.\n\n#jameswebb #natal #espaco #astronomia #neuralupdate",
+    "comentario": "🎁 Qual foto do Webb você mais gostou até hoje? 👇"
+  },
+  {
+    "quando": "2026-12-25T17:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/07c7ed9b-4a66-452f-acae-99ff814ce346.png",
+    "legenda": "",
+    "slug": "story-aula-2026-12-25",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-25T21:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/43fa4cc8-43d3-4b61-8b1d-8a72bf47aaf6.mp4",
+    "slug": "vr-o-feliz-natal-que-nunca-vai-chegar",
+    "status": "agendado",
+    "legenda": "Existe um FELIZ NATAL que nunca vai chegar (nem na velocidade da luz) 🎄\n\nSe você mandasse um recado de Natal num raio de luz, ele nunca alcançaria as galáxias mais distantes. O espaço está se expandindo cada vez mais rápido, e existe um limite que a luz que sai agora não consegue vencer. A gente ainda vê muitas dessas galáxias porque a luz delas saiu há muito tempo.\n\n📤 Manda o seu feliz Natal pra quem está pertinho.\n👉 Segue o @neuralupdate.\n\n📚 Fontes: Davis e Lineweaver, \"Expanding Confusion\"; NASA.\n📷 NASA, ESA, S. Beckwith (STScI) e equipe HUDF; NASA (Lua, Júpiter, Saturno e Rio à noite). Com cenas ilustradas por IA.\n\n#natal #universo #espaco #astronomia #neuralupdate",
+    "comentario": "🎄 Pra quem você vai mandar o seu feliz Natal hoje? 👇"
+  },
+  {
+    "quando": "2026-12-25T21:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/a2a1f415-5236-41d5-9939-3fcb8a444ca9.png",
+    "legenda": "",
+    "slug": "story-pergunta-2026-12-25",
+    "status": "agendado"
   }
 ]
