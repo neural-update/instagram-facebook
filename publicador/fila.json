@@ -10918,8 +10918,9 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-telescopio.jpg",
     "legenda": "",
     "slug": "story-produto-pergunta-telescopio-2026-12-23",
-    "status": "agendado",
-    "origem": "stories-produto (padrao)"
+    "status": "falhou",
+    "origem": "stories-produto (padrao)",
+    "erro": "publish: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"Não foi possível encontrar a mídia com 17.887.523.178.629.830.\",\"error_user_title\":\"Mídia não encontrada\",\"fbtrace_id\":\"ACXOKhgcyJKGxUEjNqRr2wh\"}}"
   },
   {
     "quando": "2026-12-24T10:00:00.000Z",
