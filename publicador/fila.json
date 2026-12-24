@@ -11078,6 +11078,21 @@
     "origem": "stories-produto (padrao)"
   },
   {
+    "quando": "2026-12-25T10:00:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-25dez-em-marte-tambem-neva",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-em-marte-tambem-neva/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-em-marte-tambem-neva/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-em-marte-tambem-neva/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-em-marte-tambem-neva/04.jpg"
+    ],
+    "legenda": "Em Marte também neva. E o floco de neve de lá tem forma de cubo.\n\nA neve que chega ao chão de Marte não é de água. É de gás carbônico congelado, o gelo-seco. Pelos cálculos dos cientistas, cada floco é um cubinho mais fino que um fio de cabelo.\n\nEla só cai nos lugares mais gelados de Marte, perto dos polos. Lá, a temperatura pode chegar a 123 graus abaixo de zero. Em alguns pontos, a camada pode chegar a cerca de 1 metro.\n\nA foto mostra dunas de areia em Marte, vistas de cima. O chão em volta está coberto de geada. Quando a primavera chega, esse gelo vira gás e some no ar. Natal com neve, só que em outro planeta. ❄️\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/JPL-Caltech/University of Arizona (câmera HiRISE, sonda Mars Reconnaissance Orbiter, cores realçadas)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Você imaginava neve em forma de cubo? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
     "quando": "2026-12-25T11:00:00.000Z",
     "tipo": "reels",
     "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/183b6eba-8b0b-4dec-8118-558c47ee977d.mp4",
@@ -11092,6 +11107,21 @@
     "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/e11530a1-6a7b-4d7e-88f8-b32294c5d721.png",
     "legenda": "",
     "slug": "story-noticia-2026-12-25",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-25T14:00:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-25dez-plutao-pintou-a-propria-lua",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-plutao-pintou-a-propria-lua/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-plutao-pintou-a-propria-lua/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-plutao-pintou-a-propria-lua/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-plutao-pintou-a-propria-lua/04.jpg"
+    ],
+    "legenda": "Plutão pintou a própria lua de vermelho. A mancha está lá no alto da foto.\n\nEssa é Caronte, a maior lua de Plutão, com uns 1.200 km de largura. A tinta vem do ar de Plutão: um gás chamado metano escapa dele, viaja pelo espaço e parte acaba caindo na lua.\n\nNo polo de Caronte, o inverno dura uns 100 anos e chega a 257 graus abaixo de zero. O gás congela e fica grudado no chão. Quando o Sol volta, a luz transforma o que sobrou numa crosta avermelhada.\n\nIsso se repete há milhões de anos, uma camada fininha por vez. Quem fotografou foi a sonda New Horizons, da NASA, em julho de 2015. Foi a única nave que já passou por lá. 🔴\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/JHUAPL/SwRI (sonda New Horizons, cores realçadas)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Já tinha visto a lua vermelha de Plutão? 👇",
+    "origem": "carrossel/de-facebook.js",
     "status": "agendado"
   },
   {
@@ -11112,6 +11142,21 @@
     "status": "agendado"
   },
   {
+    "quando": "2026-12-25T18:30:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-25dez-a-guirlanda-de-natal-do-hubble",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-a-guirlanda-de-natal-do-hubble/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-a-guirlanda-de-natal-do-hubble/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-a-guirlanda-de-natal-do-hubble/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-a-guirlanda-de-natal-do-hubble/04.jpg"
+    ],
+    "legenda": "Essa estrela pisca como luz de Natal. E em volta dela tem uma guirlanda.\n\nO nome dela é RS Puppis. Ela fica mais forte e mais fraca sem parar, num ciclo de umas 6 semanas. É cerca de 200 vezes mais larga que o Sol e, em média, 15 mil vezes mais luminosa.\n\nA guirlanda é uma nuvem de poeira, acesa pela luz da estrela. A nuvem é tão grande que cada clarão demora pra atravessar. O telescópio espacial Hubble tirou fotos em sequência e flagrou a luz andando pela poeira.\n\nOs astrônomos chamam isso de eco de luz. Foi com ele que mediram a distância até lá: uns 6.500 anos-luz. O pisca-pisca que você vê na foto saiu da estrela há milhares de anos. 🎄\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA, ESA e Hubble Heritage Team (STScI/AURA)-Hubble/Europe Collaboration. Agradecimento: H. Bond (STScI e Penn State)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Parece mesmo uma guirlanda? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
     "quando": "2026-12-25T21:00:00.000Z",
     "tipo": "reels",
     "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/43fa4cc8-43d3-4b61-8b1d-8a72bf47aaf6.mp4",
@@ -11126,6 +11171,21 @@
     "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/a2a1f415-5236-41d5-9939-3fcb8a444ca9.png",
     "legenda": "",
     "slug": "story-pergunta-2026-12-25",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-25T22:30:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-25dez-os-tres-reis-magos-estao-no-ceu",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-os-tres-reis-magos-estao-no-ceu/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-os-tres-reis-magos-estao-no-ceu/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-os-tres-reis-magos-estao-no-ceu/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-os-tres-reis-magos-estao-no-ceu/04.jpg"
+    ],
+    "legenda": "Os Três Reis Magos estão no céu nesta noite de Natal. Você conhece eles por outro nome.\n\nSão as Três Marias, aquelas três estrelas em fila. Na tradição popular, elas também são os Três Reis Magos: Gaspar, Melquior e Baltasar, a caminho de Belém. Na foto, feita da Estação Espacial, elas aparecem lado a lado.\n\nComo ver nesta sexta, 25 de dezembro de 2026: a partir das 20h, olha pro leste, o lado onde o Sol nasce. Procura três estrelas juntinhas, com quase o mesmo brilho. À direita delas fica Sirius, a estrela mais brilhante da noite.\n\nAs três são muito maiores que o Sol. E a luz delas viajou mais de mil anos até chegar nos seus olhos. Feliz Natal, de quem passa o ano olhando pro céu com você. ✨\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA (foto feita da Estação Espacial Internacional em junho de 2014, recortada e clareada)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Na sua família, são Três Marias ou Três Reis Magos? 👇",
+    "origem": "carrossel/de-facebook.js",
     "status": "agendado"
   },
   {
@@ -11217,65 +11277,5 @@
     "slug": "story-produto-antes-depois-projetor-2027-01-03",
     "status": "agendado",
     "origem": "stories-produto (ferias-de-verao)"
-  },
-  {
-    "quando": "2026-12-25T10:00:00.000Z",
-    "tipo": "carrossel",
-    "slug": "fb-25dez-em-marte-tambem-neva",
-    "midia": [
-      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-em-marte-tambem-neva/01.jpg",
-      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-em-marte-tambem-neva/02.jpg",
-      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-em-marte-tambem-neva/03.jpg",
-      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-em-marte-tambem-neva/04.jpg"
-    ],
-    "legenda": "Em Marte também neva. E o floco de neve de lá tem forma de cubo.\n\nA neve que chega ao chão de Marte não é de água. É de gás carbônico congelado, o gelo-seco. Pelos cálculos dos cientistas, cada floco é um cubinho mais fino que um fio de cabelo.\n\nEla só cai nos lugares mais gelados de Marte, perto dos polos. Lá, a temperatura pode chegar a 123 graus abaixo de zero. Em alguns pontos, a camada pode chegar a cerca de 1 metro.\n\nA foto mostra dunas de areia em Marte, vistas de cima. O chão em volta está coberto de geada. Quando a primavera chega, esse gelo vira gás e some no ar. Natal com neve, só que em outro planeta. ❄️\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/JPL-Caltech/University of Arizona (câmera HiRISE, sonda Mars Reconnaissance Orbiter, cores realçadas)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
-    "comentario": "Você imaginava neve em forma de cubo? 👇",
-    "origem": "carrossel/de-facebook.js",
-    "status": "agendado"
-  },
-  {
-    "quando": "2026-12-25T14:00:00.000Z",
-    "tipo": "carrossel",
-    "slug": "fb-25dez-plutao-pintou-a-propria-lua",
-    "midia": [
-      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-plutao-pintou-a-propria-lua/01.jpg",
-      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-plutao-pintou-a-propria-lua/02.jpg",
-      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-plutao-pintou-a-propria-lua/03.jpg",
-      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-plutao-pintou-a-propria-lua/04.jpg"
-    ],
-    "legenda": "Plutão pintou a própria lua de vermelho. A mancha está lá no alto da foto.\n\nEssa é Caronte, a maior lua de Plutão, com uns 1.200 km de largura. A tinta vem do ar de Plutão: um gás chamado metano escapa dele, viaja pelo espaço e parte acaba caindo na lua.\n\nNo polo de Caronte, o inverno dura uns 100 anos e chega a 257 graus abaixo de zero. O gás congela e fica grudado no chão. Quando o Sol volta, a luz transforma o que sobrou numa crosta avermelhada.\n\nIsso se repete há milhões de anos, uma camada fininha por vez. Quem fotografou foi a sonda New Horizons, da NASA, em julho de 2015. Foi a única nave que já passou por lá. 🔴\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/JHUAPL/SwRI (sonda New Horizons, cores realçadas)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
-    "comentario": "Já tinha visto a lua vermelha de Plutão? 👇",
-    "origem": "carrossel/de-facebook.js",
-    "status": "agendado"
-  },
-  {
-    "quando": "2026-12-25T18:30:00.000Z",
-    "tipo": "carrossel",
-    "slug": "fb-25dez-a-guirlanda-de-natal-do-hubble",
-    "midia": [
-      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-a-guirlanda-de-natal-do-hubble/01.jpg",
-      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-a-guirlanda-de-natal-do-hubble/02.jpg",
-      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-a-guirlanda-de-natal-do-hubble/03.jpg",
-      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-a-guirlanda-de-natal-do-hubble/04.jpg"
-    ],
-    "legenda": "Essa estrela pisca como luz de Natal. E em volta dela tem uma guirlanda.\n\nO nome dela é RS Puppis. Ela fica mais forte e mais fraca sem parar, num ciclo de umas 6 semanas. É cerca de 200 vezes mais larga que o Sol e, em média, 15 mil vezes mais luminosa.\n\nA guirlanda é uma nuvem de poeira, acesa pela luz da estrela. A nuvem é tão grande que cada clarão demora pra atravessar. O telescópio espacial Hubble tirou fotos em sequência e flagrou a luz andando pela poeira.\n\nOs astrônomos chamam isso de eco de luz. Foi com ele que mediram a distância até lá: uns 6.500 anos-luz. O pisca-pisca que você vê na foto saiu da estrela há milhares de anos. 🎄\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA, ESA e Hubble Heritage Team (STScI/AURA)-Hubble/Europe Collaboration. Agradecimento: H. Bond (STScI e Penn State)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
-    "comentario": "Parece mesmo uma guirlanda? 👇",
-    "origem": "carrossel/de-facebook.js",
-    "status": "agendado"
-  },
-  {
-    "quando": "2026-12-25T22:30:00.000Z",
-    "tipo": "carrossel",
-    "slug": "fb-25dez-os-tres-reis-magos-estao-no-ceu",
-    "midia": [
-      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-os-tres-reis-magos-estao-no-ceu/01.jpg",
-      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-os-tres-reis-magos-estao-no-ceu/02.jpg",
-      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-os-tres-reis-magos-estao-no-ceu/03.jpg",
-      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-25dez-os-tres-reis-magos-estao-no-ceu/04.jpg"
-    ],
-    "legenda": "Os Três Reis Magos estão no céu nesta noite de Natal. Você conhece eles por outro nome.\n\nSão as Três Marias, aquelas três estrelas em fila. Na tradição popular, elas também são os Três Reis Magos: Gaspar, Melquior e Baltasar, a caminho de Belém. Na foto, feita da Estação Espacial, elas aparecem lado a lado.\n\nComo ver nesta sexta, 25 de dezembro de 2026: a partir das 20h, olha pro leste, o lado onde o Sol nasce. Procura três estrelas juntinhas, com quase o mesmo brilho. À direita delas fica Sirius, a estrela mais brilhante da noite.\n\nAs três são muito maiores que o Sol. E a luz delas viajou mais de mil anos até chegar nos seus olhos. Feliz Natal, de quem passa o ano olhando pro céu com você. ✨\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA (foto feita da Estação Espacial Internacional em junho de 2014, recortada e clareada)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
-    "comentario": "Na sua família, são Três Marias ou Três Reis Magos? 👇",
-    "origem": "carrossel/de-facebook.js",
-    "status": "agendado"
   }
 ]
