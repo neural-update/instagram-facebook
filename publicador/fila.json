@@ -11156,5 +11156,22 @@
     "slug": "story-produto-antes-depois-projetor-2027-01-03",
     "status": "agendado",
     "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2026-12-25T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/183b6eba-8b0b-4dec-8118-558c47ee977d.mp4",
+    "slug": "nw-a-arvore-de-natal-no-espaco",
+    "status": "agendado",
+    "legenda": "Tem uma ÁRVORE DE NATAL no espaço (e as luzes são estrelas bebês) 🎄\n\nEm 16 de dezembro, a NASA e o centro do telescópio Chandra mostraram uma nova versão da Nebulosa da Árvore de Natal. É uma nuvem de gás onde nascem estrelas, na constelação do Unicórnio, vizinha de Órion, a uns 2.500 anos-luz daqui. Os pontinhos coloridos são estrelas jovens vistas em raios X. As cores deles foram escolhidas na montagem.\n\n📤 Manda pra alguém neste Natal.\n👉 Segue o @neuralupdate.\n\n📚 Fonte: Chandra X-ray Center (16/12/2026).\n📷 ESO (CC BY 4.0, girada e recortada); raios X NASA/CXC/SAO; NASA/SDO.\n\n#natal #nasa #astronomia #espaco #neuralupdate",
+    "comentario": "🎄 Você conseguiu ver a árvore de primeira? 👇"
+  },
+  {
+    "quando": "2026-12-25T11:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/e11530a1-6a7b-4d7e-88f8-b32294c5d721.png",
+    "legenda": "",
+    "slug": "story-noticia-2026-12-25",
+    "status": "agendado"
   }
 ]
