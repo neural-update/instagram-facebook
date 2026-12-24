@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-23T16:43:50.181Z",
+  "gerado_em": "2026-12-24T16:07:15.407Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 234,
-    "curtidas": 234
+    "seguidores": 248,
+    "curtidas": 248
   },
   "pagina_diaria": [
     {
@@ -769,7 +769,11 @@
     },
     {
       "d": "2026-12-23",
-      "views": 446
+      "views": 2440
+    },
+    {
+      "d": "2026-12-24",
+      "views": 724
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1426,7 +1430,12 @@
     },
     {
       "d": "2026-12-23",
-      "valor": 0,
+      "valor": 0.07,
+      "moeda": "USD"
+    },
+    {
+      "d": "2026-12-24",
+      "valor": 0.01,
       "moeda": "USD"
     }
   ],
@@ -1438,6 +1447,84 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "1117474711309502",
+      "quando": "2026-12-24T11:02:04+0000",
+      "titulo": "O Webb pode ter visto LUAS nascendo (logo abaixo das Três Marias) 🌙",
+      "link": "https://www.facebook.com/reel/1117474711309502/",
+      "segundos": 35.083,
+      "curtidas": 2,
+      "comentarios": 0,
+      "views": 253,
+      "alcance": null,
+      "tempo_medio_ms": 5219,
+      "interacoes": 0
+    },
+    {
+      "id": "2593375677831058",
+      "quando": "2026-12-24T11:01:53+0000",
+      "titulo": "O Webb pode ter visto LUAS nascendo (logo abaixo das Três Marias) 🌙",
+      "link": "https://www.facebook.com/reel/2593375677831058/",
+      "segundos": 35.083,
+      "curtidas": 2,
+      "comentarios": 0,
+      "views": 213,
+      "alcance": null,
+      "tempo_medio_ms": 6439,
+      "interacoes": 0
+    },
+    {
+      "id": "1868175297561659",
+      "quando": "2026-12-23T21:02:10+0000",
+      "titulo": "A Lua que você vê NÃO é a de agora (é de um segundo atrás) 🌕",
+      "link": "https://www.facebook.com/reel/1868175297561659/",
+      "segundos": 40.416,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 209,
+      "alcance": null,
+      "tempo_medio_ms": 7826,
+      "interacoes": 0
+    },
+    {
+      "id": "1199551095866728",
+      "quando": "2026-12-23T21:01:56+0000",
+      "titulo": "A Lua que você vê NÃO é a de agora (é de um segundo atrás) 🌕",
+      "link": "https://www.facebook.com/reel/1199551095866728/",
+      "segundos": 40.416,
+      "curtidas": 32,
+      "comentarios": 0,
+      "views": 1481,
+      "alcance": null,
+      "tempo_medio_ms": 10059,
+      "interacoes": 3
+    },
+    {
+      "id": "1834414614481210",
+      "quando": "2026-12-23T17:02:12+0000",
+      "titulo": "Os cientistas tinham MEDO de afundar na Lua (achavam que era areia movediça) 🌑",
+      "link": "https://www.facebook.com/reel/1834414614481210/",
+      "segundos": 32.125,
+      "curtidas": 6,
+      "comentarios": 0,
+      "views": 277,
+      "alcance": null,
+      "tempo_medio_ms": 7988,
+      "interacoes": 1
+    },
+    {
+      "id": "1760058859464349",
+      "quando": "2026-12-23T17:01:58+0000",
+      "titulo": "Os cientistas tinham MEDO de afundar na Lua (achavam que era areia movediça) 🌑",
+      "link": "https://www.facebook.com/reel/1760058859464349/",
+      "segundos": 32.125,
+      "curtidas": 2,
+      "comentarios": 1,
+      "views": 257,
+      "alcance": null,
+      "tempo_medio_ms": 9864,
+      "interacoes": 1
+    },
+    {
       "id": "1472769348364081",
       "quando": "2026-12-23T11:01:12+0000",
       "titulo": "Um telescópio achou MILHARES de possíveis planetas novos (sem ver nenhum deles) 🪐",
@@ -1445,9 +1532,9 @@
       "segundos": 37.416,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 214,
+      "views": 216,
       "alcance": null,
-      "tempo_medio_ms": 4173,
+      "tempo_medio_ms": 4140,
       "interacoes": 0
     },
     {
@@ -1458,9 +1545,9 @@
       "segundos": 37.416,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 220,
+      "views": 223,
       "alcance": null,
-      "tempo_medio_ms": 4475,
+      "tempo_medio_ms": 4444,
       "interacoes": 0
     },
     {
@@ -1473,7 +1560,7 @@
       "comentarios": 0,
       "views": 225,
       "alcance": null,
-      "tempo_medio_ms": 7322,
+      "tempo_medio_ms": 7292,
       "interacoes": 0
     },
     {
@@ -1484,9 +1571,9 @@
       "segundos": 36.916,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 226,
+      "views": 228,
       "alcance": null,
-      "tempo_medio_ms": 9554,
+      "tempo_medio_ms": 9474,
       "interacoes": 0
     },
     {
@@ -1497,9 +1584,9 @@
       "segundos": 35.5,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 385,
+      "views": 386,
       "alcance": null,
-      "tempo_medio_ms": 10615,
+      "tempo_medio_ms": 10602,
       "interacoes": 0
     },
     {
@@ -1523,9 +1610,9 @@
       "segundos": 38.291,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 239,
+      "views": 242,
       "alcance": null,
-      "tempo_medio_ms": 5881,
+      "tempo_medio_ms": 5880,
       "interacoes": 0
     },
     {
@@ -1536,9 +1623,9 @@
       "segundos": 32.416,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 259,
+      "views": 260,
       "alcance": null,
-      "tempo_medio_ms": 5277,
+      "tempo_medio_ms": 5262,
       "interacoes": 0
     },
     {
@@ -1627,9 +1714,9 @@
       "segundos": 40.791,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 309,
+      "views": 311,
       "alcance": null,
-      "tempo_medio_ms": 8648,
+      "tempo_medio_ms": 8608,
       "interacoes": 0
     },
     {
@@ -1705,9 +1792,9 @@
       "segundos": 36.208,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 277,
+      "views": 279,
       "alcance": null,
-      "tempo_medio_ms": 7763,
+      "tempo_medio_ms": 7723,
       "interacoes": 0
     },
     {
@@ -1796,9 +1883,9 @@
       "segundos": 36.416,
       "curtidas": 10,
       "comentarios": 0,
-      "views": 278,
+      "views": 280,
       "alcance": null,
-      "tempo_medio_ms": 10927,
+      "tempo_medio_ms": 11036,
       "interacoes": 1
     },
     {
@@ -1926,9 +2013,9 @@
       "segundos": 40.166,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 225,
+      "views": 227,
       "alcance": null,
-      "tempo_medio_ms": 6916,
+      "tempo_medio_ms": 6884,
       "interacoes": 0
     },
     {
@@ -2082,9 +2169,9 @@
       "segundos": 37.583,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 290,
+      "views": 292,
       "alcance": null,
-      "tempo_medio_ms": 6457,
+      "tempo_medio_ms": 6426,
       "interacoes": 0
     },
     {
@@ -2251,9 +2338,9 @@
       "segundos": 36.75,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 268,
+      "views": 269,
       "alcance": null,
-      "tempo_medio_ms": 4047,
+      "tempo_medio_ms": 4035,
       "interacoes": 0
     },
     {
@@ -2719,9 +2806,9 @@
       "segundos": 14.916,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 5,
+      "views": 6,
       "alcance": null,
-      "tempo_medio_ms": 13212,
+      "tempo_medio_ms": 10169,
       "interacoes": 0
     },
     {
@@ -3135,9 +3222,9 @@
       "segundos": 39.333,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 299,
+      "views": 300,
       "alcance": null,
-      "tempo_medio_ms": 9940,
+      "tempo_medio_ms": 9907,
       "interacoes": 1
     },
     {
@@ -3837,9 +3924,9 @@
       "segundos": 13.71,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 3,
+      "views": 4,
       "alcance": null,
-      "tempo_medio_ms": 477,
+      "tempo_medio_ms": 368,
       "interacoes": 0
     },
     {
@@ -4292,9 +4379,9 @@
       "segundos": 12,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 9,
+      "views": 10,
       "alcance": null,
-      "tempo_medio_ms": 7877,
+      "tempo_medio_ms": 6571,
       "interacoes": 0
     },
     {
