@@ -2058,5 +2058,18 @@
       "id": "122165558067153806"
     },
     "state": "AGENDADO"
+  },
+  "25dez-em-marte-tambem-neva": {
+    "quando": "2026-12-25T10:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122166524211153806",
+    "foto_id": "122166524211153806",
+    "readback": {
+      "created_time": "2026-12-24T21:51:54+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122166524211153806&set=p.122166524211153806&type=3",
+      "id": "122166524211153806"
+    },
+    "state": "AGENDADO"
   }
 }
