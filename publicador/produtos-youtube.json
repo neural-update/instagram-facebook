@@ -1,6 +1,6 @@
 {
   "_leia": "Textos fixos do robô responde-produto-youtube.mjs. Só sai produto com aprovado_em preenchido (ok do Marcelo). {oi} vira 'Opa, Jackson!' quando o nome é claro, senão 'Opa!'. Nunca pôr link nem a palavra afiliado: no YouTube a resposta só manda pro link da bio. palavras = valem em qualquer video; palavras_so_no_video = palavra comum de astronomia, so vale em video que chama pro produto (campo videos, ou comentario automatico com links?o=yt-<produto>).",
-  "ligado_desde": null,
+  "ligado_desde": "2026-12-25T22:17:16Z",
   "produtos": {
     "projetor": {
       "palavras": [
