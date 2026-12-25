@@ -11357,5 +11357,22 @@
     "comentario": "Você imaginava um asteroide fofo assim? 👇",
     "origem": "carrossel/de-facebook.js",
     "status": "agendado"
+  },
+  {
+    "quando": "2026-12-26T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/3b6d9e12-af7b-4d3b-962f-c445d44d21c1.mp4",
+    "slug": "nt-o-pontinho-azul-do-hubble",
+    "status": "agendado",
+    "legenda": "O Hubble fotografou uma EXPLOSÃO (e não é o ponto que você olhou primeiro) 💥\n\nA NASA divulgou em 16/12 esta foto da galáxia ESO 480-G11, vista de lado. A explosão é o pontinho azul logo abaixo do centro da galáxia, e não o ponto mais brilhante da imagem. É um tipo de supernova que os astrônomos usam pra medir distâncias: eles sabem o brilho verdadeiro e comparam com o que chega aqui.\n\n📤 Manda pra ver se a pessoa acha a explosão.\n👉 Segue o @neuralupdate.\n\n📚 Fonte: NASA (16/12/2026).\n📷 NASA, ESA, STScI, R. Foley (UCSC); processamento: A. Pagan (STScI). Outras galáxias: NASA, ESA, CSA, STScI e ESO (CC BY 4.0). Cenas da explosão de perto ilustradas por IA.\n\n#hubble #supernova #espaco #astronomia #neuralupdate",
+    "comentario": "💥 Você olhou primeiro pro ponto certo ou pro errado? 👇"
+  },
+  {
+    "quando": "2026-12-26T11:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/9d409ea6-b226-47c9-830a-07a7a03d6da0.png",
+    "legenda": "",
+    "slug": "story-noticia-2026-12-26",
+    "status": "agendado"
   }
 ]
