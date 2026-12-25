@@ -1,21 +1,50 @@
 {
-  "_leia": "Textos fixos do robô responde-produto-youtube.mjs. Só sai produto com aprovado_em preenchido (ok do Marcelo). {oi} vira 'Opa, Jackson!' quando o nome é claro, senão 'Opa!'. Nunca pôr link nem a palavra afiliado: no YouTube a resposta só manda pro link da bio.",
+  "_leia": "Textos fixos do robô responde-produto-youtube.mjs. Só sai produto com aprovado_em preenchido (ok do Marcelo). {oi} vira 'Opa, Jackson!' quando o nome é claro, senão 'Opa!'. Nunca pôr link nem a palavra afiliado: no YouTube a resposta só manda pro link da bio. palavras = valem em qualquer video; palavras_so_no_video = palavra comum de astronomia, so vale em video que chama pro produto (campo videos, ou comentario automatico com links?o=yt-<produto>).",
   "ligado_desde": null,
   "produtos": {
     "projetor": {
-      "palavras": ["GALAXIA", "PROJETOR", "PROJETOR DE GALAXIA", "PROJETOR GALAXIA", "PROJETOR DE GALAXIAS", "PROJETOR ASTRONAUTA"],
+      "palavras": [
+        "PROJETOR",
+        "PROJETOR DE GALAXIA",
+        "PROJETOR GALAXIA",
+        "PROJETOR DE GALAXIAS",
+        "PROJETOR ASTRONAUTA"
+      ],
+      "palavras_so_no_video": [
+        "GALAXIA"
+      ],
+      "videos": [
+        "HvskTTzp4yw",
+        "NHR09kHD8So"
+      ],
       "texto": "{oi} 🌌 No link da nossa bio tem o projetor de galáxia, num precinho bom. Você apaga a luz e o quarto vira céu estrelado!",
-      "aprovado_em": null
+      "aprovado_em": "2026-12-25T22:14:49Z"
     },
     "lua3d": {
-      "palavras": ["LUA3D", "LUA 3D", "LUMINARIA", "LUMINARIA LUA", "LUMINARIA DA LUA", "LUMINARIA LUA 3D", "ABAJUR DA LUA"],
+      "palavras": [
+        "LUA3D",
+        "LUA 3D",
+        "LUMINARIA",
+        "LUMINARIA LUA",
+        "LUMINARIA LUA 3D",
+        "ABAJUR LUA"
+      ],
+      "videos": [
+        "vyq-8DcajLc"
+      ],
       "texto": "{oi} 🌕 No link da nossa bio tem a luminária Lua 3D, num precinho bom. Você acende e parece que a Lua veio morar no seu quarto!",
-      "aprovado_em": null
+      "aprovado_em": "2026-12-25T22:14:49Z"
     },
     "telescopio": {
-      "palavras": ["TELESCOPIO", "TELESCOPIOS"],
+      "palavras": [],
+      "palavras_so_no_video": [
+        "TELESCOPIO"
+      ],
+      "videos": [
+        "Gm0H-QdQSbk"
+      ],
       "texto": "{oi} 🔭 No link da nossa bio tem um telescópio bom pra começar, num precinho bom. Dá pra ver as crateras da Lua e até os anéis de Saturno!",
-      "aprovado_em": null
+      "aprovado_em": "2026-12-25T22:14:49Z"
     }
   }
 }

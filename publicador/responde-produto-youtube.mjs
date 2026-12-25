@@ -26,25 +26,35 @@ export const normaliza = (v) => String(v || '')
   .normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase()
   .replace(/[^A-Z0-9]+/g, ' ').trim();
 
-// Palavras que cercam um pedido sem mudar o sentido. O que sobra tem de ser EXATAMENTE o produto:
-// "quero o projetor" passa; "que galáxia linda" e "o telescópio Hubble é antigo" não.
-const ENFEITE = new Set(('EU QUERO QUER QUERIA GOSTARIA COMPRAR COMPRO COMPRA ONDE COMO CONSIGO ACHO ENCONTRO TEM MANDA MANDE ME '
-  + 'ENVIA PASSA O A OS AS UM UMA ESSE ESSA ESTE ESTA DESSE DESSA DE DO DA LINK PRECO VALOR QUANTO CUSTA E QUAL POR PRA PARA MIM FAVOR '
-  + 'PF PFV PLEASE AI AQUI OI OLA OPA BOA BOM DIA TARDE NOITE TAMBEM TB TBM SIM COMENTEI AMIGO').split(' '));
+// REGRA (Marcelo, 25/12): palavra no meio de outro assunto NUNCA dispara. No Instagram, "quero ver provar" levou o
+// direct do projetor. Aqui o comentário inteiro tem de ser o pedido: tirando a educação, só pode sobrar o produto.
+const EDUCACAO = new Set(('EU QUERO QUERIA GOSTARIA MANDA MANDE ME ENVIA O A UM UMA DE DO DA LINK POR FAVOR PF PFV PRA PARA MIM '
+  + 'OI OLA OPA BOM BOA DIA TARDE NOITE').split(' '));
+// Só valem em pergunta de compra ("quanto custa esse projetor?"). Sem palavra de compra, "qual galáxia é essa?" fica de fora.
+const PERGUNTA = new Set('ONDE COMO CONSIGO ACHO ENCONTRO TEM ESSE ESSA ESTE ESTA DESSE DESSA QUANTO QUAL E'.split(' '));
+const COMPRA = new Set('COMPRAR COMPRO COMPRA PRECO VALOR CUSTA'.split(' '));
 
-const limpa = (n) => n.split(' ').filter((p) => p && !ENFEITE.has(p)).join(' ');
-
-/** Devolve a chave do produto pedido, ou null. produtoDoVideo só serve pra quem comenta "QUERO" e mais nada. */
-export function produtoPedido(texto, produtos, produtoDoVideo = null) {
-  const n = normaliza(texto);
-  if (!n || n.split(' ').length > 12) return null;
-  const resto = limpa(n);
-  if (!resto) return /\bQUERO\b/.test(n) ? produtoDoVideo : null;
+/**
+ * Devolve a chave do produto pedido, ou null.
+ * "palavras" (PROJETOR, LUA3D) valem em qualquer vídeo. "palavras_so_no_video" (GALAXIA, TELESCOPIO) são assunto normal
+ * do canal: só valem no vídeo que chama pra esse produto, senão a resposta de um quiz viraria venda.
+ */
+export function produtoPedido(texto, produtos, doVideo = null) {
+  const partes = normaliza(texto).split(' ').filter(Boolean);
+  if (!partes.length || partes.length > 12) return null;
+  const compra = partes.some((p) => COMPRA.has(p));
+  const limpa = (l) => l.filter((p) => !EDUCACAO.has(p) && !(compra && (COMPRA.has(p) || PERGUNTA.has(p)))).join(' ');
+  const resto = limpa(partes);
+  if (!resto) return null;
   for (const [chave, p] of Object.entries(produtos)) {
-    if (p.palavras.some((w) => limpa(w) === resto)) return chave;
+    const lista = [...p.palavras, ...(doVideo === chave ? p.palavras_so_no_video || [] : [])];
+    if (lista.some((w) => limpa(w.split(' ')) === resto)) return chave;
   }
   return null;
 }
+
+/** Comentário que cita o produto mas não é pedido: serve só pra contar na rodada seca. */
+export const citaProduto = (t) => /\b(GALAXIAS?|PROJETOR|TELESCOPIOS?|LUMINARIA|LUA ?3D)\b/.test(normaliza(t));
 
 // Nome só quando é claramente nome de gente. "Opa, Gamerbr!" denuncia robô.
 const NOMES = new Map(('Adriana Adriano Alan Alberto Alessandra Alessandro Alex Alexandre Alice Aline Amanda Ana Anderson André Andréa '
@@ -68,8 +78,9 @@ export function saudacao(autor) {
   return nome ? `Opa, ${nome}!` : 'Opa!';
 }
 
-/** Produto anunciado no vídeo, lido do nosso comentário automático (links?o=yt-<produto>). */
+/** Produto que o vídeo chama: lista fixa (videos) ou o nosso comentário automático (links?o=yt-<produto>). */
 export function produtoDoVideo(mapa, id, produtos) {
+  for (const [chave, p] of Object.entries(produtos)) if (p.videos?.includes(id)) return chave;
   const v = mapa[id];
   const m = String(typeof v === 'string' ? v : v?.texto || '').match(/links\?o=yt-([a-z0-9]+)/);
   return m && produtos[m[1]] ? m[1] : null;
@@ -139,6 +150,9 @@ async function principal() {
   const lista = escolhe({ threads, cfg, mapa: leJson('comentarios-yt.json'), respondidos, seco });
   console.log(`comentários lidos: ${threads.length}; pedidos de produto: ${lista.length}`);
   if (seco) {
+    const citam = threads.filter((t) => { const c = t.snippet.topLevelComment.snippet; return c.authorChannelId?.value !== CANAL && citaProduto(c.textOriginal || c.textDisplay); });
+    console.log(`citam produto ou palavra parecida: ${citam.length}`);
+    for (const t of citam) if (!lista.some((x) => x.id === t.id)) console.log(`[não dispara] ${t.snippet.videoId} ${t.id}`);
     for (const x of lista) console.log(`[seco] ${x.quando} ${x.video} ${x.id} ${x.produto} ${x.jaRespondido ? 'já respondido' : 'SEM RESPOSTA'}`);
     return;
   }
