@@ -10,7 +10,7 @@ const pede = (t, v) => produtoPedido(t, P, v);
 for (const t of ['PROJETOR', 'quero o projetor', 'Projetor de galáxia', 'onde compro esse projetor?', 'quanto custa o projetor', 'Oi, boa noite, manda o link do projetor por favor']) assert.equal(pede(t), 'projetor', t);
 for (const t of ['LUA3D', 'lua 3d', 'Lua 3D por favor', 'quero a luminária']) assert.equal(pede(t), 'lua3d', t);
 for (const t of ['Galáxia', 'galaxia 🌌', 'GALÁXIA!!', 'quero galáxia']) assert.equal(pede(t, 'projetor'), 'projetor', t);
-for (const t of ['TELESCOPIO', 'telescópio 🔭', 'eu quero o telescópio', 'Qual o preço do telescópio?']) assert.equal(pede(t, 'telescopio'), 'telescopio', t);
+for (const t of ['TELESCOPIO', 'telescópio 🔭', 'eu quero o telescópio', 'onde compro um telescópio?']) assert.equal(pede(t, 'telescopio'), 'telescopio', t);
 // palavra no meio de outro assunto: não dispara nem no vídeo do produto
 for (const v of [null, 'projetor', 'lua3d', 'telescopio']) for (const t of [
   'quero ver provar', 'Quero', 'eu quero', 'Que galáxia linda', 'qual galáxia é essa?', 'essa é a galáxia', 'tem galáxia aí?', 'como é a galáxia',
@@ -18,6 +18,8 @@ for (const v of [null, 'projetor', 'lua3d', 'telescopio']) for (const t of [
   'o telescópio Hubble é antigo', 'o telescópio Webb', 'qual telescópio é esse?', 'com telescópio dá pra ver?', 'tenho um telescópio', 'telescópio James Webb',
   'não quero projetor', 'meu projetor quebrou', 'esse projetor é bom?', 'comprei o projetor e não chegou', 'isso é projetor kkk',
   'Lua', 'a lua', 'linda lua', 'a lua é 3D', 'essa lua 3D é fake', 'lua em 3d', '', '👏', 'rotina', 'boa noite', 'qual o preço?',
+  'quanto custa esse telescópio?', 'qual o valor da galáxia', 'projetor 🤡', 'telescópio 👎', 'galáxia kkkk', 'projetor não', 'quero não', 'nem projetor', 'cadê o projetor',
+  'comentei projetor e nada', 'isso é um projetor', 'telescópio espacial', 'telescópio Roman', 'um telescópio desses', 'galáxia 3d', 'lua 3 dias', 'moro na galáxia', 'galáxia?? parece fake',
 ]) assert.equal(pede(t, v), null, `${v}: ${t}`);
 // palavra comum sozinha em vídeo SEM chamada desse produto (resposta de quiz)
 for (const t of ['Galáxia', 'telescópio']) for (const v of [null, 'lua3d']) assert.equal(pede(t, v), null, t);
@@ -53,5 +55,9 @@ assert.deepEqual(ids([th('1', 'galáxia', { h: 60 })]), [], 'fora da janela');
 assert.deepEqual(ids([th('1', 'lua3d')]), [], 'texto sem ok não sai');
 assert.deepEqual(ids([th('1', 'galáxia', { autor: CANAL })]), [], 'nosso próprio comentário');
 assert.deepEqual(ids([th('2', 'galáxia', { autor: 'a' }), th('1', 'projetor', { autor: 'a', h: 2 })]), ['1'], 'uma vez por pessoa por vídeo');
+assert.deepEqual(ids([th('2', 'galáxia', { autor: 'a' }), th('1', 'galáxia', { autor: 'a', h: 60 })]), ['2'], 'pedido velho sem resposta não bloqueia o novo');
+assert.deepEqual(ids([th('2', 'galáxia', { autor: 'a' }), th('1', 'projetor', { autor: 'a', h: 60, resp: [CANAL] })]), [], 'quem já foi atendido não recebe de novo');
+assert.deepEqual(ids([th('2', 'projetor', { autor: 'b' }), th('1', 'projetor', { autor: 'a' })]), ['1', '2'], 'duas pessoas, duas respostas');
+assert.deepEqual(ids([th('1', 'galáxia')], { falhas: { 1: 3 } }), [], 'desiste depois de 3 falhas');
 assert.deepEqual(escolhe({ threads: [th('1', 'galáxia')], cfg: { ...ligado, ligado_desde: null }, agora }), [], 'desligado não responde');
 console.log('responde-produto-youtube: PASS');

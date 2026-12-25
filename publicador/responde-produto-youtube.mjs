@@ -19,6 +19,7 @@ const CANAL = 'UC-A9lvzxX_0tjPkf39qYGCg';
 const ESTADO = path.join(AQUI, 'produto-respondidos.json');
 const JANELA_HORAS = 48;  // pedido mais velho que isso não é mais "na hora": fica pra resposta à mão
 const MAX_POR_RODADA = 5; // trava contra enxurrada
+const MAX_TENTATIVAS = 3; // comentário que o YouTube recusa não vira e-mail de erro a cada 15 min por 2 dias
 
 const leJson = (f) => JSON.parse(fs.readFileSync(path.join(AQUI, f), 'utf8').replace(/^\uFEFF/, ''));
 
@@ -32,7 +33,10 @@ const EDUCACAO = new Set(('EU QUERO QUERIA GOSTARIA MANDA MANDE ME ENVIA O A UM 
   + 'OI OLA OPA BOM BOA DIA TARDE NOITE').split(' '));
 // Só valem em pergunta de compra ("quanto custa esse projetor?"). Sem palavra de compra, "qual galáxia é essa?" fica de fora.
 const PERGUNTA = new Set('ONDE COMO CONSIGO ACHO ENCONTRO TEM ESSE ESSA ESTE ESTA DESSE DESSA QUANTO QUAL E'.split(' '));
-const COMPRA = new Set('COMPRAR COMPRO COMPRA PRECO VALOR CUSTA'.split(' '));
+const COMPRA = new Set('COMPRAR COMPRO COMPRA'.split(' '));
+// Preço só vale pra palavra que não é assunto do canal: "quanto custa esse telescópio?" no vídeo do Hubble é sobre o Hubble.
+const PRECO = new Set('PRECO VALOR CUSTA'.split(' '));
+const DEBOCHE = /[👎🤮🤢😡🤬🤡💩🖕]/u;
 
 /**
  * Devolve a chave do produto pedido, ou null.
@@ -40,15 +44,17 @@ const COMPRA = new Set('COMPRAR COMPRO COMPRA PRECO VALOR CUSTA'.split(' '));
  * do canal: só valem no vídeo que chama pra esse produto, senão a resposta de um quiz viraria venda.
  */
 export function produtoPedido(texto, produtos, doVideo = null) {
+  if (DEBOCHE.test(texto || '')) return null;
   const partes = normaliza(texto).split(' ').filter(Boolean);
   if (!partes.length || partes.length > 12) return null;
-  const compra = partes.some((p) => COMPRA.has(p));
-  const limpa = (l) => l.filter((p) => !EDUCACAO.has(p) && !(compra && (COMPRA.has(p) || PERGUNTA.has(p)))).join(' ');
-  const resto = limpa(partes);
-  if (!resto) return null;
+  const tem = (c) => partes.some((p) => c.has(p));
+  const limpa = (l, extra) => l.filter((p) => !EDUCACAO.has(p) && !extra.some((c) => c.has(p))).join(' ');
+  const bate = (lista, extra) => { const x = limpa(partes, extra); return !!x && (lista || []).some((w) => limpa(w.split(' '), []) === x); };
+  const compra = tem(COMPRA) ? [COMPRA, PERGUNTA] : [];
+  const compraOuPreco = tem(COMPRA) || tem(PRECO) ? [COMPRA, PRECO, PERGUNTA] : [];
   for (const [chave, p] of Object.entries(produtos)) {
-    const lista = [...p.palavras, ...(doVideo === chave ? p.palavras_so_no_video || [] : [])];
-    if (lista.some((w) => limpa(w.split(' ')) === resto)) return chave;
+    if (bate(p.palavras, compraOuPreco)) return chave;
+    if (doVideo === chave && bate(p.palavras_so_no_video, compra)) return chave;
   }
   return null;
 }
@@ -87,7 +93,7 @@ export function produtoDoVideo(mapa, id, produtos) {
 }
 
 /** Decide quem responder. Não fala com a rede, pra dar pra testar. */
-export function escolhe({ threads, cfg, mapa = {}, respondidos = [], agora = Date.now(), seco = false }) {
+export function escolhe({ threads, cfg, mapa = {}, respondidos = [], falhas = {}, agora = Date.now(), seco = false }) {
   const feitos = new Set(respondidos.map((x) => x.id_comentario));
   const desde = seco ? agora - 30 * 864e5
     : cfg.ligado_desde ? Math.max(Date.parse(cfg.ligado_desde), agora - JANELA_HORAS * 36e5) : Infinity;
@@ -101,13 +107,13 @@ export function escolhe({ threads, cfg, mapa = {}, respondidos = [], agora = Dat
     const produto = produtoPedido(s.textOriginal || s.textDisplay, cfg.produtos, produtoDoVideo(mapa, t.snippet.videoId, cfg.produtos));
     if (!produto) continue;
     const p = cfg.produtos[produto];
-    const pessoa = `${t.snippet.videoId}|${s.authorChannelId?.value || top.id}|${produto}`;
+    const pessoa = `${s.authorChannelId?.value || top.id}|${produto}`;
     const jaRespondido = feitos.has(top.id) || (t.replies?.comments || []).some((c) => c.snippet?.authorChannelId?.value === CANAL);
-    const repetido = vistos.has(pessoa);
-    vistos.add(pessoa);
-    if (repetido) continue; // a mesma pessoa pedindo de novo no mesmo vídeo
+    if (vistos.has(pessoa)) continue; // já atendemos esta pessoa pra este produto: não repetir em outro comentário
+    if (jaRespondido) vistos.add(pessoa);
     if (!(Date.parse(s.publishedAt) >= desde)) continue;
-    if (!seco && (jaRespondido || !p.aprovado_em)) continue;
+    if (!seco && (jaRespondido || !p.aprovado_em || (falhas[top.id] || 0) >= MAX_TENTATIVAS)) continue;
+    vistos.add(pessoa);
     out.push({ id: top.id, video: t.snippet.videoId, produto, quando: s.publishedAt, jaRespondido,
       respostas: t.snippet.totalReplyCount || 0, texto: p.texto.replace('{oi}', saudacao(s.authorDisplayName)) });
   }
@@ -125,7 +131,9 @@ async function principal() {
   const seco = process.argv.includes('--seco');
   const cfg = leJson('produtos-youtube.json');
   if (!seco && !cfg.ligado_desde) { console.log('robô ainda desligado (ligado_desde vazio)'); return; }
-  const respondidos = fs.existsSync(ESTADO) ? JSON.parse(fs.readFileSync(ESTADO, 'utf8')) : [];
+  const estado = fs.existsSync(ESTADO) ? JSON.parse(fs.readFileSync(ESTADO, 'utf8')) : { respondidos: [], falhas: {} };
+  const { respondidos } = estado;
+  const guarda = () => fs.writeFileSync(ESTADO, JSON.stringify(estado, null, 2) + '\n');
 
   const { YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN } = process.env;
   if (!YT_CLIENT_ID || !YT_CLIENT_SECRET || !YT_REFRESH_TOKEN) throw new Error('faltam os segredos YT_*');
@@ -147,7 +155,7 @@ async function principal() {
     if (!pageToken) break;
   }
 
-  const lista = escolhe({ threads, cfg, mapa: leJson('comentarios-yt.json'), respondidos, seco });
+  const lista = escolhe({ threads, cfg, mapa: leJson('comentarios-yt.json'), respondidos, falhas: estado.falhas, seco });
   console.log(`comentários lidos: ${threads.length}; pedidos de produto: ${lista.length}`);
   if (seco) {
     const citam = threads.filter((t) => { const c = t.snippet.topLevelComment.snippet; return c.authorChannelId?.value !== CANAL && citaProduto(c.textOriginal || c.textDisplay); });
@@ -170,10 +178,12 @@ async function principal() {
       // A leitura do YouTube demora a mostrar a resposta nova; sem este registro a próxima rodada repetiria.
       respondidos.push({ id_comentario: x.id, video: x.video, produto: x.produto, pedido_em: x.quando,
         respondido_em: new Date().toISOString(), id_resposta: r.id });
-      fs.writeFileSync(ESTADO, JSON.stringify(respondidos, null, 2) + '\n');
+      guarda();
       console.log(`respondido ${x.id} (${x.produto}) -> ${r.id}`);
     } catch (e) {
       falhas++;
+      estado.falhas[x.id] = (estado.falhas[x.id] || 0) + 1;
+      guarda();
       console.log(`falhou ${x.id}: ${e.message}`);
     }
   }
