@@ -11298,5 +11298,64 @@
     "slug": "story-produto-antes-depois-telescopio-2027-01-04",
     "status": "agendado",
     "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2026-12-26T10:00:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-26dez-hiperion-a-lua-esponja",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-26dez-hiperion-a-lua-esponja/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-26dez-hiperion-a-lua-esponja/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-26dez-hiperion-a-lua-esponja/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-26dez-hiperion-a-lua-esponja/04.jpg"
+    ],
+    "legenda": "Essa lua de Saturno parece uma esponja. E ela é mesmo cheia de vazios.\n\nÉ Hipérion, uma lua torta, com uns 410 km no lado mais comprido. Ela é tão leve pro tamanho que tem só um pouco mais da metade da densidade da água. Os cientistas calculam que mais de 40% dela seja espaço vazio.\n\nÉ daí que vem essa cara de esponja. Quando uma pedra bate, o chão fofo afunda e fica amassado, em vez de jogar tudo pra fora. Sobra um buraco fundo, do lado de outro buraco fundo.\n\nE ela gira toda desengonçada, capotando pelo espaço. Ninguém consegue prever direito pra que lado Hipérion vai estar virada daqui a alguns meses. 🧽\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/JPL-Caltech/Space Science Institute (sonda Cassini, setembro de 2005, cores realçadas)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Esponja, coral ou favo de mel: com o que ela parece? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-26T14:00:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-26dez-o-olho-do-saara",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-26dez-o-olho-do-saara/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-26dez-o-olho-do-saara/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-26dez-o-olho-do-saara/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-26dez-o-olho-do-saara/04.jpg"
+    ],
+    "legenda": "Tem um olho gigante no meio do deserto do Saara. E ele só aparece inteiro visto de cima.\n\nÉ a Estrutura de Richat, na Mauritânia, na África. Ela tem uns 40 km de largura. Quem está no chão vê só morros e areia.\n\nParece cratera de asteroide, e os cientistas também acharam isso no começo. Mas não é. A rocha foi empurrada de baixo pra cima e formou um morro arredondado. O vento e a água gastaram o topo, e as camadas mais duras viraram esses anéis.\n\nO olho ficou famoso em 1965, na missão Gemini 4. Os astronautas Ed White e James McDivitt fotografaram ele lá de cima. Foi a mesma viagem em que Ed White flutuou fora da nave. Hoje, quem passa por cima ainda procura o olho pela janela. 👁️\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA (foto feita da Estação Espacial Internacional em 14 de novembro de 2026, contraste ajustado)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Você já tinha ouvido falar do Olho do Saara? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-26T18:30:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-26dez-guia-do-ceu-26-e-27-dez",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-26dez-guia-do-ceu-26-e-27-dez/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-26dez-guia-do-ceu-26-e-27-dez/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-26dez-guia-do-ceu-26-e-27-dez/03.jpg"
+    ],
+    "legenda": "A Lua fica entre Júpiter e Marte neste domingo, 27/12/2026. Dá pra ver sem telescópio.\n\n🌙 Domingo, perto da meia-noite, olha pro leste. O ponto mais brilhante perto da Lua é Júpiter. O alaranjado, mais baixo, é Marte.\n🪐 Sábado e domingo, quando escurece, Saturno está alto, pro lado noroeste. Ele some no horizonte pouco depois da meia-noite.\n✨ De madrugada, antes do Sol nascer, a luz fortíssima no leste é Vênus.\n\nOs horários são pra São Paulo. No resto do Brasil mudam um pouco, mas a ordem é a mesma. Se o céu estiver limpo, vale ficar acordado. 🔭\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 Júpiter: Kevin M. Gill (CC BY), com dados de NASA/JPL-Caltech/SwRI/MSSS (sonda Juno, cores realçadas)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "De que cidade você vai olhar pro céu? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-26T22:30:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-26dez-bennu-o-chao-que-afunda",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-26dez-bennu-o-chao-que-afunda/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-26dez-bennu-o-chao-que-afunda/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-26dez-bennu-o-chao-que-afunda/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-26dez-bennu-o-chao-que-afunda/04.jpg"
+    ],
+    "legenda": "Esse chão parece firme. Mas uma nave encostou nele e começou a afundar.\n\nÉ a superfície de Bennu, um asteroide que passa perto da Terra de tempos em tempos. Em outubro de 2020, a sonda OSIRIS-REx, da NASA, desceu até lá pra pegar um punhado de pedrinhas.\n\nO braço dela quase não sentiu resistência. As pedras de Bennu estão tão soltas que o chão se comporta como uma piscina de bolinhas. A batida leve abriu um buraco de 8 metros de largura.\n\nA sonda escapou porque ligou os motores na hora. Sem isso, teria afundado no asteroide. As pedrinhas chegaram na Terra em setembro de 2023. ☄️\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/Goddard/University of Arizona (sonda OSIRIS-REx, fevereiro de 2019)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Você imaginava um asteroide fofo assim? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
   }
 ]
