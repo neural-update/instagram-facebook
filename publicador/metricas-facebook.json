@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-25T10:18:48.987Z",
+  "gerado_em": "2026-12-25T16:42:01.215Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
@@ -773,11 +773,11 @@
     },
     {
       "d": "2026-12-24",
-      "views": 1974
+      "views": 1975
     },
     {
       "d": "2026-12-25",
-      "views": 18
+      "views": 476
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1444,7 +1444,7 @@
     },
     {
       "d": "2026-12-25",
-      "valor": 0,
+      "valor": 0.01,
       "moeda": "USD"
     }
   ],
@@ -1456,6 +1456,32 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "1896048424865117",
+      "quando": "2026-12-25T11:01:42+0000",
+      "titulo": "Tem uma ÁRVORE DE NATAL no espaço (e as luzes são estrelas bebês) 🎄",
+      "link": "https://www.facebook.com/reel/1896048424865117/",
+      "segundos": 41.416,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 207,
+      "alcance": null,
+      "tempo_medio_ms": 4980,
+      "interacoes": 0
+    },
+    {
+      "id": "1714504417385946",
+      "quando": "2026-12-25T11:01:14+0000",
+      "titulo": "Tem uma ÁRVORE DE NATAL no espaço (e as luzes são estrelas bebês) 🎄",
+      "link": "https://www.facebook.com/reel/1714504417385946/",
+      "segundos": 41.416,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 227,
+      "alcance": null,
+      "tempo_medio_ms": 4118,
+      "interacoes": 0
+    },
+    {
       "id": "41080582231556749",
       "quando": "2026-12-24T21:02:06+0000",
       "titulo": "A luz das Três Marias NÃO é de hoje (saiu há mais de mil anos) ✨",
@@ -1463,9 +1489,9 @@
       "segundos": 38.75,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 296,
+      "views": 297,
       "alcance": null,
-      "tempo_medio_ms": 6152,
+      "tempo_medio_ms": 6144,
       "interacoes": 0
     },
     {
@@ -1476,9 +1502,9 @@
       "segundos": 38.75,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 249,
+      "views": 251,
       "alcance": null,
-      "tempo_medio_ms": 5886,
+      "tempo_medio_ms": 5860,
       "interacoes": 0
     },
     {
@@ -1489,9 +1515,9 @@
       "segundos": 35.291,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 215,
+      "views": 216,
       "alcance": null,
-      "tempo_medio_ms": 6489,
+      "tempo_medio_ms": 6487,
       "interacoes": 0
     },
     {
@@ -1502,9 +1528,9 @@
       "segundos": 35.291,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 465,
+      "views": 471,
       "alcance": null,
-      "tempo_medio_ms": 8892,
+      "tempo_medio_ms": 8819,
       "interacoes": 0
     },
     {
@@ -1515,9 +1541,9 @@
       "segundos": 35.083,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 255,
+      "views": 257,
       "alcance": null,
-      "tempo_medio_ms": 5181,
+      "tempo_medio_ms": 5185,
       "interacoes": 0
     },
     {
@@ -1552,11 +1578,11 @@
       "titulo": "A Lua que você vê NÃO é a de agora (é de um segundo atrás) 🌕",
       "link": "https://www.facebook.com/reel/1199551095866728/",
       "segundos": 40.416,
-      "curtidas": 32,
+      "curtidas": 33,
       "comentarios": 0,
-      "views": 1506,
+      "views": 1507,
       "alcance": null,
-      "tempo_medio_ms": 10024,
+      "tempo_medio_ms": 10018,
       "interacoes": 3
     },
     {
@@ -1567,9 +1593,9 @@
       "segundos": 32.125,
       "curtidas": 6,
       "comentarios": 0,
-      "views": 278,
+      "views": 279,
       "alcance": null,
-      "tempo_medio_ms": 7962,
+      "tempo_medio_ms": 7942,
       "interacoes": 1
     },
     {
@@ -1593,9 +1619,9 @@
       "segundos": 37.416,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 219,
+      "views": 220,
       "alcance": null,
-      "tempo_medio_ms": 4131,
+      "tempo_medio_ms": 4125,
       "interacoes": 0
     },
     {
@@ -1736,9 +1762,9 @@
       "segundos": 42.041,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 224,
+      "views": 225,
       "alcance": null,
-      "tempo_medio_ms": 7749,
+      "tempo_medio_ms": 7759,
       "interacoes": 0
     },
     {
@@ -1788,9 +1814,9 @@
       "segundos": 37.625,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 240,
+      "views": 241,
       "alcance": null,
-      "tempo_medio_ms": 10714,
+      "tempo_medio_ms": 10695,
       "interacoes": 0
     },
     {
@@ -1801,9 +1827,9 @@
       "segundos": 37.625,
       "curtidas": 3,
       "comentarios": 1,
-      "views": 343,
+      "views": 344,
       "alcance": null,
-      "tempo_medio_ms": 12019,
+      "tempo_medio_ms": 11980,
       "interacoes": 2
     },
     {
@@ -1944,9 +1970,9 @@
       "segundos": 36.416,
       "curtidas": 10,
       "comentarios": 0,
-      "views": 280,
+      "views": 281,
       "alcance": null,
-      "tempo_medio_ms": 11036,
+      "tempo_medio_ms": 11045,
       "interacoes": 1
     },
     {
@@ -2165,9 +2191,9 @@
       "segundos": 39.916,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 39,
+      "views": 40,
       "alcance": null,
-      "tempo_medio_ms": 6252,
+      "tempo_medio_ms": 6089,
       "interacoes": 1
     },
     {
@@ -2516,9 +2542,9 @@
       "segundos": 36.125,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 275,
+      "views": 276,
       "alcance": null,
-      "tempo_medio_ms": 4708,
+      "tempo_medio_ms": 4691,
       "interacoes": 0
     },
     {
@@ -4277,19 +4303,6 @@
       "interacoes": 2
     },
     {
-      "id": "4192705441028093",
-      "quando": "2026-11-17T21:11:03+0000",
-      "titulo": "A Lua nascendo parece enorme, mas ela não aumentou nada.",
-      "link": "https://www.facebook.com/reel/4192705441028093/",
-      "segundos": 34.041,
-      "curtidas": 2,
-      "comentarios": 0,
-      "views": 323,
-      "alcance": null,
-      "tempo_medio_ms": 7663,
-      "interacoes": 0
-    },
-    {
       "id": "1635810534949674",
       "quando": "2026-11-17T17:11:03+0000",
       "titulo": "Esse anel não devia existir, e quem achou foi um astrônomo brasileiro.",
@@ -4784,19 +4797,6 @@
       "interacoes": 2
     },
     {
-      "id": "2336826687063705",
-      "quando": "2026-11-07T21:11:09+0000",
-      "titulo": "Toda madrugada, Marte e Júpiter estão chegando mais perto um do outro no céu. 🔴🟠",
-      "link": "https://www.facebook.com/reel/2336826687063705/",
-      "segundos": 42.3,
-      "curtidas": 2,
-      "comentarios": 0,
-      "views": 315,
-      "alcance": null,
-      "tempo_medio_ms": 7287,
-      "interacoes": 0
-    },
-    {
       "id": "1504495218398034",
       "quando": "2026-11-07T20:19:41+0000",
       "titulo": "Uma lua de Saturno é pintada de dois jeitos: metade branca como neve, metade escura como carvão. 🌗",
@@ -4937,19 +4937,6 @@
       "views": 6,
       "alcance": null,
       "tempo_medio_ms": 107080,
-      "interacoes": 0
-    },
-    {
-      "id": "2539549616528348",
-      "quando": "2026-11-03T21:11:27+0000",
-      "titulo": "Em 2020, choveu pedra do espaço numa cidade do sertão de Pernambuco. ☄️",
-      "link": "https://www.facebook.com/reel/2539549616528348/",
-      "segundos": 41.7,
-      "curtidas": 5,
-      "comentarios": 0,
-      "views": 848,
-      "alcance": null,
-      "tempo_medio_ms": 8116,
       "interacoes": 0
     },
     {
