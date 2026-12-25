@@ -1,0 +1,21 @@
+{
+  "_leia": "Textos fixos do robô responde-produto-youtube.mjs. Só sai produto com aprovado_em preenchido (ok do Marcelo). {oi} vira 'Opa, Jackson!' quando o nome é claro, senão 'Opa!'. Nunca pôr link nem a palavra afiliado: no YouTube a resposta só manda pro link da bio.",
+  "ligado_desde": null,
+  "produtos": {
+    "projetor": {
+      "palavras": ["GALAXIA", "PROJETOR", "PROJETOR DE GALAXIA", "PROJETOR GALAXIA", "PROJETOR DE GALAXIAS", "PROJETOR ASTRONAUTA"],
+      "texto": "{oi} 🌌 No link da nossa bio tem o projetor de galáxia, num precinho bom. Você apaga a luz e o quarto vira céu estrelado!",
+      "aprovado_em": null
+    },
+    "lua3d": {
+      "palavras": ["LUA3D", "LUA 3D", "LUMINARIA", "LUMINARIA LUA", "LUMINARIA DA LUA", "LUMINARIA LUA 3D", "ABAJUR DA LUA"],
+      "texto": "{oi} 🌕 No link da nossa bio tem a luminária Lua 3D, num precinho bom. Você acende e parece que a Lua veio morar no seu quarto!",
+      "aprovado_em": null
+    },
+    "telescopio": {
+      "palavras": ["TELESCOPIO", "TELESCOPIOS"],
+      "texto": "{oi} 🔭 No link da nossa bio tem um telescópio bom pra começar, num precinho bom. Dá pra ver as crateras da Lua e até os anéis de Saturno!",
+      "aprovado_em": null
+    }
+  }
+}

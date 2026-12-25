@@ -1,0 +1,56 @@
+# Responde no YouTube quem comenta a palavra do produto (GALAXIA, PROJETOR, LUA3D, TELESCOPIO). 25/12/2026.
+# Relógio: pega carona no fim de cada rodada do publicador, que o Worker do Cloudflare dispara a cada 15 min.
+# O cron próprio é só bônus (o do GitHub falha muito). Não usa Claude nem vidIQ.
+# Só responde com texto aprovado: publicador/produtos-youtube.json. Pra desligar: ligado_desde = null.
+name: responde-produto-youtube
+
+on:
+  workflow_run:
+    workflows: ['Publicador Instagram']
+    types: [completed]
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+    inputs:
+      seco:
+        description: 'Só mostrar, sem publicar'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: responde-produto-youtube
+  cancel-in-progress: false
+
+jobs:
+  responde:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Testar as regras
+        run: node publicador/responde-produto-youtube.test.mjs
+      - name: Responder
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: node publicador/responde-produto-youtube.mjs ${{ (github.event_name == 'workflow_dispatch' && inputs.seco) && '--seco' || '' }}
+      - name: Guardar quem já foi respondido
+        if: always()
+        run: |
+          f=publicador/produto-respondidos.json
+          if [ -z "$(git status --porcelain $f)" ]; then exit 0; fi
+          git config user.name  "responde-produto"
+          git config user.email "responde-produto@users.noreply.github.com"
+          git add $f
+          git commit -q -m "youtube: pedidos de produto respondidos $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 4
+          done
+          exit 1
