@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-25T16:42:01.215Z",
+  "gerado_em": "2026-12-25T21:58:13.253Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
@@ -777,7 +777,7 @@
     },
     {
       "d": "2026-12-25",
-      "views": 476
+      "views": 1055
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1444,7 +1444,7 @@
     },
     {
       "d": "2026-12-25",
-      "valor": 0.01,
+      "valor": 0.02,
       "moeda": "USD"
     }
   ],
@@ -1456,6 +1456,58 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "1049839010834578",
+      "quando": "2026-12-25T21:01:57+0000",
+      "titulo": "Existe um FELIZ NATAL que nunca vai chegar (nem na velocidade da luz) 🎄",
+      "link": "https://www.facebook.com/reel/1049839010834578/",
+      "segundos": 34.916,
+      "curtidas": 0,
+      "comentarios": 0,
+      "views": 54,
+      "alcance": null,
+      "tempo_medio_ms": 6971,
+      "interacoes": 0
+    },
+    {
+      "id": "1731327301996394",
+      "quando": "2026-12-25T21:01:25+0000",
+      "titulo": "Existe um FELIZ NATAL que nunca vai chegar (nem na velocidade da luz) 🎄",
+      "link": "https://www.facebook.com/reel/1731327301996394/",
+      "segundos": 34.916,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 85,
+      "alcance": null,
+      "tempo_medio_ms": 5764,
+      "interacoes": 0
+    },
+    {
+      "id": "1558842062958365",
+      "quando": "2026-12-25T17:01:26+0000",
+      "titulo": "O maior telescópio do espaço foi um PRESENTE DE NATAL (e podia não ter aberto) 🎁",
+      "link": "https://www.facebook.com/reel/1558842062958365/",
+      "segundos": 38.583,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 206,
+      "alcance": null,
+      "tempo_medio_ms": 5622,
+      "interacoes": 0
+    },
+    {
+      "id": "1483491673955216",
+      "quando": "2026-12-25T17:01:09+0000",
+      "titulo": "O maior telescópio do espaço foi um PRESENTE DE NATAL (e podia não ter aberto) 🎁",
+      "link": "https://www.facebook.com/reel/1483491673955216/",
+      "segundos": 38.583,
+      "curtidas": 4,
+      "comentarios": 0,
+      "views": 245,
+      "alcance": null,
+      "tempo_medio_ms": 7423,
+      "interacoes": 1
+    },
+    {
       "id": "1896048424865117",
       "quando": "2026-12-25T11:01:42+0000",
       "titulo": "Tem uma ÁRVORE DE NATAL no espaço (e as luzes são estrelas bebês) 🎄",
@@ -1463,9 +1515,9 @@
       "segundos": 41.416,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 207,
+      "views": 208,
       "alcance": null,
-      "tempo_medio_ms": 4980,
+      "tempo_medio_ms": 4934,
       "interacoes": 0
     },
     {
@@ -1476,9 +1528,9 @@
       "segundos": 41.416,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 227,
+      "views": 228,
       "alcance": null,
-      "tempo_medio_ms": 4118,
+      "tempo_medio_ms": 4101,
       "interacoes": 0
     },
     {
@@ -1578,11 +1630,11 @@
       "titulo": "A Lua que você vê NÃO é a de agora (é de um segundo atrás) 🌕",
       "link": "https://www.facebook.com/reel/1199551095866728/",
       "segundos": 40.416,
-      "curtidas": 33,
+      "curtidas": 34,
       "comentarios": 0,
-      "views": 1507,
+      "views": 1510,
       "alcance": null,
-      "tempo_medio_ms": 10018,
+      "tempo_medio_ms": 10074,
       "interacoes": 3
     },
     {
@@ -2217,9 +2269,9 @@
       "segundos": 40.833,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 333,
+      "views": 334,
       "alcance": null,
-      "tempo_medio_ms": 3230,
+      "tempo_medio_ms": 3224,
       "interacoes": 0
     },
     {
@@ -3333,7 +3385,7 @@
       "titulo": "O asteroide que a gente ACERTOU ficou com uma cratera de lado a lado (e agora gira desgovernado) ☄️",
       "link": "https://www.facebook.com/reel/2057008704953150/",
       "segundos": 42.5,
-      "curtidas": 12,
+      "curtidas": 11,
       "comentarios": 0,
       "views": 537,
       "alcance": null,
@@ -4219,9 +4271,9 @@
       "segundos": 13.67,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 388,
+      "views": 389,
       "alcance": null,
-      "tempo_medio_ms": 5519,
+      "tempo_medio_ms": 5503,
       "interacoes": 0
     },
     {
@@ -4284,9 +4336,9 @@
       "segundos": 36.333,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 3,
+      "views": 4,
       "alcance": null,
-      "tempo_medio_ms": 13325,
+      "tempo_medio_ms": 10098,
       "interacoes": 0
     },
     {
