@@ -2123,5 +2123,18 @@
       "id": "122166584019153806"
     },
     "state": "AGENDADO"
+  },
+  "26dez-o-olho-do-saara": {
+    "quando": "2026-12-26T14:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122166584067153806",
+    "foto_id": "122166584067153806",
+    "readback": {
+      "created_time": "2026-12-25T10:22:39+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122166584067153806&set=p.122166584067153806&type=3",
+      "id": "122166584067153806"
+    },
+    "state": "AGENDADO"
   }
 }
