@@ -141,7 +141,8 @@ for (const x of lote) {
       if (!rep) throw new Error('réplica não encontrada no fio (apagada?)');
       minha = (antes.data || []).find(r => (r.username || '').toLowerCase() === MEU && r.timestamp > rep.timestamp);
     } else {
-      minha = (antes.data || []).find(r => (r.username || '').toLowerCase() === MEU);
+      // 25/12: `ignora_resposta` = id do "Te mandei no direct" automático, que não conta como resposta nossa
+      minha = (antes.data || []).find(r => (r.username || '').toLowerCase() === MEU && r.id !== String(x.ignora_resposta || ''));
     }
     if (minha) { console.log(`ja respondido: ${id} -> ${minha.id}`); resultado.push({ id_comentario: id, chave: chaveDe(x), id_resposta: minha.id, em: new Date().toISOString(), origem: 'ja_existia', verificada: true }); continue; }
     const r = await post(`/${id}/replies`, { message: String(x.resposta) });
