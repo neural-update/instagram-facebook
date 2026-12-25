@@ -2149,5 +2149,18 @@
       "id": "122166584121153806"
     },
     "state": "AGENDADO"
+  },
+  "26dez-bennu-o-chao-que-afunda": {
+    "quando": "2026-12-26T22:30:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122166584169153806",
+    "foto_id": "122166584169153806",
+    "readback": {
+      "created_time": "2026-12-25T10:22:46+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122166584169153806&set=p.122166584169153806&type=3",
+      "id": "122166584169153806"
+    },
+    "state": "AGENDADO"
   }
 }
