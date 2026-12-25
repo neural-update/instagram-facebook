@@ -11080,8 +11080,11 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/antes-depois-projetor.jpg",
     "legenda": "",
     "slug": "story-produto-antes-depois-projetor-2026-12-24",
-    "status": "agendado",
-    "origem": "stories-produto (padrao)"
+    "status": "publicado",
+    "origem": "stories-produto (padrao)",
+    "id_instagram": "18162372124521600",
+    "publicado_em": "2026-12-25T00:00:46.248Z",
+    "id_facebook": "1188086110302062"
   },
   {
     "quando": "2026-12-25T10:00:00.000Z",
