@@ -2383,5 +2383,18 @@
       "id": "122166706935153806"
     },
     "state": "AGENDADO"
+  },
+  "31dez-o-ceu-de-janeiro-de-2027": {
+    "quando": "2026-12-31T14:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122166706989153806",
+    "foto_id": "122166706989153806",
+    "readback": {
+      "created_time": "2026-12-26T11:19:25+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122166706989153806&set=p.122166706989153806&type=3",
+      "id": "122166706989153806"
+    },
+    "state": "AGENDADO"
   }
 }
