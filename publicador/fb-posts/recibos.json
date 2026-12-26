@@ -2305,5 +2305,18 @@
       "id": "122166706101153806"
     },
     "state": "AGENDADO"
+  },
+  "29dez-o-olho-no-espaco": {
+    "quando": "2026-12-29T22:30:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122166706347153806",
+    "foto_id": "122166706347153806",
+    "readback": {
+      "created_time": "2026-12-26T11:19:03+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122166706347153806&set=p.122166706347153806&type=3",
+      "id": "122166706347153806"
+    },
+    "state": "AGENDADO"
   }
 }
