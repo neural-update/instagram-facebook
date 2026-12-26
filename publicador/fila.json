@@ -11454,5 +11454,22 @@
     "slug": "story-produto-antes-depois-lua-3d-2027-01-05",
     "status": "agendado",
     "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2026-12-27T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/4d615558-24c2-4bef-8fe0-bef80e146d31.mp4",
+    "slug": "nw-a-luz-do-nordeste-voltou-pra-casa",
+    "status": "agendado",
+    "legenda": "A LUZ que apareceu no céu do Nordeste já voltou pra casa 🚀\n\nNa noite de 21/12, uma luz com uma nuvem em volta cruzou o céu. Era a Starship, a nave da SpaceX, empresa do Elon Musk, lançada do Texas. No chão já era noite, mas lá no alto ainda batia Sol, e ele acendeu o gás que saía da nave. Ela deu 14 voltas na Terra e, no dia seguinte, foi agarrada no ar por dois braços de aço.\n\n📤 Manda pra quem viu essa luz e não soube o que era.\n👉 Segue o @neuralupdate.\n\n📚 Fontes: BH24Horas (Bramon) e AP.\n📷 Mapas da Terra: NASA. A nave, o gás e a torre são animações nossas, não o vídeo real do evento.\n\n#starship #nordeste #espaco #astronomia #neuralupdate",
+    "comentario": "🚀 Você viu essa luz no céu? Conta de qual cidade 👇"
+  },
+  {
+    "quando": "2026-12-27T11:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/cf8d7c8f-2a92-44d9-830a-b3d33640ef3a.png",
+    "legenda": "",
+    "slug": "story-noticia-2026-12-27",
+    "status": "agendado"
   }
 ]
