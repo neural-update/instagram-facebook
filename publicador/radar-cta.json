@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T16:29:38.244Z",
+ "gerado_em": "2026-12-26T15:39:43.610Z",
  "contas_lidas": 7,
  "contas_invalidas": [
   "canaldoschwarza: Invalid user id",
@@ -14,12 +14,12 @@
    "usuario": "spacetoday",
    "grupo": "astronomia-grande",
    "ok": true,
-   "seguidores": 2563001,
+   "seguidores": 2562460,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0,
    "palavras": {},
    "comentarios_por_curtida_com_pedido": null,
-   "comentarios_por_curtida_sem_pedido": 0.02,
+   "comentarios_por_curtida_sem_pedido": 0.021,
    "melhores_pedidos": []
   },
   {
@@ -44,12 +44,12 @@
    "usuario": "olhardigital",
    "grupo": "ciencia-tech",
    "ok": true,
-   "seguidores": 598505,
+   "seguidores": 598579,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0,
    "palavras": {},
    "comentarios_por_curtida_com_pedido": null,
-   "comentarios_por_curtida_sem_pedido": 0.042,
+   "comentarios_por_curtida_sem_pedido": 0.04,
    "melhores_pedidos": []
   },
   {
@@ -146,13 +146,24 @@
    "usuario": "intrinseca",
    "grupo": "livros",
    "ok": true,
-   "seguidores": 1061382,
+   "seguidores": 1061326,
    "posts_lidos": 50,
-   "pct_posts_pedindo": 0,
+   "pct_posts_pedindo": 0.02,
    "palavras": {},
-   "comentarios_por_curtida_com_pedido": null,
-   "comentarios_por_curtida_sem_pedido": 0.039,
-   "melhores_pedidos": []
+   "comentarios_por_curtida_com_pedido": 0.085,
+   "comentarios_por_curtida_sem_pedido": 0.04,
+   "melhores_pedidos": [
+    {
+     "quando": "2026-12-26",
+     "tipo": "FEED",
+     "pede": true,
+     "palavra": null,
+     "trecho": "Esse é um sinal para você comentar com uma foto de todas as novas leituras que chegaram na sua estante!",
+     "comentarios": 29,
+     "curtidas": 342,
+     "link": "https://www.instagram.com/p/DhaTXqjnVQM/"
+    }
+   ]
   }
  ],
  "hashtags": [
@@ -163,152 +174,32 @@
   },
   {
    "hashtag": "achadinhosdashopee",
-   "ok": true,
-   "posts": 10,
-   "pct_pedindo": 0.8,
-   "palavras": {
-    "PAPELARIA": 1,
-    "QUERO": 3,
-    "EU": 2,
-    "AQUI": 1
-   },
-   "comentarios_por_curtida_com_pedido": 0.561,
-   "comentarios_por_curtida_sem_pedido": 0.134,
-   "melhores_pedidos": [
-    {
-     "pede": true,
-     "palavra": "QUERO",
-     "trecho": "‼️Quer o link? Comente “QUERO” para receber o link no direct. ",
-     "comentarios": 4781,
-     "curtidas": 10018,
-     "link": "https://www.instagram.com/p/DUI83tTjk8o/"
-    },
-    {
-     "pede": true,
-     "palavra": "PAPELARIA",
-     "trecho": "💬Comenta PAPELARIA que envio o link na hora ♥️**",
-     "comentarios": 4379,
-     "curtidas": 5069,
-     "link": "https://www.instagram.com/p/DWjbp6TAHmJ/"
-    },
-    {
-     "pede": true,
-     "palavra": "QUERO",
-     "trecho": "Comenta QUERO que eu te mando os links 💌",
-     "comentarios": 2563,
-     "curtidas": 2026,
-     "link": "https://www.instagram.com/p/DdCtB-0AXYd/"
-    },
-    {
-     "pede": true,
-     "palavra": "QUERO",
-     "trecho": "Tudo barato amiga!!! Comenta QUERO pra receber os links 🫶🏼",
-     "comentarios": 1936,
-     "curtidas": 1983,
-     "link": "https://www.instagram.com/p/DWsE5cFlvb4/"
-    },
-    {
-     "pede": true,
-     "palavra": null,
-     "trecho": "Quer conferir o preço e o frete na Shopee? Comente **QUERO** ou deixe um emoji 💛 que eu te mando o link no direct.",
-     "comentarios": 827,
-     "curtidas": 1217,
-     "link": "https://www.instagram.com/p/DgTeyEPETFS/"
-    },
-    {
-     "pede": true,
-     "palavra": "EU",
-     "trecho": "Se quiserem o link de algum produto, comente “EU QUERO” que eu te envio o link!✨",
-     "comentarios": 265,
-     "curtidas": 1600,
-     "link": "https://www.instagram.com/p/DRpdC7mgC0D/"
-    },
-    {
-     "pede": true,
-     "palavra": "AQUI",
-     "trecho": "Comenta aqui embaixo 👇 e marca alguém que AMA deixar a casa cada vez mais bonita! ❤️",
-     "comentarios": 217,
-     "curtidas": 5423,
-     "link": "https://www.instagram.com/p/DdCkIsPFsKE/"
-    },
-    {
-     "pede": true,
-     "palavra": "EU",
-     "trecho": "Se você também ama deixar seu cantinho mais lindo, me fala aqui que eu te envio o link desses achadinhos! 💖 Comenta “EU QUERO” e já te passo! ",
-     "comentarios": 40,
-     "curtidas": 2118,
-     "link": "https://www.instagram.com/p/DJz-oYoyrnz/"
-    }
-   ]
+   "ok": false,
+   "erro": "Please reduce the amount of data you're asking for, then retry your request"
   },
   {
    "hashtag": "achadosshopee",
-   "ok": true,
-   "posts": 10,
-   "pct_pedindo": 0.6,
-   "palavras": {
-    "HOME": 1,
-    "AQUI": 1,
-    "EU": 1,
-    "CONFORTO": 1
-   },
-   "comentarios_por_curtida_com_pedido": 0.784,
-   "comentarios_por_curtida_sem_pedido": 0.003,
-   "melhores_pedidos": [
-    {
-     "pede": true,
-     "palavra": "HOME",
-     "trecho": "Já siga casadeliso pra ficar por dentro de tudo e comenta “HOME” que te envio os Links (tem que seguir o perfil pra receber direitinho) ✨",
-     "comentarios": 2697,
-     "curtidas": 2372,
-     "link": "https://www.instagram.com/p/DfLDCSfmLTz/"
-    },
-    {
-     "pede": true,
-     "palavra": null,
-     "trecho": "COMENTA ‘QUARTO’ PARA RECEBER OS LINKS",
-     "comentarios": 2369,
-     "curtidas": null,
-     "link": "https://www.instagram.com/p/DgqnnVjGm9m/"
-    },
-    {
-     "pede": true,
-     "palavra": "CONFORTO",
-     "trecho": "Comente CONFORTO que eu te mando os links no direct 👇",
-     "comentarios": 1642,
-     "curtidas": 976,
-     "link": "https://www.instagram.com/p/DgF0oZ3kX9w/"
-    },
-    {
-     "pede": true,
-     "palavra": null,
-     "trecho": "se quiser algo, só comentar aqui! 🥹",
-     "comentarios": 1154,
-     "curtidas": null,
-     "link": "https://www.instagram.com/p/Dgi3CSzEsuB/"
-    },
-    {
-     "pede": true,
-     "palavra": "EU",
-     "trecho": "Comenta “EU QUERO” aqui nos comentários que eu te envio o link direto no seu direct, ou clica no link da bio!",
-     "comentarios": 151,
-     "curtidas": 829,
-     "link": "https://www.instagram.com/p/DfdafjrEeA5/"
-    },
-    {
-     "pede": true,
-     "palavra": "AQUI",
-     "trecho": "Quer o link de algo? Comenta aqui. ",
-     "comentarios": 71,
-     "curtidas": 529,
-     "link": "https://www.instagram.com/p/DgN4UyGIyG1/"
-    }
-   ]
+   "ok": false,
+   "erro": "Please reduce the amount of data you're asking for, then retry your request"
   },
   {
    "hashtag": "projetorgalaxia",
-   "ok": false,
-   "erro": "Please reduce the amount of data you're asking for, then retry your request"
+   "ok": true,
+   "posts": 10,
+   "pct_pedindo": 0.1,
+   "palavras": {},
+   "comentarios_por_curtida_com_pedido": 0,
+   "comentarios_por_curtida_sem_pedido": 0.028,
+   "melhores_pedidos": [
+    {
+     "pede": true,
+     "palavra": null,
+     "trecho": "👉 Curtiu? Então chama no direct para garantir o seu com condição especial!",
+     "comentarios": 0,
+     "curtidas": 1,
+     "link": "https://www.instagram.com/p/DKpEXXeRLld/"
+    }
+   ]
   },
   {
    "hashtag": "astronomia",
@@ -319,14 +210,14 @@
     "EU": 1
    },
    "comentarios_por_curtida_com_pedido": 0.03,
-   "comentarios_por_curtida_sem_pedido": 0.022,
+   "comentarios_por_curtida_sem_pedido": 0.024,
    "melhores_pedidos": [
     {
      "pede": true,
      "palavra": "EU",
      "trecho": "Se você sempre sonhou em ter seu primeiro telescópio, comenta EU QUERO. 🔭",
      "comentarios": 245,
-     "curtidas": 8067,
+     "curtidas": 8064,
      "link": "https://www.instagram.com/p/DgJA4CRoCqh/"
     }
    ]
@@ -339,15 +230,15 @@
    "palavras": {
     "AQUI": 1
    },
-   "comentarios_por_curtida_com_pedido": 0.107,
-   "comentarios_por_curtida_sem_pedido": 0.051,
+   "comentarios_por_curtida_com_pedido": 0.1,
+   "comentarios_por_curtida_sem_pedido": 0.033,
    "melhores_pedidos": [
     {
      "pede": true,
      "palavra": "AQUI",
      "trecho": "Qual você já leu? E qual você colocaria nessa lista? Comenta aqui 👇",
-     "comentarios": 55,
-     "curtidas": 514,
+     "comentarios": 57,
+     "curtidas": 568,
      "link": "https://www.instagram.com/p/DhTwhKvj4Tp/"
     }
    ]
