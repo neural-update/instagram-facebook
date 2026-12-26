@@ -1,0 +1,16 @@
+# Diagnostico pontual (26/12/2026): so LE a Pagina, nao publica nem agenda nada. Apagar o ramo depois.
+name: Diagnostico fotos do Facebook
+on:
+  push:
+    branches: [diag-fotos-fb]
+permissions:
+  contents: read
+jobs:
+  le:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: node publicador/diag-fotos-fb.mjs
