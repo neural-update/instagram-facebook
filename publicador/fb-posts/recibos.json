@@ -2266,5 +2266,18 @@
       "id": "122166705927153806"
     },
     "state": "AGENDADO"
+  },
+  "29dez-um-raio-visto-de-cima": {
+    "quando": "2026-12-29T10:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122166705975153806",
+    "foto_id": "122166705975153806",
+    "readback": {
+      "created_time": "2026-12-26T11:18:53+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122166705975153806&set=p.122166705975153806&type=3",
+      "id": "122166705975153806"
+    },
+    "state": "AGENDADO"
   }
 }
