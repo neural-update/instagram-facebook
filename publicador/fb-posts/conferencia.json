@@ -1,6 +1,26 @@
 {
-  "em": "2026-12-25T10:22:51.067Z",
+  "em": "2026-12-26T10:45:42.333Z",
   "agendados": [
+    {
+      "id": "962589380261249_122166701451153806",
+      "quando": "2026-12-27T22:30:00.000Z",
+      "inicio": "Essas duas galáxias ganharam o apelido de Ratinhos"
+    },
+    {
+      "id": "962589380261249_122166701319153806",
+      "quando": "2026-12-27T18:30:00.000Z",
+      "inicio": "O Sol esticou esse braço de fogo. E, no mesmo dia,"
+    },
+    {
+      "id": "962589380261249_122166701211153806",
+      "quando": "2026-12-27T14:00:00.000Z",
+      "inicio": "Plutão tem uma faixa azul em volta dele. E o que p"
+    },
+    {
+      "id": "962589380261249_122166701097153806",
+      "quando": "2026-12-27T10:00:00.000Z",
+      "inicio": "Uma ilha sozinha no mar fez essa fila de redemoinh"
+    },
     {
       "id": "962589380261249_122166584169153806",
       "quando": "2026-12-26T22:30:00.000Z",
@@ -15,29 +35,59 @@
       "id": "962589380261249_122166584067153806",
       "quando": "2026-12-26T14:00:00.000Z",
       "inicio": "Tem um olho gigante no meio do deserto do Saara. E"
-    },
+    }
+  ],
+  "ultimos_publicados": [
     {
       "id": "962589380261249_122166584019153806",
-      "quando": "2026-12-26T10:00:00.000Z",
+      "quando": "2026-12-26T10:00:08+0000",
       "inicio": "Essa lua de Saturno parece uma esponja. E ela é me"
     },
     {
       "id": "962589380261249_122166524361153806",
-      "quando": "2026-12-25T22:30:00.000Z",
+      "quando": "2026-12-25T22:30:00+0000",
       "inicio": "Os Três Reis Magos estão no céu nesta noite de Nat"
     },
     {
+      "id": "962589380261249_122166638541153806",
+      "quando": "2026-12-25T21:02:29+0000",
+      "inicio": "Existe um FELIZ NATAL que nunca vai chegar (nem na"
+    },
+    {
+      "id": "962589380261249_122166638409153806",
+      "quando": "2026-12-25T21:01:35+0000",
+      "inicio": "Existe um FELIZ NATAL que nunca vai chegar (nem na"
+    },
+    {
       "id": "962589380261249_122166524313153806",
-      "quando": "2026-12-25T18:30:00.000Z",
+      "quando": "2026-12-25T18:30:00+0000",
       "inicio": "Essa estrela pisca como luz de Natal. E em volta d"
     },
     {
+      "id": "962589380261249_122166621153153806",
+      "quando": "2026-12-25T17:01:53+0000",
+      "inicio": "O maior telescópio do espaço foi um PRESENTE DE NA"
+    },
+    {
+      "id": "962589380261249_122166621093153806",
+      "quando": "2026-12-25T17:01:19+0000",
+      "inicio": "O maior telescópio do espaço foi um PRESENTE DE NA"
+    },
+    {
       "id": "962589380261249_122166524265153806",
-      "quando": "2026-12-25T14:00:00.000Z",
+      "quando": "2026-12-25T14:00:06+0000",
       "inicio": "Plutão pintou a própria lua de vermelho. A mancha "
-    }
-  ],
-  "ultimos_publicados": [
+    },
+    {
+      "id": "962589380261249_122166589131153806",
+      "quando": "2026-12-25T11:02:14+0000",
+      "inicio": "Tem uma ÁRVORE DE NATAL no espaço (e as luzes são "
+    },
+    {
+      "id": "962589380261249_122166589005153806",
+      "quando": "2026-12-25T11:01:22+0000",
+      "inicio": "Tem uma ÁRVORE DE NATAL no espaço (e as luzes são "
+    },
     {
       "id": "962589380261249_122166524211153806",
       "quando": "2026-12-25T10:00:02+0000",
@@ -47,56 +97,6 @@
       "id": "962589380261249_122165558067153806",
       "quando": "2026-12-24T22:30:00+0000",
       "inicio": "Olha pro leste hoje à noite: a Lua de Natal vai es"
-    },
-    {
-      "id": "962589380261249_122166521115153806",
-      "quando": "2026-12-24T21:02:36+0000",
-      "inicio": "A luz das Três Marias NÃO é de hoje (saiu há mais "
-    },
-    {
-      "id": "962589380261249_122166521091153806",
-      "quando": "2026-12-24T21:02:04+0000",
-      "inicio": "A luz das Três Marias NÃO é de hoje (saiu há mais "
-    },
-    {
-      "id": "962589380261249_122165557953153806",
-      "quando": "2026-12-24T18:30:01+0000",
-      "inicio": "O céu tem uma árvore de Natal. E ela é feita de es"
-    },
-    {
-      "id": "962589380261249_122166501921153806",
-      "quando": "2026-12-24T17:02:42+0000",
-      "inicio": "A foto mais famosa da Terra NÃO foi planejada (foi"
-    },
-    {
-      "id": "962589380261249_122166501765153806",
-      "quando": "2026-12-24T17:02:14+0000",
-      "inicio": "A foto mais famosa da Terra NÃO foi planejada (foi"
-    },
-    {
-      "id": "962589380261249_122165557839153806",
-      "quando": "2026-12-24T14:00:00+0000",
-      "inicio": "De um Natal até o outro, você vai viajar quase 1 b"
-    },
-    {
-      "id": "962589380261249_122166470967153806",
-      "quando": "2026-12-24T11:02:39+0000",
-      "inicio": "O Webb pode ter visto LUAS nascendo (logo abaixo d"
-    },
-    {
-      "id": "962589380261249_122166470949153806",
-      "quando": "2026-12-24T11:02:01+0000",
-      "inicio": "O Webb pode ter visto LUAS nascendo (logo abaixo d"
-    },
-    {
-      "id": "962589380261249_122165557599153806",
-      "quando": "2026-12-24T10:00:01+0000",
-      "inicio": "Na véspera de Natal de 1968, três pessoas viram o "
-    },
-    {
-      "id": "962589380261249_122165557521153806",
-      "quando": "2026-12-23T22:30:02+0000",
-      "inicio": "Surpresa: a Lua cheia é a pior hora pra ver as cra"
     }
   ]
 }
