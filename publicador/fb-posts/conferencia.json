@@ -1,6 +1,86 @@
 {
-  "em": "2026-12-26T10:45:42.333Z",
+  "em": "2026-12-26T11:19:36.467Z",
   "agendados": [
+    {
+      "id": "962589380261249_122166707247153806",
+      "quando": "2026-12-31T22:30:00.000Z",
+      "inicio": "Esses fogos de artifício estouraram há mais de 160"
+    },
+    {
+      "id": "962589380261249_122166707193153806",
+      "quando": "2026-12-31T18:30:00.000Z",
+      "inicio": "Um vulcão explodiu, e os astronautas estavam passa"
+    },
+    {
+      "id": "962589380261249_122166706989153806",
+      "quando": "2026-12-31T14:00:00.000Z",
+      "inicio": "Anota aí o que olhar no céu em janeiro de 2027. Sã"
+    },
+    {
+      "id": "962589380261249_122166706935153806",
+      "quando": "2026-12-31T10:00:00.000Z",
+      "inicio": "Isso no meio do mar não é uma ilha. É um iceberg q"
+    },
+    {
+      "id": "962589380261249_122166706869153806",
+      "quando": "2026-12-30T22:30:00.000Z",
+      "inicio": "Esses pontinhos em fila na frente do Sol têm gente"
+    },
+    {
+      "id": "962589380261249_122166706815153806",
+      "quando": "2026-12-30T18:30:00.000Z",
+      "inicio": "Parece um mar com ondas de areia. Só que é gás, e "
+    },
+    {
+      "id": "962589380261249_122166706731153806",
+      "quando": "2026-12-30T14:00:00.000Z",
+      "inicio": "Visto do espaço, o Rio Amazonas parece doce de lei"
+    },
+    {
+      "id": "962589380261249_122166706485153806",
+      "quando": "2026-12-30T10:00:00.000Z",
+      "inicio": "Essa lua de Marte está caindo bem devagar. E, um d"
+    },
+    {
+      "id": "962589380261249_122166706347153806",
+      "quando": "2026-12-29T22:30:00.000Z",
+      "inicio": "Esse olho no espaço é uma estrela que morreu. E o "
+    },
+    {
+      "id": "962589380261249_122166706101153806",
+      "quando": "2026-12-29T18:30:00.000Z",
+      "inicio": "Essa nuvem de poeira é uma avalanche em Marte. A s"
+    },
+    {
+      "id": "962589380261249_122166706023153806",
+      "quando": "2026-12-29T14:00:00.000Z",
+      "inicio": "Essa lua de Saturno tem um lado claro e outro escu"
+    },
+    {
+      "id": "962589380261249_122166705975153806",
+      "quando": "2026-12-29T10:00:00.000Z",
+      "inicio": "Isso parece uma nebulosa, mas é um raio. Ele foi v"
+    },
+    {
+      "id": "962589380261249_122166705927153806",
+      "quando": "2026-12-28T22:30:00.000Z",
+      "inicio": "Essa bolha é de verdade e está no espaço. Quem sop"
+    },
+    {
+      "id": "962589380261249_122166705879153806",
+      "quando": "2026-12-28T18:30:00.000Z",
+      "inicio": "Pedaços desse asteroide já caíram na Terra. E tem "
+    },
+    {
+      "id": "962589380261249_122166705801153806",
+      "quando": "2026-12-28T14:00:00.000Z",
+      "inicio": "Isso em Marte não é uma cobra. É um redemoinho de "
+    },
+    {
+      "id": "962589380261249_122166705753153806",
+      "quando": "2026-12-28T10:00:00.000Z",
+      "inicio": "Essa mancha branca não é neve nem nuvem. É sal, no"
+    },
     {
       "id": "962589380261249_122166701451153806",
       "quando": "2026-12-27T22:30:00.000Z",
@@ -38,6 +118,16 @@
     }
   ],
   "ultimos_publicados": [
+    {
+      "id": "962589380261249_122166704193153806",
+      "quando": "2026-12-26T11:01:58+0000",
+      "inicio": "O Hubble fotografou uma EXPLOSÃO (e não é o ponto "
+    },
+    {
+      "id": "962589380261249_122166704151153806",
+      "quando": "2026-12-26T11:01:23+0000",
+      "inicio": "O Hubble fotografou uma EXPLOSÃO (e não é o ponto "
+    },
     {
       "id": "962589380261249_122166584019153806",
       "quando": "2026-12-26T10:00:08+0000",
@@ -87,16 +177,6 @@
       "id": "962589380261249_122166589005153806",
       "quando": "2026-12-25T11:01:22+0000",
       "inicio": "Tem uma ÁRVORE DE NATAL no espaço (e as luzes são "
-    },
-    {
-      "id": "962589380261249_122166524211153806",
-      "quando": "2026-12-25T10:00:02+0000",
-      "inicio": "Em Marte também neva. E o floco de neve de lá tem "
-    },
-    {
-      "id": "962589380261249_122165558067153806",
-      "quando": "2026-12-24T22:30:00+0000",
-      "inicio": "Olha pro leste hoje à noite: a Lua de Natal vai es"
     }
   ]
 }
