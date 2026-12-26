@@ -11476,87 +11476,6 @@
     "origem": "stories-produto (ferias-de-verao)"
   },
   {
-    "quando": "2026-12-29T00:00:00.000Z",
-    "tipo": "story",
-    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/antes-depois-lua-3d.jpg",
-    "legenda": "",
-    "slug": "story-produto-antes-depois-lua-3d-2026-12-28",
-    "status": "agendado",
-    "origem": "stories-produto (ferias-de-verao)"
-  },
-  {
-    "quando": "2026-12-30T00:00:00.000Z",
-    "tipo": "story",
-    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-telescopio.jpg",
-    "legenda": "",
-    "slug": "story-produto-pergunta-telescopio-2026-12-29",
-    "status": "agendado",
-    "origem": "stories-produto (ferias-de-verao)"
-  },
-  {
-    "quando": "2026-12-31T00:00:00.000Z",
-    "tipo": "story",
-    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-projetor.jpg",
-    "legenda": "",
-    "slug": "story-produto-pergunta-projetor-2026-12-30",
-    "status": "agendado",
-    "origem": "stories-produto (ferias-de-verao)"
-  },
-  {
-    "quando": "2027-01-01T00:00:00.000Z",
-    "tipo": "story",
-    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-telescopio.jpg",
-    "legenda": "",
-    "slug": "story-produto-pergunta-telescopio-2026-12-31",
-    "status": "agendado",
-    "origem": "stories-produto (ferias-de-verao)"
-  },
-  {
-    "quando": "2027-01-02T00:00:00.000Z",
-    "tipo": "story",
-    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-lua-3d.jpg",
-    "legenda": "",
-    "slug": "story-produto-pergunta-lua-3d-2027-01-01",
-    "status": "agendado",
-    "origem": "stories-produto (ferias-de-verao)"
-  },
-  {
-    "quando": "2027-01-03T00:00:00.000Z",
-    "tipo": "story",
-    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/antes-depois-telescopio.jpg",
-    "legenda": "",
-    "slug": "story-produto-antes-depois-telescopio-2027-01-02",
-    "status": "agendado",
-    "origem": "stories-produto (ferias-de-verao)"
-  },
-  {
-    "quando": "2027-01-04T00:00:00.000Z",
-    "tipo": "story",
-    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/antes-depois-projetor.jpg",
-    "legenda": "",
-    "slug": "story-produto-antes-depois-projetor-2027-01-03",
-    "status": "agendado",
-    "origem": "stories-produto (ferias-de-verao)"
-  },
-  {
-    "quando": "2027-01-05T00:00:00.000Z",
-    "tipo": "story",
-    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/antes-depois-telescopio.jpg",
-    "legenda": "",
-    "slug": "story-produto-antes-depois-telescopio-2027-01-04",
-    "status": "agendado",
-    "origem": "stories-produto (ferias-de-verao)"
-  },
-  {
-    "quando": "2027-01-06T00:00:00.000Z",
-    "tipo": "story",
-    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/antes-depois-lua-3d.jpg",
-    "legenda": "",
-    "slug": "story-produto-antes-depois-lua-3d-2027-01-05",
-    "status": "agendado",
-    "origem": "stories-produto (ferias-de-verao)"
-  },
-  {
     "quando": "2026-12-28T10:00:00.000Z",
     "tipo": "carrossel",
     "slug": "fb-28dez-o-maior-deserto-de-sal-do-mundo",
@@ -11615,6 +11534,15 @@
     "comentario": "Que nome você daria pra essa bolha? 👇",
     "origem": "carrossel/de-facebook.js",
     "status": "agendado"
+  },
+  {
+    "quando": "2026-12-29T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/antes-depois-lua-3d.jpg",
+    "legenda": "",
+    "slug": "story-produto-antes-depois-lua-3d-2026-12-28",
+    "status": "agendado",
+    "origem": "stories-produto (ferias-de-verao)"
   },
   {
     "quando": "2026-12-29T10:00:00.000Z",
@@ -11677,6 +11605,15 @@
     "status": "agendado"
   },
   {
+    "quando": "2026-12-30T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-telescopio.jpg",
+    "legenda": "",
+    "slug": "story-produto-pergunta-telescopio-2026-12-29",
+    "status": "agendado",
+    "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
     "quando": "2026-12-30T10:00:00.000Z",
     "tipo": "carrossel",
     "slug": "fb-30dez-a-lua-de-marte-que-esta-caindo",
@@ -11737,6 +11674,15 @@
     "status": "agendado"
   },
   {
+    "quando": "2026-12-31T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-projetor.jpg",
+    "legenda": "",
+    "slug": "story-produto-pergunta-projetor-2026-12-30",
+    "status": "agendado",
+    "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
     "quando": "2026-12-31T10:00:00.000Z",
     "tipo": "carrossel",
     "slug": "fb-31dez-o-iceberg-que-parece-uma-ilha",
@@ -11795,5 +11741,59 @@
     "comentario": "O que você quer ver no céu em 2027? 👇",
     "origem": "carrossel/de-facebook.js",
     "status": "agendado"
+  },
+  {
+    "quando": "2027-01-01T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-telescopio.jpg",
+    "legenda": "",
+    "slug": "story-produto-pergunta-telescopio-2026-12-31",
+    "status": "agendado",
+    "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2027-01-02T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-lua-3d.jpg",
+    "legenda": "",
+    "slug": "story-produto-pergunta-lua-3d-2027-01-01",
+    "status": "agendado",
+    "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2027-01-03T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/antes-depois-telescopio.jpg",
+    "legenda": "",
+    "slug": "story-produto-antes-depois-telescopio-2027-01-02",
+    "status": "agendado",
+    "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2027-01-04T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/antes-depois-projetor.jpg",
+    "legenda": "",
+    "slug": "story-produto-antes-depois-projetor-2027-01-03",
+    "status": "agendado",
+    "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2027-01-05T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/antes-depois-telescopio.jpg",
+    "legenda": "",
+    "slug": "story-produto-antes-depois-telescopio-2027-01-04",
+    "status": "agendado",
+    "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2027-01-06T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/antes-depois-lua-3d.jpg",
+    "legenda": "",
+    "slug": "story-produto-antes-depois-lua-3d-2027-01-05",
+    "status": "agendado",
+    "origem": "stories-produto (ferias-de-verao)"
   }
 ]
