@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-26T10:34:32.498Z",
+  "gerado_em": "2026-12-26T15:46:58.262Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
@@ -777,11 +777,11 @@
     },
     {
       "d": "2026-12-25",
-      "views": 1571
+      "views": 1572
     },
     {
       "d": "2026-12-26",
-      "views": 4
+      "views": 523
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1448,12 +1448,12 @@
     },
     {
       "d": "2026-12-25",
-      "valor": 0.03,
+      "valor": 0.0303,
       "moeda": "USD"
     },
     {
       "d": "2026-12-26",
-      "valor": 0,
+      "valor": 0.02,
       "moeda": "USD"
     }
   ],
@@ -1465,6 +1465,32 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "1706979387847455",
+      "quando": "2026-12-26T11:01:30+0000",
+      "titulo": "O Hubble fotografou uma EXPLOSÃO (e não é o ponto que você olhou primeiro) 💥",
+      "link": "https://www.facebook.com/reel/1706979387847455/",
+      "segundos": 41.625,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 291,
+      "alcance": null,
+      "tempo_medio_ms": 7819,
+      "interacoes": 0
+    },
+    {
+      "id": "1146752434898094",
+      "quando": "2026-12-26T11:01:08+0000",
+      "titulo": "O Hubble fotografou uma EXPLOSÃO (e não é o ponto que você olhou primeiro) 💥",
+      "link": "https://www.facebook.com/reel/1146752434898094/",
+      "segundos": 41.625,
+      "curtidas": 4,
+      "comentarios": 0,
+      "views": 217,
+      "alcance": null,
+      "tempo_medio_ms": 6970,
+      "interacoes": 0
+    },
+    {
       "id": "1049839010834578",
       "quando": "2026-12-25T21:01:57+0000",
       "titulo": "Existe um FELIZ NATAL que nunca vai chegar (nem na velocidade da luz) 🎄",
@@ -1472,9 +1498,9 @@
       "segundos": 34.916,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 391,
+      "views": 394,
       "alcance": null,
-      "tempo_medio_ms": 4394,
+      "tempo_medio_ms": 4387,
       "interacoes": 0
     },
     {
@@ -1500,7 +1526,7 @@
       "comentarios": 0,
       "views": 210,
       "alcance": null,
-      "tempo_medio_ms": 5558,
+      "tempo_medio_ms": 5531,
       "interacoes": 0
     },
     {
@@ -1511,9 +1537,9 @@
       "segundos": 38.583,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 251,
+      "views": 252,
       "alcance": null,
-      "tempo_medio_ms": 7303,
+      "tempo_medio_ms": 7274,
       "interacoes": 1
     },
     {
@@ -1524,9 +1550,9 @@
       "segundos": 41.416,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 208,
+      "views": 209,
       "alcance": null,
-      "tempo_medio_ms": 4934,
+      "tempo_medio_ms": 4915,
       "interacoes": 0
     },
     {
@@ -1537,9 +1563,9 @@
       "segundos": 41.416,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 230,
+      "views": 231,
       "alcance": null,
-      "tempo_medio_ms": 4259,
+      "tempo_medio_ms": 4245,
       "interacoes": 0
     },
     {
@@ -1589,9 +1615,9 @@
       "segundos": 35.291,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 472,
+      "views": 473,
       "alcance": null,
-      "tempo_medio_ms": 8798,
+      "tempo_medio_ms": 8855,
       "interacoes": 0
     },
     {
@@ -1656,7 +1682,7 @@
       "comentarios": 0,
       "views": 280,
       "alcance": null,
-      "tempo_medio_ms": 7942,
+      "tempo_medio_ms": 7910,
       "interacoes": 1
     },
     {
@@ -1669,7 +1695,7 @@
       "comentarios": 1,
       "views": 259,
       "alcance": null,
-      "tempo_medio_ms": 9820,
+      "tempo_medio_ms": 9776,
       "interacoes": 2
     },
     {
@@ -1784,9 +1810,9 @@
       "segundos": 32.416,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 349,
+      "views": 350,
       "alcance": null,
-      "tempo_medio_ms": 4847,
+      "tempo_medio_ms": 4834,
       "interacoes": 0
     },
     {
@@ -1862,9 +1888,9 @@
       "segundos": 40.791,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 313,
+      "views": 314,
       "alcance": null,
-      "tempo_medio_ms": 8548,
+      "tempo_medio_ms": 8526,
       "interacoes": 0
     },
     {
@@ -1940,9 +1966,9 @@
       "segundos": 36.208,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 279,
+      "views": 280,
       "alcance": null,
-      "tempo_medio_ms": 7723,
+      "tempo_medio_ms": 7697,
       "interacoes": 0
     },
     {
