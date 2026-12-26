@@ -48,13 +48,13 @@ No meio dela tem dois funis que parecem tornados. Cada um tem meio ano-luz de co
 add(30, '1930', 'os-pontinhos-na-frente-do-sol', `
 Esses pontinhos em fila na frente do Sol têm gente dentro. É a Estação Espacial passando.
 
-A foto foi feita da Terra, no eclipse de 21 de agosto de 2017. A mordida no Sol é a Lua. Os sete pontinhos em fila são a mesma estação, fotografada sete vezes, com seis pessoas a bordo.
+A foto foi feita da Terra, no eclipse de 21 de agosto de 2017. A mordida no Sol é a Lua. Os pontinhos em fila são a mesma estação, fotografada várias vezes seguidas, com seis pessoas a bordo. As manchas sem forma são do próprio Sol.
 
 Com um zoom maior, dá pra ver até a forma dela. A Estação Espacial é quase do tamanho de um campo de futebol e voa a 8 km por segundo. Por isso, ela cruza o Sol inteiro em cerca de 1 segundo. Piscou, perdeu.
 
 Em 12 de agosto de 2026, os fotógrafos da NASA conseguiram de novo, em outro eclipse. Eles calculam o lugar e a hora certinhos, e usam filtro especial. Nunca olhe pro Sol sem filtro. Você teria paciência pra uma foto dessas? 📸
 
-📷 NASA/Joel Kowsky (Wyoming, Estados Unidos, 21 de agosto de 2017; montagem de sete fotos)
+📷 NASA/Joel Kowsky (Wyoming, Estados Unidos, 21 de agosto de 2017; montagem de várias fotos)
 `, 'estacao-frente-do-sol.jpg');
 
 const saida = process.argv[2];
