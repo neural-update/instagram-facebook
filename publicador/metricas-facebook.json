@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-25T21:58:13.253Z",
+  "gerado_em": "2026-12-26T10:34:32.498Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 252,
-    "curtidas": 252
+    "seguidores": 255,
+    "curtidas": 255
   },
   "pagina_diaria": [
     {
@@ -777,7 +777,11 @@
     },
     {
       "d": "2026-12-25",
-      "views": 1055
+      "views": 1571
+    },
+    {
+      "d": "2026-12-26",
+      "views": 4
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1444,7 +1448,12 @@
     },
     {
       "d": "2026-12-25",
-      "valor": 0.02,
+      "valor": 0.03,
+      "moeda": "USD"
+    },
+    {
+      "d": "2026-12-26",
+      "valor": 0,
       "moeda": "USD"
     }
   ],
@@ -1461,11 +1470,11 @@
       "titulo": "Existe um FELIZ NATAL que nunca vai chegar (nem na velocidade da luz) 🎄",
       "link": "https://www.facebook.com/reel/1049839010834578/",
       "segundos": 34.916,
-      "curtidas": 0,
+      "curtidas": 3,
       "comentarios": 0,
-      "views": 54,
+      "views": 391,
       "alcance": null,
-      "tempo_medio_ms": 6971,
+      "tempo_medio_ms": 4394,
       "interacoes": 0
     },
     {
@@ -1474,11 +1483,11 @@
       "titulo": "Existe um FELIZ NATAL que nunca vai chegar (nem na velocidade da luz) 🎄",
       "link": "https://www.facebook.com/reel/1731327301996394/",
       "segundos": 34.916,
-      "curtidas": 1,
+      "curtidas": 3,
       "comentarios": 0,
-      "views": 85,
+      "views": 228,
       "alcance": null,
-      "tempo_medio_ms": 5764,
+      "tempo_medio_ms": 5408,
       "interacoes": 0
     },
     {
@@ -1489,9 +1498,9 @@
       "segundos": 38.583,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 206,
+      "views": 210,
       "alcance": null,
-      "tempo_medio_ms": 5622,
+      "tempo_medio_ms": 5558,
       "interacoes": 0
     },
     {
@@ -1502,9 +1511,9 @@
       "segundos": 38.583,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 245,
+      "views": 251,
       "alcance": null,
-      "tempo_medio_ms": 7423,
+      "tempo_medio_ms": 7303,
       "interacoes": 1
     },
     {
@@ -1528,9 +1537,9 @@
       "segundos": 41.416,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 228,
+      "views": 230,
       "alcance": null,
-      "tempo_medio_ms": 4101,
+      "tempo_medio_ms": 4259,
       "interacoes": 0
     },
     {
@@ -1580,9 +1589,9 @@
       "segundos": 35.291,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 471,
+      "views": 472,
       "alcance": null,
-      "tempo_medio_ms": 8819,
+      "tempo_medio_ms": 8798,
       "interacoes": 0
     },
     {
@@ -1593,9 +1602,9 @@
       "segundos": 35.083,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 257,
+      "views": 259,
       "alcance": null,
-      "tempo_medio_ms": 5185,
+      "tempo_medio_ms": 5152,
       "interacoes": 0
     },
     {
@@ -1606,9 +1615,9 @@
       "segundos": 35.083,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 218,
+      "views": 219,
       "alcance": null,
-      "tempo_medio_ms": 6333,
+      "tempo_medio_ms": 6306,
       "interacoes": 0
     },
     {
@@ -1632,9 +1641,9 @@
       "segundos": 40.416,
       "curtidas": 34,
       "comentarios": 0,
-      "views": 1510,
+      "views": 1511,
       "alcance": null,
-      "tempo_medio_ms": 10074,
+      "tempo_medio_ms": 10081,
       "interacoes": 3
     },
     {
@@ -1645,7 +1654,7 @@
       "segundos": 32.125,
       "curtidas": 6,
       "comentarios": 0,
-      "views": 279,
+      "views": 280,
       "alcance": null,
       "tempo_medio_ms": 7942,
       "interacoes": 1
@@ -1658,10 +1667,10 @@
       "segundos": 32.125,
       "curtidas": 2,
       "comentarios": 1,
-      "views": 258,
+      "views": 259,
       "alcance": null,
       "tempo_medio_ms": 9820,
-      "interacoes": 1
+      "interacoes": 2
     },
     {
       "id": "1472769348364081",
@@ -2282,9 +2291,9 @@
       "segundos": 40.916,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 287,
+      "views": 288,
       "alcance": null,
-      "tempo_medio_ms": 10747,
+      "tempo_medio_ms": 10711,
       "interacoes": 0
     },
     {
@@ -2451,9 +2460,9 @@
       "segundos": 31.25,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 1152,
+      "views": 1153,
       "alcance": null,
-      "tempo_medio_ms": 12280,
+      "tempo_medio_ms": 12269,
       "interacoes": 0
     },
     {
