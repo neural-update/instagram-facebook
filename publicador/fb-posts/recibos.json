@@ -2227,5 +2227,18 @@
       "id": "122166705753153806"
     },
     "state": "AGENDADO"
+  },
+  "28dez-o-redemoinho-de-marte": {
+    "quando": "2026-12-28T14:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122166705801153806",
+    "foto_id": "122166705801153806",
+    "readback": {
+      "created_time": "2026-12-26T11:18:42+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122166705801153806&set=p.122166705801153806&type=3",
+      "id": "122166705801153806"
+    },
+    "state": "AGENDADO"
   }
 }
