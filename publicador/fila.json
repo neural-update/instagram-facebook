@@ -11442,5 +11442,14 @@
     "slug": "story-produto-antes-depois-telescopio-2027-01-04",
     "status": "agendado",
     "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2027-01-06T00:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/antes-depois-lua-3d.jpg",
+    "legenda": "",
+    "slug": "story-produto-antes-depois-lua-3d-2027-01-05",
+    "status": "agendado",
+    "origem": "stories-produto (ferias-de-verao)"
   }
 ]
