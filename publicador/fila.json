@@ -11555,5 +11555,245 @@
     "slug": "story-produto-antes-depois-lua-3d-2027-01-05",
     "status": "agendado",
     "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2026-12-28T10:00:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-28dez-o-maior-deserto-de-sal-do-mundo",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-28dez-o-maior-deserto-de-sal-do-mundo/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-28dez-o-maior-deserto-de-sal-do-mundo/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-28dez-o-maior-deserto-de-sal-do-mundo/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-28dez-o-maior-deserto-de-sal-do-mundo/04.jpg"
+    ],
+    "legenda": "Essa mancha branca não é neve nem nuvem. É sal, no maior deserto de sal do mundo.\n\nÉ o Salar de Uyuni, na Bolívia, a uns 3.600 metros de altura. Ele tem mais de 10 mil km², quase metade do estado de Sergipe. Num passado distante, ali havia um lago. A água secou e o sal ficou.\n\nDo lado do sal tem até um vulcão, o Tunupa. Em muitos pontos, a crosta de sal passa de 10 metros de espessura. Quando chove, uma camada fina de água cobre tudo e o chão vira um espelho do céu.\n\nO chão é tão plano que ajuda até satélite. Os cientistas usam o salar pra conferir se os sensores lá de cima estão medindo a altura direito. E ainda tem lítio ali embaixo, o metal das baterias de celular. Você andaria nesse chão? 🧂\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA (Estação Espacial Internacional. 1: 10 de maio de 2015; 3: 3 de novembro de 2005; 2 e 4: NASA/Jessica Meir, 21 de fevereiro de 2026)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Você andaria nesse chão de sal? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-28T14:00:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-28dez-o-redemoinho-de-marte",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-28dez-o-redemoinho-de-marte/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-28dez-o-redemoinho-de-marte/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-28dez-o-redemoinho-de-marte/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-28dez-o-redemoinho-de-marte/04.jpg"
+    ],
+    "legenda": "Isso em Marte não é uma cobra. É um redemoinho de poeira quase da altura do maior prédio do mundo.\n\nEle tinha uns 800 metros de altura e só 30 de largura. O vento entortou a coluna no meio do caminho, e ela ficou com esse corpo de serpente. A mancha escura no chão é a sombra dela.\n\nO redemoinho nasce quando o Sol esquenta o chão. O ar quente sobe rápido, começa a girar e carrega a poeira junto. É igual ao que aparece em terreno seco aqui no Brasil, só que gigante.\n\nE esse vento já ajudou dois robôs da NASA. Os redemoinhos limparam a poeira dos painéis solares do Spirit e do Opportunity, e eles voltaram a ter mais energia pra trabalhar. 🌪️\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/JPL-Caltech/University of Arizona (sonda MRO, a primeira foto é de 16 de fevereiro de 2012)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Você já viu um redemoinho de poeira de perto? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-28T18:30:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-28dez-pedacos-desse-asteroide-caem-na-terra",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-28dez-pedacos-desse-asteroide-caem-na-terra/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-28dez-pedacos-desse-asteroide-caem-na-terra/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-28dez-pedacos-desse-asteroide-caem-na-terra/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-28dez-pedacos-desse-asteroide-caem-na-terra/04.jpg"
+    ],
+    "legenda": "Pedaços desse asteroide já caíram na Terra. E tem gente que guarda um deles em casa.\n\nEle se chama Vesta e tem uns 500 km de largura. Fica no cinturão de asteroides, entre Marte e Júpiter. A sonda Dawn, da NASA, passou mais de um ano em volta dele, entre 2011 e 2012, e fotografou tudo de perto.\n\nUma pancada gigante abriu um buraco no sul de Vesta. Isso foi há cerca de 1 bilhão de anos. A cratera tem 500 km, quase a largura do asteroide inteiro, e no meio dela sobrou uma montanha com mais que o dobro da altura do Everest.\n\nA batida jogou muita pedra no espaço, e parte dela veio parar aqui. De cada 100 meteoritos que a gente vê cair, uns 6 são de Vesta. Você teria coragem de segurar um pedaço de asteroide na mão? ☄️\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/JPL-Caltech/UCLA/MPS/DLR/IDA (sonda Dawn, 2011 e 2012; a primeira é de 24 de julho de 2011)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Você teria coragem de segurar um pedaço de asteroide? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-28T22:30:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-28dez-a-estrela-que-soprou-uma-bolha",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-28dez-a-estrela-que-soprou-uma-bolha/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-28dez-a-estrela-que-soprou-uma-bolha/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-28dez-a-estrela-que-soprou-uma-bolha/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-28dez-a-estrela-que-soprou-uma-bolha/04.jpg"
+    ],
+    "legenda": "Essa bolha é de verdade e está no espaço. Quem soprou foi uma estrela.\n\nÉ a Nebulosa da Bolha, a 7.100 anos-luz daqui. A estrela é aquele ponto brilhante, um pouco fora do centro. Ela tem umas 45 vezes a massa do Sol e solta um vento de gás a mais de 6 milhões de km por hora.\n\nEsse vento empurra o gás frio que está em volta. É como um trator limpando neve: o gás vai se juntando na frente e forma a casca da bolha. De ponta a ponta, ela tem 7 anos-luz. É mais que a distância daqui até a estrela mais perto do Sol.\n\nUma estrela assim vive pouco. Daqui a 10 ou 20 milhões de anos, essa deve explodir. Até lá, a bolha continua crescendo. Você já tinha visto uma bolha desse tamanho? 🫧\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA, ESA e Hubble Heritage Team (STScI/AURA) (telescópio Hubble, fevereiro de 2016). 4, bolha da estrela WR 31a: ESA/Hubble e NASA\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Que nome você daria pra essa bolha? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-29T10:00:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-29dez-um-raio-visto-de-cima",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-29dez-um-raio-visto-de-cima/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-29dez-um-raio-visto-de-cima/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-29dez-um-raio-visto-de-cima/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-29dez-um-raio-visto-de-cima/04.jpg"
+    ],
+    "legenda": "Isso parece uma nebulosa, mas é um raio. Ele foi visto de cima, lá da Estação Espacial.\n\nA foto é de 15 de maio de 2025, perto da costa dos Estados Unidos. A estação passava a uns 420 km de altura. O raio estourou dentro da nuvem e acendeu tudo por dentro, como uma lâmpada atrás da cortina.\n\nUm raio esquenta o ar a quase 28 mil graus. É umas cinco vezes mais quente que a superfície do Sol. O ar se estica tão rápido que faz aquele estrondo, o trovão.\n\nE o Brasil é o país com mais raios no mundo. São uns 78 milhões por ano, em média, segundo o INPE. O verão é a época mais forte. Ouviu trovão, saia do campo aberto e da água. Aí na sua cidade cai muito raio? ⚡\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA (Estação Espacial Internacional. 1: 15 de maio de 2025; 2 e 3: agosto de 2024; 4: 17 de agosto de 2022)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Aí na sua cidade cai muito raio? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-29T14:00:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-29dez-japeto-a-lua-de-duas-caras",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-29dez-japeto-a-lua-de-duas-caras/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-29dez-japeto-a-lua-de-duas-caras/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-29dez-japeto-a-lua-de-duas-caras/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-29dez-japeto-a-lua-de-duas-caras/04.jpg"
+    ],
+    "legenda": "Essa lua de Saturno tem um lado claro e outro escuro. E não é sombra, ela é assim mesmo.\n\nO nome dela é Jápeto, e ela tem uns 1.470 km de largura. Um lado é claro como neve suja. O outro é quase tão escuro quanto carvão.\n\nO lado escuro junta poeira que vem de fora. Por ser escuro, ele esquenta mais com o Sol, e o gelo dali vira vapor e vai congelar no lado claro. Assim, o escuro fica cada vez mais escuro, e o claro, cada vez mais claro.\n\nJápeto ainda tem uma fileira de montanhas bem na linha do equador. Algumas passam de 10 km de altura, mais que o Everest. O astrônomo Giovanni Cassini descobriu essa lua no século 17 e estranhou uma coisa: ela sumia sempre do mesmo lado de Saturno. Era a cara escura virada pra nós. 🌗\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/JPL/Space Science Institute (sonda Cassini)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Qual lado você escolheria pra pousar, o claro ou o escuro? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-29T18:30:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-29dez-uma-avalanche-em-marte",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-29dez-uma-avalanche-em-marte/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-29dez-uma-avalanche-em-marte/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-29dez-uma-avalanche-em-marte/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-29dez-uma-avalanche-em-marte/04.jpg"
+    ],
+    "legenda": "Essa nuvem de poeira é uma avalanche em Marte. A sonda passou bem na hora e fez a foto.\n\nFoi em 29 de maio de 2019, no polo norte do planeta. O gelo e a terra despencaram de um paredão de 500 metros, mais alto que o Pão de Açúcar. E em 2008 a mesma sonda já tinha pegado outras caindo.\n\nO paredão é feito de camadas de gelo com poeira. Cada camada guarda como era o clima de Marte numa época. Na primavera, o Sol esquenta o gelo, uma parte vira vapor, e os blocos se soltam.\n\nEm outro canto de Marte, quem começou a avalanche foi uma pedra do espaço. Ela abriu uma cratera de só 5 metros, e a poeira desceu a ladeira por 1 km, deixando um risco escuro. Você sabia que Marte ainda se mexe assim? 🔴\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/JPL-Caltech/University of Arizona (sonda MRO. 1: 29 de maio de 2019; 2: 19 de fevereiro de 2008)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Você sabia que Marte ainda se mexe assim? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-29T22:30:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-29dez-o-olho-no-espaco",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-29dez-o-olho-no-espaco/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-29dez-o-olho-no-espaco/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-29dez-o-olho-no-espaco/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-29dez-o-olho-no-espaco/04.jpg"
+    ],
+    "legenda": "Esse olho no espaço é uma estrela que morreu. E o Sol deve acabar de um jeito parecido.\n\nÉ a Nebulosa da Hélice, a uns 650 anos-luz daqui. A estrela gastou o combustível e soprou o próprio gás pra fora. O que sobrou dela é aquele pontinho no meio do olho, pequeno e muito quente.\n\nEm volta da estrela morta ainda tem poeira. Os cientistas acham que são cometas batendo uns nos outros. Eles podem ter sobrado do tempo em que a estrela era viva e tinha até planetas.\n\nCom o Sol, isso só acontece daqui a uns 5 bilhões de anos. Então dá pra dormir tranquilo. De onde a gente vê, a Hélice tem quase metade do tamanho da Lua no céu, só que o brilho é fraco demais pro olho. O que você enxerga aí? 👁️\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 1: NASA, ESA, NOAO, Hubble Helix Nebula Team, M. Meixner (STScI) e T. A. Rector (NRAO). 2 e 4: NASA/JPL-Caltech. 3: NASA/JPL-Caltech/University of Arizona\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Olho ou outra coisa: o que você enxerga aí? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-30T10:00:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-30dez-a-lua-de-marte-que-esta-caindo",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-30dez-a-lua-de-marte-que-esta-caindo/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-30dez-a-lua-de-marte-que-esta-caindo/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-30dez-a-lua-de-marte-que-esta-caindo/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-30dez-a-lua-de-marte-que-esta-caindo/04.jpg"
+    ],
+    "legenda": "Essa lua de Marte está caindo bem devagar. E, um dia, pode virar um anel em volta do planeta.\n\nEla se chama Fobos e tem uns 22 km de largura. Passa a só 6 mil km do chão de Marte e dá três voltas no planeta por dia. A nossa Lua fica a 384 mil km. A cada 100 anos, Fobos desce uns 2 metros.\n\nVista do chão de Marte, ela passa na frente do Sol. O robô Perseverance fotografou isso em 30 de setembro de 2024, e apareceu uma sombra toda torta. É que Fobos não é redonda, parece uma batata.\n\nA gravidade de Marte também estica essa lua. Os riscos no chão dela podem ser o começo das rachaduras. Daqui a uns 50 milhões de anos, ela deve se partir ou bater no planeta. Anel ou batida, o que você acha que acontece? 🥔\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 1 e 4: NASA/JPL-Caltech/University of Arizona (sonda MRO). 2 e 3: NASA/JPL-Caltech/ASU/MSSS (Perseverance, 8 de fevereiro e 30 de setembro de 2024)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Anel ou batida: o que você acha que acontece com Fobos? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-30T14:00:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-30dez-o-amazonas-visto-do-espaco",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-30dez-o-amazonas-visto-do-espaco/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-30dez-o-amazonas-visto-do-espaco/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-30dez-o-amazonas-visto-do-espaco/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-30dez-o-amazonas-visto-do-espaco/04.jpg"
+    ],
+    "legenda": "Visto do espaço, o Rio Amazonas parece doce de leite. E essa cor vem lá dos Andes.\n\nA chuva arranca terra das montanhas do Peru e da Bolívia. Os rios carregam esse barro até o Amazonas, que corta o Norte do Brasil com ele. Quase toda a lama que chega ao mar nasceu lá em cima.\n\nÉ muito barro mesmo. Todo dia, o rio joga no Oceano Atlântico cerca de 1,3 milhão de toneladas de terra, areia e argila.\n\nE é essa lama que alimenta a floresta da beira do rio. Na cheia, a água barrenta entra pelos lagos e pela mata e deixa nutrientes. Por isso, essas águas têm tanto peixe. Você já viu o Amazonas de perto? 🌿\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA (fotos feitas da Estação Espacial Internacional em 2020 e 2023)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Você já viu o Rio Amazonas de perto? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-30T18:30:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-30dez-o-mar-de-gas-onde-nascem-estrelas",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-30dez-o-mar-de-gas-onde-nascem-estrelas/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-30dez-o-mar-de-gas-onde-nascem-estrelas/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-30dez-o-mar-de-gas-onde-nascem-estrelas/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-30dez-o-mar-de-gas-onde-nascem-estrelas/04.jpg"
+    ],
+    "legenda": "Parece um mar com ondas de areia. Só que é gás, e ali dentro estão nascendo estrelas.\n\nÉ a Nebulosa da Lagoa, a uns 5 mil anos-luz daqui. Ela tem cerca de 100 anos-luz de ponta a ponta. A luz que você vê nessa foto saiu de lá quando a humanidade estava aprendendo a escrever.\n\nNo meio dela tem dois funis que parecem tornados. Cada um tem meio ano-luz de comprimento, milhares de vezes a distância da Terra ao Sol. Uma estrela muito quente ali perto esquenta o gás por fora, e isso pode ser o que torce os funis.\n\nÉ a luz das estrelas novas que desenha tudo isso. Ela empurra e desmancha o gás aos poucos, como o vento faz com a areia. O que sobra vai se juntando e vira mais estrela. O Sol também nasceu numa nuvem de gás. 🌊\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 1: NASA e ESA (telescópio Hubble, divulgada em 22 de setembro de 2010). 2: NASA/JPL-Caltech. 3: A. Caulet (ST-ECF, ESA) e NASA. 4: NASA/JPL-Caltech/UCLA\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Qual dessas imagens você achou mais bonita? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-30T22:30:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-30dez-os-pontinhos-na-frente-do-sol",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-30dez-os-pontinhos-na-frente-do-sol/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-30dez-os-pontinhos-na-frente-do-sol/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-30dez-os-pontinhos-na-frente-do-sol/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-30dez-os-pontinhos-na-frente-do-sol/04.jpg"
+    ],
+    "legenda": "Esses pontinhos em fila na frente do Sol têm gente dentro. É a Estação Espacial passando.\n\nA foto foi feita da Terra, no eclipse de 21 de agosto de 2017. A mordida no Sol é a Lua. Os pontinhos em fila são a mesma estação, fotografada várias vezes seguidas, com seis pessoas a bordo. As manchas sem forma são do próprio Sol.\n\nCom um zoom maior, dá pra ver até a forma dela. A Estação Espacial é quase do tamanho de um campo de futebol e voa a 8 km por segundo. Por isso, ela cruza o Sol inteiro em cerca de 1 segundo. Piscou, perdeu.\n\nEm 12 de agosto de 2026, os fotógrafos da NASA conseguiram de novo, em outro eclipse. Eles calculam o lugar e a hora certinhos, e usam filtro especial. Nunca olhe pro Sol sem filtro. Você teria paciência pra uma foto dessas? 📸\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/Joel Kowsky (1 e 2: 21 de agosto de 2017, montagem; 3: 23 de abril de 2021; 4: 12 de agosto de 2026, montagem)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Você já viu a Estação Espacial passar no céu? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-31T10:00:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-31dez-o-iceberg-que-parece-uma-ilha",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-31dez-o-iceberg-que-parece-uma-ilha/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-31dez-o-iceberg-que-parece-uma-ilha/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-31dez-o-iceberg-que-parece-uma-ilha/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-31dez-o-iceberg-que-parece-uma-ilha/04.jpg"
+    ],
+    "legenda": "Isso no meio do mar não é uma ilha. É um iceberg quase do tamanho de Florianópolis.\n\nEle tinha 622 km² quando passou por aqui, no Oceano Atlântico Sul. Quebrou da Antártida em 2002 e ficou anos à deriva. Em 30 de maio de 2007, os astronautas acharam ele no meio das nuvens e fizeram a foto.\n\nE já teve um quase dez vezes maior. Em julho de 2017, um pedaço de gelo do tamanho do Distrito Federal se soltou da Antártida. Era o iceberg A-68, com 1 trilhão de toneladas. Vista por satélite, a rachadura que soltou ele parece uma linha branca sem fim.\n\nNo calor, o gelo vai criando lagoas azuis por cima. O A-68 se quebrou perto da ilha Geórgia do Sul e sumiu em abril de 2021. Só em três meses, soltou 152 bilhões de toneladas de água doce no mar. Você chegaria perto de um desses? 🧊\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA (1 e 2: Estação Espacial, 30 de maio de 2007; 3: NASA Goddard/UMBC JCET/Christopher A. Shuman, satélite Landsat 8, julho de 2017; 4: iceberg A-39D, 22 de janeiro de 2004)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Você chegaria perto de um iceberg desses? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-31T14:00:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-31dez-o-ceu-de-janeiro-de-2027",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-31dez-o-ceu-de-janeiro-de-2027/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-31dez-o-ceu-de-janeiro-de-2027/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-31dez-o-ceu-de-janeiro-de-2027/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-31dez-o-ceu-de-janeiro-de-2027/04.jpg"
+    ],
+    "legenda": "Anota aí o que olhar no céu em janeiro de 2027. São três coisas, e nenhuma precisa de telescópio.\n\nA primeira é Vênus, o ponto mais brilhante da madrugada. Ele aparece o mês inteiro, das 3h até o dia clarear, do lado onde o Sol nasce. Parece um farol parado no céu.\n\nNo sábado, 23 de janeiro, a Lua fica coladinha em Júpiter. Olha pro lado onde o Sol nasce a partir das 21h30, no horário de Brasília. A Lua vai estar quase cheia, e o ponto forte do lado dela é Júpiter.\n\nA terceira é Marte, que fica mais brilhante a cada noite. No começo do mês, ele aparece por volta das 22h30, com uma cor alaranjada. Em 19 de fevereiro de 2027, ele vai estar no melhor ponto pra ver. Salva pra não esquecer e me conta qual você vai procurar. ✨\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/Bill Ingalls (1 e 2: Lua e Vênus, 18 de maio de 2026). 3, Júpiter: NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill. 4, Marte: NASA, ESA e Hubble Heritage Team (STScI/AURA)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "Vênus, Júpiter ou Marte: qual você vai procurar primeiro? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-31T18:30:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-31dez-o-vulcao-que-furou-as-nuvens",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-31dez-o-vulcao-que-furou-as-nuvens/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-31dez-o-vulcao-que-furou-as-nuvens/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-31dez-o-vulcao-que-furou-as-nuvens/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-31dez-o-vulcao-que-furou-as-nuvens/04.jpg"
+    ],
+    "legenda": "Um vulcão explodiu, e os astronautas estavam passando por cima. Eles viram a fumaça furando as nuvens.\n\nFoi em 12 de junho de 2009, numa ilha da Rússia, perto do Japão. O vulcão é o Sarychev. A coluna marrom é cinza, e o chapéu branco é vapor: o ar subiu tão rápido que esfriou e virou nuvem.\n\nOs aviões tiveram que desviar da região. A cinza de vulcão pode parar o motor em pleno voo. A desse foi parar a mais de 2.400 km de distância. Em 2013, foi a vez do Pavlof, no Alasca, que jogou cinza a 6 km de altura.\n\nE o buraco nas nuvens em volta ainda é um mistério. Pode ter sido a força da explosão, ou o ar descendo em volta da coluna. Tem cientista que acha que ele nem veio do vulcão. O que você acha? 🌋\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA (Estação Espacial Internacional. 1 e 2: 12 de junho de 2009; 3: Pavlof, 18 de maio de 2013; 4: Kliuchevskoi, 16 de novembro de 2013)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "O que você acha que abriu esse buraco nas nuvens? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-31T22:30:00.000Z",
+    "tipo": "carrossel",
+    "slug": "fb-31dez-fogos-de-artificio-no-espaco",
+    "midia": [
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-31dez-fogos-de-artificio-no-espaco/01.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-31dez-fogos-de-artificio-no-espaco/02.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-31dez-fogos-de-artificio-no-espaco/03.jpg",
+      "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/fb-posts/ig/fb-31dez-fogos-de-artificio-no-espaco/04.jpg"
+    ],
+    "legenda": "Esses fogos de artifício estouraram há mais de 160 mil anos. E continuam se abrindo no espaço.\n\nSão os restos de uma estrela enorme que explodiu numa galáxia vizinha, a Grande Nuvem de Magalhães. Cada fio colorido é material que a explosão empurrou pra longe. A luz deles levou uns 160 mil anos pra chegar aqui.\n\nTambém tem festa quando as estrelas nascem. No aglomerado NGC 3603, a 20 mil anos-luz, um monte delas acendeu quase junto. As maiores gastam tudo rápido e vão acabar em explosão também.\n\nE a galáxia Kiso 5639 parece um rojão subindo. A ponta brilha porque está cheia de estrelas novas. Que 2027 comece assim, com coisa nova acendendo. Boa virada, nesta quinta, 31/12/2026! 🎆\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 Telescópio Hubble. 1 e 2: NASA e Hubble Heritage Team (STScI/AURA). 3: NASA, ESA, R. O’Connell, F. Paresce, E. Young, WFC3 e Hubble Heritage Team. 4: NASA, ESA, D. Elmegreen (Vassar College)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+    "comentario": "O que você quer ver no céu em 2027? 👇",
+    "origem": "carrossel/de-facebook.js",
+    "status": "agendado"
   }
 ]
