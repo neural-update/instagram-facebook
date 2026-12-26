@@ -2240,5 +2240,18 @@
       "id": "122166705801153806"
     },
     "state": "AGENDADO"
+  },
+  "28dez-pedacos-desse-asteroide-caem-na-terra": {
+    "quando": "2026-12-28T18:30:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122166705879153806",
+    "foto_id": "122166705879153806",
+    "readback": {
+      "created_time": "2026-12-26T11:18:46+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122166705879153806&set=p.122166705879153806&type=3",
+      "id": "122166705879153806"
+    },
+    "state": "AGENDADO"
   }
 }
