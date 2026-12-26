@@ -2279,5 +2279,18 @@
       "id": "122166705975153806"
     },
     "state": "AGENDADO"
+  },
+  "29dez-japeto-a-lua-de-duas-caras": {
+    "quando": "2026-12-29T14:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122166706023153806",
+    "foto_id": "122166706023153806",
+    "readback": {
+      "created_time": "2026-12-26T11:18:56+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122166706023153806&set=p.122166706023153806&type=3",
+      "id": "122166706023153806"
+    },
+    "state": "AGENDADO"
   }
 }
