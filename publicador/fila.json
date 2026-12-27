@@ -11393,8 +11393,11 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/antes-depois-projetor.jpg",
     "legenda": "",
     "slug": "story-produto-antes-depois-projetor-2026-12-26",
-    "status": "agendado",
-    "origem": "stories-produto (ferias-de-verao)"
+    "status": "publicado",
+    "origem": "stories-produto (ferias-de-verao)",
+    "id_instagram": "17911132974606099",
+    "publicado_em": "2026-12-27T00:00:44.904Z",
+    "id_facebook": "2275177129696587"
   },
   {
     "quando": "2026-12-27T10:00:00.000Z",
