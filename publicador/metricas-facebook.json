@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-27T13:08:46.452Z",
+  "gerado_em": "2026-12-27T16:21:54.643Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
@@ -781,11 +781,11 @@
     },
     {
       "d": "2026-12-26",
-      "views": 1744
+      "views": 1745
     },
     {
       "d": "2026-12-27",
-      "views": 501
+      "views": 564
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1462,7 +1462,7 @@
     },
     {
       "d": "2026-12-27",
-      "valor": 0.01,
+      "valor": 0.02,
       "moeda": "USD"
     }
   ],
@@ -1481,9 +1481,9 @@
       "segundos": 41,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 308,
+      "views": 310,
       "alcance": null,
-      "tempo_medio_ms": 9885,
+      "tempo_medio_ms": 9851,
       "interacoes": 0
     },
     {
@@ -1492,11 +1492,11 @@
       "titulo": "A LUZ que apareceu no céu do Nordeste já voltou pra casa 🚀",
       "link": "https://www.facebook.com/reel/1745018657052576/",
       "segundos": 41,
-      "curtidas": 7,
+      "curtidas": 8,
       "comentarios": 0,
-      "views": 178,
+      "views": 226,
       "alcance": null,
-      "tempo_medio_ms": 9836,
+      "tempo_medio_ms": 10603,
       "interacoes": 0
     },
     {
@@ -1520,9 +1520,9 @@
       "segundos": 38.333,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 249,
+      "views": 255,
       "alcance": null,
-      "tempo_medio_ms": 7043,
+      "tempo_medio_ms": 7009,
       "interacoes": 0
     },
     {
@@ -1533,9 +1533,9 @@
       "segundos": 37.791,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 292,
+      "views": 294,
       "alcance": null,
-      "tempo_medio_ms": 5490,
+      "tempo_medio_ms": 5475,
       "interacoes": 0
     },
     {
@@ -1559,9 +1559,9 @@
       "segundos": 41.625,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 293,
+      "views": 294,
       "alcance": null,
-      "tempo_medio_ms": 7767,
+      "tempo_medio_ms": 7741,
       "interacoes": 0
     },
     {
@@ -1572,9 +1572,9 @@
       "segundos": 41.625,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 232,
+      "views": 233,
       "alcance": null,
-      "tempo_medio_ms": 7995,
+      "tempo_medio_ms": 7975,
       "interacoes": 0
     },
     {
@@ -1624,9 +1624,9 @@
       "segundos": 38.583,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 254,
+      "views": 255,
       "alcance": null,
-      "tempo_medio_ms": 7268,
+      "tempo_medio_ms": 7254,
       "interacoes": 1
     },
     {
@@ -1637,9 +1637,9 @@
       "segundos": 41.416,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 209,
+      "views": 210,
       "alcance": null,
-      "tempo_medio_ms": 4915,
+      "tempo_medio_ms": 4895,
       "interacoes": 0
     },
     {
@@ -1689,9 +1689,9 @@
       "segundos": 35.291,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 217,
+      "views": 218,
       "alcance": null,
-      "tempo_medio_ms": 6467,
+      "tempo_medio_ms": 6441,
       "interacoes": 0
     },
     {
@@ -1754,9 +1754,9 @@
       "segundos": 40.416,
       "curtidas": 34,
       "comentarios": 0,
-      "views": 1512,
+      "views": 1513,
       "alcance": null,
-      "tempo_medio_ms": 10074,
+      "tempo_medio_ms": 10068,
       "interacoes": 3
     },
     {
@@ -1899,7 +1899,7 @@
       "comentarios": 0,
       "views": 351,
       "alcance": null,
-      "tempo_medio_ms": 4834,
+      "tempo_medio_ms": 4826,
       "interacoes": 0
     },
     {

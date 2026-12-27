@@ -1,9 +1,9 @@
 {
-  "gerado_em": "2026-12-27T13:06:57.056Z",
+  "gerado_em": "2026-12-27T16:19:22.950Z",
   "conta": {
     "username": "neuralupdate",
-    "seguidores": 1358,
-    "publicacoes": 1426
+    "seguidores": 1366,
+    "publicacoes": 1427
   },
   "conta_diaria": [
     {
@@ -903,9 +903,25 @@
       "views": 1140
     }
   ],
-  "conta_diaria_modo": "total por dia",
+  "conta_diaria_modo": null,
   "conta_diaria_erro": "(#100) The following metrics (views) should be specified with parameter metric_type=total_value",
   "itens": [
+    {
+      "id": "18034934915876355",
+      "quando": "2026-12-27T14:01:02+0000",
+      "tipo": "FEED",
+      "link": "https://www.instagram.com/p/DhdF_AXjl_a/",
+      "titulo": "Plutão tem uma faixa azul em volta dele. E o que pinta esse azul é um tipo de fuligem.",
+      "pede_quero": false,
+      "views": 25,
+      "reach": 13,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 2,
+      "pedidos_dm": 0
+    },
     {
       "id": "17930873061446852",
       "quando": "2026-12-27T11:01:14+0000",
@@ -913,19 +929,19 @@
       "link": "https://www.instagram.com/reel/DhcxXM3v6CN/",
       "titulo": "A LUZ que apareceu no céu do Nordeste já voltou pra casa 🚀",
       "pede_quero": false,
-      "views": 765,
-      "reach": 415,
-      "likes": 31,
-      "comments": 1,
+      "views": 1644,
+      "reach": 1292,
+      "likes": 50,
+      "comments": 2,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 32,
+      "total_interactions": 53,
       "pedidos_dm": 1,
-      "ig_reels_avg_watch_time": 15023,
-      "ig_reels_video_view_total_time": 6369761,
-      "reels_skip_rate": 28.6,
+      "ig_reels_avg_watch_time": 15814,
+      "ig_reels_video_view_total_time": 21254060,
+      "reels_skip_rate": 44.4,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z"
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18120433289135733",
@@ -934,8 +950,8 @@
       "link": "https://www.instagram.com/p/DhcqgPmDYeR/",
       "titulo": "Uma ilha sozinha no mar fez essa fila de redemoinhos. E eles são feitos de nuvem.",
       "pede_quero": false,
-      "views": 19,
-      "reach": 8,
+      "views": 23,
+      "reach": 11,
       "likes": 0,
       "comments": 1,
       "shares": 0,
@@ -950,7 +966,7 @@
       "link": "https://www.instagram.com/p/DhbbiCMifx2/",
       "titulo": "Esse chão parece firme. Mas uma nave encostou nele e começou a afundar.",
       "pede_quero": false,
-      "views": 28,
+      "views": 30,
       "reach": 15,
       "likes": 1,
       "comments": 1,
@@ -966,19 +982,19 @@
       "link": "https://www.instagram.com/reel/DhbROg9MEHI/",
       "titulo": "Essa estrela virou a 2ª mais BRILHANTE do céu (e depois SUMIU) 🌟",
       "pede_quero": false,
-      "views": 340,
-      "reach": 295,
-      "likes": 5,
+      "views": 363,
+      "reach": 317,
+      "likes": 6,
       "comments": 1,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 7,
+      "total_interactions": 8,
       "pedidos_dm": 0,
-      "ig_reels_avg_watch_time": 6111,
-      "ig_reels_video_view_total_time": 1821181,
-      "reels_skip_rate": 72.2,
+      "ig_reels_avg_watch_time": 6341,
+      "ig_reels_video_view_total_time": 2041907,
+      "reels_skip_rate": 70.5,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z"
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18080181551783401",
@@ -987,8 +1003,8 @@
       "link": "https://www.instagram.com/p/DhbAGXZD3fZ/",
       "titulo": "A Lua fica entre Júpiter e Marte neste domingo, 27/12/2026. Dá pra ver sem telescópio.",
       "pede_quero": false,
-      "views": 27,
-      "reach": 13,
+      "views": 32,
+      "reach": 16,
       "likes": 1,
       "comments": 1,
       "shares": 0,
@@ -1003,19 +1019,19 @@
       "link": "https://www.instagram.com/reel/Dha1v5zS3sT/",
       "titulo": "Ele flutuou no espaço e NÃO queria voltar pra nave (foi em 1965) 👨‍🚀",
       "pede_quero": false,
-      "views": 171,
-      "reach": 156,
+      "views": 187,
+      "reach": 170,
       "likes": 1,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
       "pedidos_dm": 0,
-      "ig_reels_avg_watch_time": 8168,
-      "ig_reels_video_view_total_time": 1282510,
-      "reels_skip_rate": 66,
+      "ig_reels_avg_watch_time": 8752,
+      "ig_reels_video_view_total_time": 1487957,
+      "reels_skip_rate": 63.5,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z"
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "17977698111199789",
@@ -1052,7 +1068,7 @@
       "ig_reels_video_view_total_time": 3118279,
       "reels_skip_rate": 65.3,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z"
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18389821351236902",
@@ -1105,7 +1121,7 @@
       "ig_reels_video_view_total_time": 97214,
       "reels_skip_rate": 87.1,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z"
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "17985916761160503",
@@ -1142,7 +1158,7 @@
       "ig_reels_video_view_total_time": 4178386,
       "reels_skip_rate": 64.5,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z"
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18003770960826024",
@@ -1179,7 +1195,7 @@
       "ig_reels_video_view_total_time": 560284,
       "reels_skip_rate": 79.8,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z"
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18110474126370465",
@@ -1232,7 +1248,7 @@
       "ig_reels_video_view_total_time": 4681704,
       "reels_skip_rate": 58.8,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z"
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18043253864912496",
@@ -1269,7 +1285,7 @@
       "ig_reels_video_view_total_time": 1026440,
       "reels_skip_rate": 55.5,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z"
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "17961258036314699",
@@ -1306,7 +1322,7 @@
       "ig_reels_video_view_total_time": 1110699,
       "reels_skip_rate": 53.4,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z"
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "17977545447207975",
@@ -1794,27 +1810,6 @@
       "saved": 0,
       "total_interactions": 1,
       "pedidos_dm": 0
-    },
-    {
-      "id": "18025743365952201",
-      "quando": "2026-12-20T11:01:44+0000",
-      "tipo": "REELS",
-      "link": "https://www.instagram.com/reel/DhKv2v9p_ss/",
-      "titulo": "Uma nave olhou pra Terra de longe e viu o MAR brilhar (é assim que vão achar oceanos lá fora) 🌊",
-      "pede_quero": false,
-      "views": 300,
-      "reach": 252,
-      "likes": 1,
-      "comments": 1,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 2,
-      "pedidos_dm": 0,
-      "ig_reels_avg_watch_time": 9943,
-      "ig_reels_video_view_total_time": 2515803,
-      "reels_skip_rate": 53,
-      "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-23T16:41:46.114Z"
     }
   ],
   "acervo": [
@@ -2404,7 +2399,7 @@
       "link": "https://www.instagram.com/reel/DaBDhVwEle3/",
       "titulo": "Você imagina o fim do universo como um colapso silencioso? Existe uma teoria que diz o contrário: o Big Rip. A",
       "views": 160,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "reach": 143,
       "shares": 0,
       "likes": 2,
@@ -2423,7 +2418,7 @@
       "link": "https://www.instagram.com/p/DaBMD8iDYzo/",
       "titulo": "🔥 AGENTES DE IA NO TRABALHO:",
       "views": 9,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "reach": 2,
       "shares": 0,
       "likes": 0,
@@ -2437,7 +2432,7 @@
       "link": "https://www.instagram.com/reel/DaBe_atDwQ1/",
       "titulo": "O emaranhamento quântico liga duas partículas: mexa em uma e a outra responde na mesma hora, mesmo a anos-luz ",
       "views": 125,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "reach": 101,
       "shares": 0,
       "likes": 6,
@@ -2456,7 +2451,7 @@
       "link": "https://www.instagram.com/p/DaB1Nt-FX5o/",
       "titulo": "💡 OpenAI Academy: por que cursos de IA viraram parte da estratégia das big techs não é só mais um movimento i",
       "views": 8,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "reach": 4,
       "shares": 0,
       "likes": 0,
@@ -2470,7 +2465,7 @@
       "link": "https://www.instagram.com/reel/DaC_C5SCYiY/",
       "titulo": "O tempo não corre igual pra todo mundo. Quanto mais rápido você se move, mais lento ele passa pra você — e iss",
       "views": 463,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "reach": 351,
       "shares": 2,
       "likes": 15,
@@ -2489,7 +2484,7 @@
       "link": "https://www.instagram.com/p/DaDHnUbireq/",
       "titulo": "💡 Agentes em óculos de realidade aumentada: a próxima interface da IA não é só mais um movimento isolado no r",
       "views": 12,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "reach": 8,
       "shares": 0,
       "likes": 0,
@@ -2503,7 +2498,7 @@
       "link": "https://www.instagram.com/reel/DaDoPYqiaCI/",
       "titulo": "Você acha que cair num buraco negro vai te esmagar de uma vez. Não é bem assim — a gravidade desigual estica s",
       "views": 1588,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "reach": 1180,
       "shares": 1,
       "likes": 44,
@@ -2522,7 +2517,7 @@
       "link": "https://www.instagram.com/p/DaDwz4LiPq_/",
       "titulo": "💡 Você iria não é só mais um movimento isolado no radar da tecnologia. É um sinal de como infraestrutura, ace",
       "views": 19,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "reach": 13,
       "shares": 0,
       "likes": 1,
@@ -4526,7 +4521,7 @@
       "likes": 17,
       "saved": 1,
       "comments": 0,
-      "retencao_atualizado": "2026-12-03T10:44:12.081Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
       "ig_reels_avg_watch_time": 11676,
       "ig_reels_video_view_total_time": 4857583,
       "reels_skip_rate": 44.9,
@@ -4545,7 +4540,7 @@
       "likes": 3,
       "saved": 1,
       "comments": 0,
-      "retencao_atualizado": "2026-12-03T10:44:12.081Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
       "ig_reels_avg_watch_time": 15942,
       "ig_reels_video_view_total_time": 2757975,
       "reels_skip_rate": 52.9,
@@ -4564,7 +4559,7 @@
       "likes": 22,
       "saved": 2,
       "comments": 0,
-      "retencao_atualizado": "2026-12-03T10:44:12.081Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
       "ig_reels_avg_watch_time": 12011,
       "ig_reels_video_view_total_time": 4456397,
       "reels_skip_rate": 37,
@@ -4583,7 +4578,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 0,
-      "retencao_atualizado": "2026-12-03T10:44:12.081Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
       "ig_reels_avg_watch_time": 2857,
       "ig_reels_video_view_total_time": 71430,
       "reels_skip_rate": 78.3,
@@ -4602,7 +4597,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 0,
-      "retencao_atualizado": "2026-12-03T10:44:12.081Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
       "ig_reels_avg_watch_time": 10051,
       "ig_reels_video_view_total_time": 1397204,
       "reels_skip_rate": 52.6,
@@ -6021,7 +6016,7 @@
       "link": "https://www.instagram.com/reel/DcHbK-jCLFm/",
       "titulo": "Neutrinos produzidos no núcleo do Sol atravessam a Terra inteira e o seu corpo sem interagir com quase nada. S",
       "views": 326,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "reach": 263,
       "shares": 4,
       "saved": 4,
@@ -6040,7 +6035,7 @@
       "link": "https://www.instagram.com/reel/DcI4hFljcjt/",
       "titulo": "Anunciado em agosto de 2026 no The Astrophysical Journal Letters: um buraco negro supermassivo a cerca de 30 m",
       "views": 441,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "reach": 365,
       "shares": 0,
       "saved": 4,
@@ -6059,7 +6054,7 @@
       "link": "https://www.instagram.com/reel/DcJhv_PATOf/",
       "titulo": "Terceira parte da escada cósmica. Com as velas padrão em mãos, Edwin Hubble mediu a distância de dezenas de ga",
       "views": 545,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "reach": 401,
       "shares": 9,
       "saved": 11,
@@ -6078,7 +6073,7 @@
       "link": "https://www.instagram.com/reel/DcJ9HlygJyU/",
       "titulo": "A Estação Espacial Internacional orbita a cerca de 28 mil km/h. A Terra orbita o Sol a cerca de 107 mil km/h —",
       "views": 138,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "reach": 108,
       "shares": 0,
       "saved": 2,
@@ -6097,7 +6092,7 @@
       "link": "https://www.instagram.com/reel/DcLdVlEk17g/",
       "titulo": "O satélite Gaia encontrou o Gaia BH3: um buraco negro de origem estelar com cerca de 33 vezes a massa do Sol, ",
       "views": 1401,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "reach": 1124,
       "shares": 1,
       "saved": 2,
@@ -6116,7 +6111,7 @@
       "link": "https://www.instagram.com/reel/DcMGpiVAniZ/",
       "titulo": "A radiação cósmica de fundo é o calor que sobrou do Big Bang, esfriado por 13,8 bilhões de anos. Ela atravessa",
       "views": 236,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "reach": 195,
       "shares": 0,
       "saved": 1,
@@ -7971,7 +7966,7 @@
       "likes": 14,
       "saved": 1,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-12T12:20:01.553Z",
       "ig_reels_avg_watch_time": 12216,
       "ig_reels_video_view_total_time": 3970373,
@@ -8435,7 +8430,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-19T15:02:07.442Z",
       "ig_reels_avg_watch_time": 8911,
       "ig_reels_video_view_total_time": 712895,
@@ -8454,7 +8449,7 @@
       "likes": 8,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-19T15:02:07.442Z",
       "ig_reels_avg_watch_time": 14110,
       "ig_reels_video_view_total_time": 6871624,
@@ -8473,7 +8468,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18120839456511420",
@@ -9010,7 +9005,7 @@
       "saved": 0,
       "comments": 1,
       "atualizado": "2026-12-21T19:07:11.222Z",
-      "retencao_atualizado": "2026-12-03T10:44:12.081Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
       "ig_reels_avg_watch_time": 7154,
       "ig_reels_video_view_total_time": 1552577,
       "reels_skip_rate": 53.7,
@@ -9029,7 +9024,7 @@
       "saved": 0,
       "comments": 1,
       "atualizado": "2026-12-21T19:07:11.222Z",
-      "retencao_atualizado": "2026-12-03T10:44:12.081Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
       "ig_reels_avg_watch_time": 10684,
       "ig_reels_video_view_total_time": 2799353,
       "reels_skip_rate": 52.3,
@@ -9048,7 +9043,7 @@
       "saved": 0,
       "comments": 1,
       "atualizado": "2026-12-22T11:58:17.416Z",
-      "retencao_atualizado": "2026-12-03T10:44:12.081Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
       "ig_reels_avg_watch_time": 2929,
       "ig_reels_video_view_total_time": 46875,
       "reels_skip_rate": 93.3,
@@ -10168,7 +10163,7 @@
       "likes": 26,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-20T12:19:53.624Z",
       "ig_reels_avg_watch_time": 16538,
       "ig_reels_video_view_total_time": 26263515,
@@ -10548,7 +10543,7 @@
       "likes": 4,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-24T16:04:37.021Z",
       "ig_reels_avg_watch_time": 12441,
       "ig_reels_video_view_total_time": 1841276,
@@ -10797,7 +10792,7 @@
       "saved": 0,
       "comments": 1,
       "atualizado": "2026-12-23T01:25:12.445Z",
-      "retencao_atualizado": "2026-12-03T10:44:12.081Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
       "ig_reels_avg_watch_time": 6970,
       "ig_reels_video_view_total_time": 599462,
       "reels_skip_rate": 58.1,
@@ -11499,7 +11494,7 @@
       "likes": 8,
       "saved": 1,
       "comments": 3,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-17T15:51:52.411Z",
       "ig_reels_avg_watch_time": 11276,
       "ig_reels_video_view_total_time": 2074833,
@@ -11518,7 +11513,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-17T15:51:52.411Z",
       "ig_reels_avg_watch_time": 7259,
       "ig_reels_video_view_total_time": 1001859,
@@ -11531,13 +11526,13 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/Df5cIrZP14S/",
       "titulo": "Sabe as Três Marias? Aqui no Brasil, a constelação delas aparece de ponta-cabeça.",
-      "views": 167,
-      "reach": 132,
+      "views": 169,
+      "reach": 134,
       "shares": 0,
       "likes": 2,
       "saved": 1,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-17T15:51:52.411Z",
       "ig_reels_avg_watch_time": 8552,
       "ig_reels_video_view_total_time": 1205899,
@@ -12045,7 +12040,7 @@
       "likes": 5,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-22T12:11:19.269Z",
       "ig_reels_avg_watch_time": 7792,
       "ig_reels_video_view_total_time": 1161068,
@@ -12064,7 +12059,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18192528757415587",
@@ -12078,7 +12073,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18135273472682602",
@@ -12092,7 +12087,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "17946325314384559",
@@ -12100,13 +12095,13 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/DgFPgaLCP2N/",
       "titulo": "Uma estrela MORTA manda um pulso de rádio a cada 8 minutos (e tem uma vizinha igual ao Sol) 📡",
-      "views": 271,
-      "reach": 227,
+      "views": 273,
+      "reach": 228,
       "shares": 0,
       "likes": 8,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-22T16:54:04.019Z",
       "ig_reels_avg_watch_time": 11558,
       "ig_reels_video_view_total_time": 2774134,
@@ -12125,7 +12120,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18034299020684307",
@@ -12139,7 +12134,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18023421344949273",
@@ -12153,7 +12148,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18377422708246597",
@@ -12666,7 +12661,7 @@
       "saved": 0,
       "comments": 1,
       "atualizado": "2026-12-24T16:04:37.021Z",
-      "retencao_atualizado": "2026-12-03T10:44:12.081Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
       "ig_reels_avg_watch_time": 8103,
       "ig_reels_video_view_total_time": 437579,
       "reels_skip_rate": 49.1,
@@ -12887,7 +12882,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "17926753440452820",
@@ -13816,13 +13811,13 @@
       "tipo": "FEED",
       "link": "https://www.instagram.com/p/Dg5C2rbFImz/",
       "titulo": "Essa foto tem mais de 1 bilhão de pixels. É uma das primeiras do telescópio espacial Roman, da NASA.",
-      "views": 25,
-      "reach": 12,
+      "views": 28,
+      "reach": 13,
       "shares": 0,
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18029483750938246",
@@ -13836,7 +13831,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-16T19:30:05.045Z",
       "ig_reels_avg_watch_time": 10293,
       "ig_reels_video_view_total_time": 1544014,
@@ -13849,13 +13844,13 @@
       "tipo": "FEED",
       "link": "https://www.instagram.com/p/Dg5hvs8DGAJ/",
       "titulo": "Essa lua de Saturno espirra água pro espaço.",
-      "views": 31,
-      "reach": 12,
+      "views": 32,
+      "reach": 13,
       "shares": 0,
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "17915704149595892",
@@ -13863,13 +13858,13 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/Dg5y47kqp5A/",
       "titulo": "HOJE à noite (13/12) vai chover ESTRELA CADENTE no céu do Brasil ☄️",
-      "views": 2027,
-      "reach": 1640,
+      "views": 2029,
+      "reach": 1643,
       "shares": 42,
       "likes": 53,
       "saved": 5,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-16T19:30:05.045Z",
       "ig_reels_avg_watch_time": 7953,
       "ig_reels_video_view_total_time": 13497648,
@@ -13882,13 +13877,13 @@
       "tipo": "FEED",
       "link": "https://www.instagram.com/p/Dg59NjzjBge/",
       "titulo": "Hoje à noite tem chuva de meteoros. E ela vem de uma pedra, não de um cometa.",
-      "views": 35,
-      "reach": 20,
+      "views": 37,
+      "reach": 21,
       "shares": 0,
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-20T15:17:43.943Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18091590632311145",
@@ -14613,7 +14608,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "17992452684093731",
@@ -14627,7 +14622,7 @@
       "likes": 24,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-23T16:41:46.114Z",
       "ig_reels_avg_watch_time": 15775,
       "ig_reels_video_view_total_time": 16958898,
@@ -14646,7 +14641,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18123583027785920",
@@ -14660,7 +14655,7 @@
       "likes": 29,
       "saved": 2,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-23T16:41:46.114Z",
       "ig_reels_avg_watch_time": 12844,
       "ig_reels_video_view_total_time": 19433291,
@@ -14679,7 +14674,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "17945924034398803",
@@ -14693,7 +14688,7 @@
       "likes": 2,
       "saved": 0,
       "comments": 3,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "17994965715088095",
@@ -14707,7 +14702,7 @@
       "likes": 7,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-24T16:35:09.865Z",
       "ig_reels_avg_watch_time": 13698,
       "ig_reels_video_view_total_time": 4082165,
@@ -14726,7 +14721,7 @@
       "likes": 2,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18104888234080706",
@@ -14740,7 +14735,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-24T16:35:09.865Z",
       "ig_reels_avg_watch_time": 8416,
       "ig_reels_video_view_total_time": 336659,
@@ -14759,7 +14754,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18160180534525881",
@@ -14773,7 +14768,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 3,
-      "atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-25T10:16:17.187Z",
       "ig_reels_avg_watch_time": 4184,
       "ig_reels_video_view_total_time": 569045,
@@ -14792,7 +14787,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18043477412889482",
@@ -14806,7 +14801,7 @@
       "likes": 2,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18175651369470101",
@@ -14820,7 +14815,7 @@
       "likes": 5,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-25T16:39:22.271Z",
       "ig_reels_avg_watch_time": 9376,
       "ig_reels_video_view_total_time": 1828435,
@@ -14839,7 +14834,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18131539942671550",
@@ -14853,7 +14848,7 @@
       "likes": 44,
       "saved": 1,
       "comments": 0,
-      "atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-25T16:39:22.271Z",
       "ig_reels_avg_watch_time": 15936,
       "ig_reels_video_view_total_time": 21753176,
@@ -14872,7 +14867,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18119131475270387",
@@ -14886,7 +14881,7 @@
       "likes": 92,
       "saved": 5,
       "comments": 3,
-      "atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-26T10:32:16.201Z",
       "ig_reels_avg_watch_time": 7497,
       "ig_reels_video_view_total_time": 19927650,
@@ -14905,7 +14900,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "17907574338609187",
@@ -14919,7 +14914,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18037998686912464",
@@ -14933,7 +14928,7 @@
       "likes": 8,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-26T15:44:54.877Z",
       "ig_reels_avg_watch_time": 7317,
       "ig_reels_video_view_total_time": 1580686,
@@ -14952,7 +14947,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18244019206322460",
@@ -14966,7 +14961,7 @@
       "likes": 4,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-26T15:44:54.877Z",
       "ig_reels_avg_watch_time": 11760,
       "ig_reels_video_view_total_time": 1317147,
@@ -14985,7 +14980,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18096790748241928",
@@ -14999,7 +14994,7 @@
       "likes": 7,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
       "retencao_atualizado": "2026-12-26T15:44:54.877Z",
       "ig_reels_avg_watch_time": 6054,
       "ig_reels_video_view_total_time": 1295649,
@@ -15018,7 +15013,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "17977545447207975",
@@ -15032,7 +15027,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18173252071418438",
@@ -15046,8 +15041,8 @@
       "likes": 5,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
       "ig_reels_avg_watch_time": 9333,
       "ig_reels_video_view_total_time": 1110699,
       "reels_skip_rate": 53.4,
@@ -15065,7 +15060,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "17975941953196660",
@@ -15079,8 +15074,8 @@
       "likes": 5,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
       "ig_reels_avg_watch_time": 8553,
       "ig_reels_video_view_total_time": 1026440,
       "reels_skip_rate": 55.5,
@@ -15098,7 +15093,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18133580167881225",
@@ -15112,8 +15107,8 @@
       "likes": 23,
       "saved": 1,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
       "ig_reels_avg_watch_time": 7935,
       "ig_reels_video_view_total_time": 4681704,
       "reels_skip_rate": 58.8,
@@ -15131,7 +15126,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18110474126370465",
@@ -15145,7 +15140,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18146825152713335",
@@ -15159,8 +15154,8 @@
       "likes": 3,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
       "ig_reels_avg_watch_time": 4592,
       "ig_reels_video_view_total_time": 560284,
       "reels_skip_rate": 79.8,
@@ -15178,7 +15173,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18084647054739597",
@@ -15192,8 +15187,8 @@
       "likes": 7,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
       "ig_reels_avg_watch_time": 12289,
       "ig_reels_video_view_total_time": 4178386,
       "reels_skip_rate": 64.5,
@@ -15211,7 +15206,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18489566551115442",
@@ -15225,8 +15220,8 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
       "ig_reels_avg_watch_time": 3037,
       "ig_reels_video_view_total_time": 97214,
       "reels_skip_rate": 87.1,
@@ -15244,7 +15239,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18389821351236902",
@@ -15258,7 +15253,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18117971672241498",
@@ -15272,8 +15267,8 @@
       "likes": 7,
       "saved": 1,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z",
+      "atualizado": "2026-12-27T16:18:38.546Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
       "ig_reels_avg_watch_time": 11339,
       "ig_reels_video_view_total_time": 3118279,
       "reels_skip_rate": 65.3,
@@ -15291,7 +15286,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18658030087051889",
@@ -15299,17 +15294,17 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/Dha1v5zS3sT/",
       "titulo": "Ele flutuou no espaço e NÃO queria voltar pra nave (foi em 1965) 👨‍🚀",
-      "views": 171,
-      "reach": 156,
+      "views": 187,
+      "reach": 170,
       "shares": 0,
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z",
-      "ig_reels_avg_watch_time": 8168,
-      "ig_reels_video_view_total_time": 1282510,
-      "reels_skip_rate": 66,
+      "atualizado": "2026-12-27T16:18:38.546Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
+      "ig_reels_avg_watch_time": 8752,
+      "ig_reels_video_view_total_time": 1487957,
+      "reels_skip_rate": 63.5,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate"
     },
     {
@@ -15318,13 +15313,13 @@
       "tipo": "FEED",
       "link": "https://www.instagram.com/p/DhbAGXZD3fZ/",
       "titulo": "A Lua fica entre Júpiter e Marte neste domingo, 27/12/2026. Dá pra ver sem telescópio.",
-      "views": 27,
-      "reach": 13,
+      "views": 32,
+      "reach": 16,
       "shares": 0,
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "17970383412226853",
@@ -15332,17 +15327,17 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/DhbROg9MEHI/",
       "titulo": "Essa estrela virou a 2ª mais BRILHANTE do céu (e depois SUMIU) 🌟",
-      "views": 340,
-      "reach": 295,
+      "views": 363,
+      "reach": 317,
       "shares": 0,
-      "likes": 5,
+      "likes": 6,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z",
-      "ig_reels_avg_watch_time": 6111,
-      "ig_reels_video_view_total_time": 1821181,
-      "reels_skip_rate": 72.2,
+      "atualizado": "2026-12-27T16:18:38.546Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
+      "ig_reels_avg_watch_time": 6341,
+      "ig_reels_video_view_total_time": 2041907,
+      "reels_skip_rate": 70.5,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate"
     },
     {
@@ -15351,13 +15346,13 @@
       "tipo": "FEED",
       "link": "https://www.instagram.com/p/DhbbiCMifx2/",
       "titulo": "Esse chão parece firme. Mas uma nave encostou nele e começou a afundar.",
-      "views": 28,
+      "views": 30,
       "reach": 15,
       "shares": 0,
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "18120433289135733",
@@ -15365,13 +15360,13 @@
       "tipo": "FEED",
       "link": "https://www.instagram.com/p/DhcqgPmDYeR/",
       "titulo": "Uma ilha sozinha no mar fez essa fila de redemoinhos. E eles são feitos de nuvem.",
-      "views": 19,
-      "reach": 8,
+      "views": 23,
+      "reach": 11,
       "shares": 0,
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     },
     {
       "id": "17930873061446852",
@@ -15379,18 +15374,32 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/DhcxXM3v6CN/",
       "titulo": "A LUZ que apareceu no céu do Nordeste já voltou pra casa 🚀",
-      "views": 765,
-      "reach": 415,
+      "views": 1644,
+      "reach": 1292,
       "shares": 0,
-      "likes": 31,
+      "likes": 50,
+      "saved": 0,
+      "comments": 2,
+      "atualizado": "2026-12-27T16:18:38.546Z",
+      "retencao_atualizado": "2026-12-27T16:18:38.546Z",
+      "ig_reels_avg_watch_time": 15814,
+      "ig_reels_video_view_total_time": 21254060,
+      "reels_skip_rate": 44.4,
+      "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate"
+    },
+    {
+      "id": "18034934915876355",
+      "quando": "2026-12-27T14:01:02+0000",
+      "tipo": "FEED",
+      "link": "https://www.instagram.com/p/DhdF_AXjl_a/",
+      "titulo": "Plutão tem uma faixa azul em volta dele. E o que pinta esse azul é um tipo de fuligem.",
+      "views": 25,
+      "reach": 13,
+      "shares": 0,
+      "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-27T13:06:32.987Z",
-      "retencao_atualizado": "2026-12-27T13:06:32.987Z",
-      "ig_reels_avg_watch_time": 15023,
-      "ig_reels_video_view_total_time": 6369761,
-      "reels_skip_rate": 28.6,
-      "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate"
+      "atualizado": "2026-12-27T16:18:38.546Z"
     }
   ],
   "retencao_coleta": {
