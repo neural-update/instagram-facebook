@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T15:39:43.610Z",
+ "gerado_em": "2026-12-27T16:02:30.025Z",
  "contas_lidas": 7,
  "contas_invalidas": [
   "canaldoschwarza: Invalid user id",
@@ -14,7 +14,7 @@
    "usuario": "spacetoday",
    "grupo": "astronomia-grande",
    "ok": true,
-   "seguidores": 2562460,
+   "seguidores": 2562059,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0,
    "palavras": {},
@@ -26,7 +26,7 @@
    "usuario": "cienciatododia",
    "grupo": "ciencia-grande",
    "ok": true,
-   "seguidores": 17861,
+   "seguidores": 17870,
    "posts_lidos": 0,
    "pct_posts_pedindo": 0,
    "palavras": {},
@@ -44,12 +44,12 @@
    "usuario": "olhardigital",
    "grupo": "ciencia-tech",
    "ok": true,
-   "seguidores": 598579,
+   "seguidores": 598684,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0,
    "palavras": {},
    "comentarios_por_curtida_com_pedido": null,
-   "comentarios_por_curtida_sem_pedido": 0.04,
+   "comentarios_por_curtida_sem_pedido": 0.046,
    "melhores_pedidos": []
   },
   {
@@ -146,11 +146,11 @@
    "usuario": "intrinseca",
    "grupo": "livros",
    "ok": true,
-   "seguidores": 1061326,
+   "seguidores": 1061268,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0.02,
    "palavras": {},
-   "comentarios_por_curtida_com_pedido": 0.085,
+   "comentarios_por_curtida_com_pedido": 0.07,
    "comentarios_por_curtida_sem_pedido": 0.04,
    "melhores_pedidos": [
     {
@@ -159,8 +159,8 @@
      "pede": true,
      "palavra": null,
      "trecho": "Esse é um sinal para você comentar com uma foto de todas as novas leituras que chegaram na sua estante!",
-     "comentarios": 29,
-     "curtidas": 342,
+     "comentarios": 39,
+     "curtidas": 556,
      "link": "https://www.instagram.com/p/DhaTXqjnVQM/"
     }
    ]
@@ -169,8 +169,82 @@
  "hashtags": [
   {
    "hashtag": "achadinhos",
-   "ok": false,
-   "erro": "Please reduce the amount of data you're asking for, then retry your request"
+   "ok": true,
+   "posts": 10,
+   "pct_pedindo": 0.8,
+   "palavras": {
+    "CALORÃO": 2,
+    "EU": 1,
+    "NDO": 1
+   },
+   "comentarios_por_curtida_com_pedido": 1.382,
+   "comentarios_por_curtida_sem_pedido": 0.787,
+   "melhores_pedidos": [
+    {
+     "pede": true,
+     "palavra": "NDO",
+     "trecho": "- COMENTANDO QUERO NA PUBLICAÇÃO;",
+     "comentarios": 9290,
+     "curtidas": 3904,
+     "link": "https://www.instagram.com/p/DgSGkz9FtDH/"
+    },
+    {
+     "pede": true,
+     "palavra": null,
+     "trecho": "",
+     "comentarios": 4670,
+     "curtidas": 2060,
+     "link": "https://www.instagram.com/p/DgvkolWkr6G/"
+    },
+    {
+     "pede": true,
+     "palavra": null,
+     "trecho": "",
+     "comentarios": 1929,
+     "curtidas": 10867,
+     "link": "https://www.instagram.com/p/Dg8xPcnjEWP/"
+    },
+    {
+     "pede": true,
+     "palavra": "CALORÃO",
+     "trecho": "Se você também não tá mais aguentando esse calor, esse carrossel é pra você! 🥵🧊💬 Comenta “CALORÃO” pra receber os links!",
+     "comentarios": 1252,
+     "curtidas": 1222,
+     "link": "https://www.instagram.com/p/DhZGTJDCNGw/"
+    },
+    {
+     "pede": true,
+     "palavra": null,
+     "trecho": "se quiser algo, só comentar aqui! 🥹",
+     "comentarios": 1154,
+     "curtidas": null,
+     "link": "https://www.instagram.com/p/Dgi3CSzEsuB/"
+    },
+    {
+     "pede": true,
+     "palavra": "EU",
+     "trecho": "💬 Comente “EU QUERO” para receber o link!",
+     "comentarios": 1122,
+     "curtidas": null,
+     "link": "https://www.instagram.com/p/Dgjj84lx0bf/"
+    },
+    {
+     "pede": true,
+     "palavra": null,
+     "trecho": "Você precisa está me seguindo primeiro pra depois comentar e receber os links tá?!",
+     "comentarios": 1080,
+     "curtidas": 821,
+     "link": "https://www.instagram.com/p/DgqWLwhFXea/"
+    },
+    {
+     "pede": true,
+     "palavra": "CALORÃO",
+     "trecho": "Se você também não tá mais aguentando esse calor, esse carrossel é pra você! 🥵🧊💬 Comenta “CALORÃO” pra receber os links!",
+     "comentarios": 840,
+     "curtidas": 743,
+     "link": "https://www.instagram.com/p/DhYuvQAGJpa/"
+    }
+   ]
   },
   {
    "hashtag": "achadinhosdashopee",
@@ -210,7 +284,7 @@
     "EU": 1
    },
    "comentarios_por_curtida_com_pedido": 0.03,
-   "comentarios_por_curtida_sem_pedido": 0.024,
+   "comentarios_por_curtida_sem_pedido": 0.025,
    "melhores_pedidos": [
     {
      "pede": true,
@@ -226,22 +300,11 @@
    "hashtag": "livros",
    "ok": true,
    "posts": 10,
-   "pct_pedindo": 0.1,
-   "palavras": {
-    "AQUI": 1
-   },
-   "comentarios_por_curtida_com_pedido": 0.1,
-   "comentarios_por_curtida_sem_pedido": 0.033,
-   "melhores_pedidos": [
-    {
-     "pede": true,
-     "palavra": "AQUI",
-     "trecho": "Qual você já leu? E qual você colocaria nessa lista? Comenta aqui 👇",
-     "comentarios": 57,
-     "curtidas": 568,
-     "link": "https://www.instagram.com/p/DhTwhKvj4Tp/"
-    }
-   ]
+   "pct_pedindo": 0,
+   "palavras": {},
+   "comentarios_por_curtida_com_pedido": null,
+   "comentarios_por_curtida_sem_pedido": 0.044,
+   "melhores_pedidos": []
   }
  ]
 }
