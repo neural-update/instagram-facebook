@@ -1,10 +1,15 @@
 name: Levantar comentarios
 
-# RAMO levanta-youtube: versão que lê o YouTube (SÓ LEITURA). Rodar com workflow_dispatch neste ramo.
+# RAMO levanta-youtube: versão que lê o YouTube e, com responder=true, publica as respostas aprovadas. Rodar com workflow_dispatch neste ramo.
 # O resultado sai cifrado e fica só neste ramo; nada é gravado no main.
 
 on:
   workflow_dispatch:
+    inputs:
+      responder:
+        description: 'Publicar respostas-youtube.json (só o aprovado) antes de ler'
+        type: boolean
+        default: false
 
 concurrency:
   group: levanta-youtube
@@ -22,6 +27,13 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: '22'
+      - name: Responder (só o aprovado)
+        if: inputs.responder
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: node publicador/responde-youtube.mjs
       - name: Levantar
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
