@@ -21,25 +21,11 @@ for (const status of ['PUBLISHED', 'ARCHIVED']) {
   log('== stories', status, d.erro || d.data.length, (d.data || []).slice(0, 60).map(s => `${s.post_id}@${new Date(Number(s.creation_time) * 1000).toISOString().slice(0, 16)}`));
 }
 
-const ids = [...new Set([...(st.data || []).filter(s => s.status === 'PUBLISHED').map(s => s.post_id), '1534345488888674', '1397282729077706'])].slice(0, 6);
-const metricas = ['story_media_view', 'story_total_media_view_unique', 'page_story_impressions_by_story_id', 'page_story_impressions_by_story_id_unique', 'story_interaction', 'pages_fb_story_replies', 'pages_fb_story_thread_lightweight_reactions', 'pages_fb_story_shares', 'pages_fb_story_sticker_interactions', 'post_media_view', 'post_total_media_view_unique', 'metrica_que_nao_existe'];
-for (const id of ids) {
-  log('== story', id);
-  for (const alvo of [id, `${PAGE}_${id}`]) {
-    log(' campos', alvo, await get(alvo, { fields: 'id,created_time,is_published,is_hidden,is_expired,privacy,permalink_url,status_type' }, tk));
-    log(' insights sem nome', await get(alvo + '/insights', {}, tk, 'v26.0'));
-    for (const m of metricas) {
-      const d = await get(alvo + '/insights', { metric: m }, tk, 'v26.0');
-      log('  ', m, d.erro || d.data.map(x => [x.name, x.period, x.values]));
-    }
-  }
+for (const s of st.data || []) {
+  const d = await get(s.post_id + '/insights', { metric: 'story_media_view,story_total_media_view_unique,story_interaction' }, tk, 'v26.0');
+  log('== story', s.post_id, new Date(Number(s.creation_time) * 1000).toISOString(), d.erro || d.data.map(x => [x.name, x.values[0].value]));
 }
 const ate = Math.floor(Date.now() / 1000), de = ate - 30 * 86400;
-for (const m of ['page_media_view', 'page_total_media_view_unique', 'page_story_media_view', 'page_views_total', 'page_follows']) {
-  const d = await get(PAGE + '/insights', { metric: m, period: 'day', since: de, until: ate }, tk, 'v26.0');
-  log('== pagina', m, d.erro || d.data.map(x => [x.name, x.values.map(v => v.value)]));
-}
-for (const b of ['is_from_ads', 'media_type', 'content_type', 'is_from_followers']) {
-  const d = await get(PAGE + '/insights', { metric: 'page_media_view', period: 'day', since: de, until: ate, breakdown: b }, tk, 'v26.0');
-  log('== page_media_view por', b, d.erro || JSON.stringify(d.data).slice(0, 2500));
-}
+const d = await get(PAGE + '/insights', { metric: 'page_media_view', period: 'day', since: de, until: ate, breakdown: 'is_from_followers' }, tk, 'v26.0');
+const soma = {}; for (const v of d.data?.[0]?.values || []) soma[v.is_from_followers] = (soma[v.is_from_followers] || 0) + v.value;
+log('== visualizacoes da Pagina em 30 dias, por seguidor (1) ou nao (0)', d.erro || soma);
