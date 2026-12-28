@@ -7,6 +7,14 @@
       "pedido_em": "2026-12-27T04:21:38Z",
       "respondido_em": "2026-12-27T04:31:09.063Z",
       "id_resposta": "UgxfA-i7KjKCXKDA1LR4AaABAg.AeuZYj3EEfxAeu_dQHCIZ1"
+    },
+    {
+      "id_comentario": "Ugy7CzG5DHURIhg_WYZ4AaABAg",
+      "video": "HDCkaAJZ-Lg",
+      "produto": "telescopio",
+      "pedido_em": "2026-12-28T18:30:08Z",
+      "respondido_em": "2026-12-28T18:31:27.774Z",
+      "id_resposta": "Ugy7CzG5DHURIhg_WYZ4AaABAg.AeyeSIeM_PUAeyeavLv6RV"
     }
   ],
   "falhas": {}
