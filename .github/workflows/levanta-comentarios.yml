@@ -1,7 +1,7 @@
 name: Levantar comentarios
 
 # RAMO levanta-youtube: versão que lê o YouTube (SÓ LEITURA). Rodar com workflow_dispatch neste ramo.
-# O resultado sai cifrado como artefato da rodada; nada é gravado no main.
+# O resultado sai cifrado e fica só neste ramo; nada é gravado no main.
 
 on:
   workflow_dispatch:
@@ -11,7 +11,7 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   levanta:
@@ -29,8 +29,11 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           LEVANTA_SAIDA: /tmp/levantamento-youtube.enc.json
         run: node publicador/levanta-youtube.mjs
-      - uses: actions/upload-artifact@v4
-        with:
-          name: levantamento-youtube
-          path: /tmp/levantamento-youtube.enc.json
-          retention-days: 3
+      - name: Guardar (cifrado) neste ramo
+        run: |
+          cp /tmp/levantamento-youtube.enc.json publicador/levantamento-youtube.enc.json
+          git config user.name  "publicador"
+          git config user.email "publicador@users.noreply.github.com"
+          git add publicador/levantamento-youtube.enc.json
+          git commit -q -m "comentarios: levantamento cifrado do YouTube [skip ci]"
+          git push -q origin HEAD:levanta-youtube
