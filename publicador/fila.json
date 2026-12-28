@@ -11952,5 +11952,23 @@
     "slug": "story-produto-pergunta-projetor-2027-01-07",
     "status": "agendado",
     "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2026-12-28T21:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/2ca05143-8c08-4aab-8268-e5af994f2f0f.mp4",
+    "slug": "viral-a-explosao-que-nao-deixou-buraco",
+    "status": "agendado",
+    "legenda": "Uma explosão derrubou uma FLORESTA inteira e não deixou buraco nenhum 💥\n\nFoi em 30 de junho de 1908, em Tunguska, na Sibéria. Quando o cientista Leonid Kulik conseguiu chegar lá, em 1927, encontrou milhões de árvores caídas e nenhuma cratera. A explicação mais aceita é que uma pedra do espaço explodiu ainda no ar, e o vento fez o resto. Se era asteroide ou cometa, ainda se discute.\n\n💬 Você já conhecia essa história?\n\n👉 Segue o @neuralupdate.\n\n📚 Fonte: NASA Earth Observatory.\n📷 Foto: Leonid Kulik, 1929. Imagem da Terra: NASA. Animações nossas.\n\n#tunguska #asteroide #espaco #ciencia #neuralupdate",
+    "comentario": "💬 Já conhecia a história de Tunguska?",
+    "fb_comentario": "💬 Já conhecia a história de Tunguska?"
+  },
+  {
+    "quando": "2026-12-28T21:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/f428ef79-c7d2-4afc-ab42-2c5517852d16.png",
+    "legenda": "",
+    "slug": "story-viral-2026-12-28",
+    "status": "agendado"
   }
 ]
