@@ -1,0 +1,16 @@
+# Diagnostico pontual (28/12/2026): so LE os Stories da Pagina, nao publica nem agenda nada. Apagar o ramo depois.
+name: Diagnostico Stories do Facebook
+on:
+  push:
+    branches: [diag-stories-fb]
+permissions:
+  contents: read
+jobs:
+  le:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: node publicador/diag-stories-fb.mjs
