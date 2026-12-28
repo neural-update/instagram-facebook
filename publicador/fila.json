@@ -11549,8 +11549,11 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/antes-depois-telescopio.jpg",
     "legenda": "",
     "slug": "story-produto-antes-depois-telescopio-2026-12-27",
-    "status": "agendado",
-    "origem": "stories-produto (ferias-de-verao)"
+    "status": "publicado",
+    "origem": "stories-produto (ferias-de-verao)",
+    "id_instagram": "18089834291335088",
+    "publicado_em": "2026-12-28T00:00:49.193Z",
+    "id_facebook": "2400261610812437"
   },
   {
     "quando": "2026-12-28T10:00:00.000Z",
