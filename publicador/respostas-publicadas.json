@@ -505,5 +505,13 @@
     "em": "2026-12-28T18:23:45.421Z",
     "origem": "postada_agora",
     "verificada": true
+  },
+  {
+    "id_comentario": "17937548796427566",
+    "chave": "17937548796427566",
+    "id_resposta": "18114868607316594",
+    "em": "2026-12-29T13:09:31.190Z",
+    "origem": "postada_agora",
+    "verificada": true
   }
 ]
