@@ -12424,5 +12424,23 @@
     "slug": "story-produto-pergunta-telescopio-2027-01-08",
     "status": "agendado",
     "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2026-12-31T17:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/866959a2-c5fc-48d4-83f7-2aa2e23683c5.mp4",
+    "slug": "pl147-e-se-a-gente-derretesse-o-gelo-de-marte",
+    "status": "agendado",
+    "legenda": "E se a gente DERRETESSE o gelo de MARTE? 🔴\n\nA ideia é soltar o gás preso ali, esquentar o planeta e deixar a água correr de novo. Só que em 2018 o cientista Bruce Jakosky fez a conta: mesmo derretendo os dois polos, a pressão do ar de lá chegaria a só 1,2% da pressão do ar da Terra. O Sol foi arrancando o ar de Marte, e quase tudo se perdeu no espaço.\n\n💬 Você moraria em Marte?\n\n👉 Segue o @neuralupdate.\n\n📚 Fonte: NASA Goddard (2018).\n📷 Marte: NASA/JPL-Caltech. Terra, Lua e Júpiter: NASA. Netuno: Solar System Scope (CC BY 4.0), com base em dados da NASA. Animações nossas.\n\n#marte #astronomia #nasa #ciencia #neuralupdate",
+    "comentario": "💬 Você moraria em Marte?",
+    "fb_comentario": "💬 Você moraria em Marte?"
+  },
+  {
+    "quando": "2026-12-31T17:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/e6f0356e-756e-4df5-b3c1-8e8a44f06471.png",
+    "legenda": "",
+    "slug": "story-aula-2026-12-31",
+    "status": "agendado"
   }
 ]
