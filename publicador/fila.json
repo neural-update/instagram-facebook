@@ -11976,6 +11976,33 @@
     "status": "agendado"
   },
   {
+    "quando": "2026-12-31T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/ccbe328c-01fb-434e-bed9-9d640fb10ad5.mp4",
+    "slug": "nt-uma-estrela-da-nossa-bandeira-do-lado-da-lua",
+    "status": "agendado",
+    "legenda": "Uma estrela da nossa BANDEIRA vai aparecer do lado da LUA 🇧🇷🌙\n\n⭐ Na bandeira, ela fica sozinha em cima da faixa e representa o Pará. No céu, o nome dela é Spica.\n\n📅 Madrugada de sexta, 1º de janeiro\n🕑 Depois das 2h da manhã\n🧭 Olha pro leste, o lado da sua casa onde o Sol aparece de manhã\n\nO ponto brilhante do lado da Lua é ela. Dá pra ver sem telescópio, se o céu estiver limpo.\n\n📲 Manda pra quem vai virar a noite acordado.\n\n🌕 Comenta LUA3D que eu te mando o link da luminária de Lua.\n#publi Link de afiliado: posso ganhar uma comissão se você comprar pelo link, sem custo extra pra você.\n\n👉 Segue o @neuralupdate.\n\n📷 Lua: NASA. Bandeira e céu: animações nossas, com posições calculadas.\n\n#brasil #lua #anonovo #astronomia #neuralupdate",
+    "comentario": "🌕 A luminária de Lua está aqui: https://neural-update.com.br/links?o=ig-lua3d #publi (link de afiliado: posso ganhar comissão, sem custo extra pra você)",
+    "fb_comentario": "🌕 A luminária de Lua está aqui: https://neural-update.com.br/links?o=fb-lua3d #publi (link de afiliado: posso ganhar comissão, sem custo extra pra você)"
+  },
+  {
+    "quando": "2026-12-31T11:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/e3eaf308-0744-4f16-b2bd-d44fdb1ee020.png",
+    "legenda": "",
+    "slug": "story-news-2026-12-31",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-31T13:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-longo/longo-31dez-hoje-16h.jpg",
+    "legenda": "",
+    "slug": "story-longo-hoje-2026-12-31",
+    "status": "agendado",
+    "agente": "claude"
+  },
+  {
     "quando": "2026-12-31T14:00:00.000Z",
     "tipo": "carrossel",
     "slug": "fb-31dez-o-ceu-de-janeiro-de-2027",
@@ -12004,6 +12031,15 @@
     "comentario": "O que você acha que abriu esse buraco nas nuvens? 👇",
     "origem": "carrossel/de-facebook.js",
     "status": "agendado"
+  },
+  {
+    "quando": "2026-12-31T19:20:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-longo/longo-31dez-no-ar.jpg",
+    "legenda": "",
+    "slug": "story-longo-no-ar-2026-12-31",
+    "status": "agendado",
+    "agente": "claude"
   },
   {
     "quando": "2026-12-31T22:30:00.000Z",
@@ -12234,6 +12270,24 @@
     "status": "agendado"
   },
   {
+    "quando": "2027-01-03T17:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/295d5bd3-63d2-430d-85ac-3a7eafe5d8ab.mp4",
+    "slug": "pl150-plutao-tem-um-gemeo-ao-contrario",
+    "status": "agendado",
+    "legenda": "PLUTÃO tem um gêmeo AO CONTRÁRIO (o anti-Plutão) 🌗\n\nO nome dele é Orcus, um mundo pequeno de gelo, do mesmo tipo de Plutão. Ele não conta como planeta: é candidato a planeta anão. Os dois levam uns 250 anos para dar uma volta no Sol. Só que quando Plutão chega perto do Sol, Orcus está lá no fundo. São parecidos, mas nunca vão se encontrar.\n\n💬 Você já tinha ouvido falar do anti-Plutão?\n\n👉 Segue o @neuralupdate, pra conhecer mais mundos assim.\n\n📷 Plutão: NASA/Johns Hopkins APL/SwRI. Orcus: animação nossa, porque ninguém tem foto de perto dele.\n\n#plutao #orcus #astronomia #espaco #neuralupdate",
+    "comentario": "💬 Você já tinha ouvido falar do anti-Plutão?",
+    "fb_comentario": "💬 Você já tinha ouvido falar do anti-Plutão?"
+  },
+  {
+    "quando": "2027-01-03T17:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/af8422ab-f417-42aa-abc3-df9249916838.png",
+    "legenda": "",
+    "slug": "story-aula-2027-01-03-anti-plutao",
+    "status": "agendado"
+  },
+  {
     "quando": "2027-01-03T18:30:00.000Z",
     "tipo": "carrossel",
     "slug": "fb-03jan-o-buraco-na-lua-com-17-graus",
@@ -12334,59 +12388,5 @@
     "slug": "story-produto-pergunta-telescopio-2027-01-08",
     "status": "agendado",
     "origem": "stories-produto (ferias-de-verao)"
-  },
-  {
-    "quando": "2027-01-03T17:00:00.000Z",
-    "tipo": "reels",
-    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/295d5bd3-63d2-430d-85ac-3a7eafe5d8ab.mp4",
-    "slug": "pl150-plutao-tem-um-gemeo-ao-contrario",
-    "status": "agendado",
-    "legenda": "PLUTÃO tem um gêmeo AO CONTRÁRIO (o anti-Plutão) 🌗\n\nO nome dele é Orcus, um mundo pequeno de gelo, do mesmo tipo de Plutão. Ele não conta como planeta: é candidato a planeta anão. Os dois levam uns 250 anos para dar uma volta no Sol. Só que quando Plutão chega perto do Sol, Orcus está lá no fundo. São parecidos, mas nunca vão se encontrar.\n\n💬 Você já tinha ouvido falar do anti-Plutão?\n\n👉 Segue o @neuralupdate, pra conhecer mais mundos assim.\n\n📷 Plutão: NASA/Johns Hopkins APL/SwRI. Orcus: animação nossa, porque ninguém tem foto de perto dele.\n\n#plutao #orcus #astronomia #espaco #neuralupdate",
-    "comentario": "💬 Você já tinha ouvido falar do anti-Plutão?",
-    "fb_comentario": "💬 Você já tinha ouvido falar do anti-Plutão?"
-  },
-  {
-    "quando": "2027-01-03T17:00:00.000Z",
-    "tipo": "story",
-    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/af8422ab-f417-42aa-abc3-df9249916838.png",
-    "legenda": "",
-    "slug": "story-aula-2027-01-03-anti-plutao",
-    "status": "agendado"
-  },
-  {
-    "quando": "2026-12-31T11:00:00.000Z",
-    "tipo": "reels",
-    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/ccbe328c-01fb-434e-bed9-9d640fb10ad5.mp4",
-    "slug": "nt-uma-estrela-da-nossa-bandeira-do-lado-da-lua",
-    "status": "agendado",
-    "legenda": "Uma estrela da nossa BANDEIRA vai aparecer do lado da LUA 🇧🇷🌙\n\n⭐ Na bandeira, ela fica sozinha em cima da faixa e representa o Pará. No céu, o nome dela é Spica.\n\n📅 Madrugada de sexta, 1º de janeiro\n🕑 Depois das 2h da manhã\n🧭 Olha pro leste, o lado da sua casa onde o Sol aparece de manhã\n\nO ponto brilhante do lado da Lua é ela. Dá pra ver sem telescópio, se o céu estiver limpo.\n\n📲 Manda pra quem vai virar a noite acordado.\n\n🌕 Comenta LUA3D que eu te mando o link da luminária de Lua.\n#publi Link de afiliado: posso ganhar uma comissão se você comprar pelo link, sem custo extra pra você.\n\n👉 Segue o @neuralupdate.\n\n📷 Lua: NASA. Bandeira e céu: animações nossas, com posições calculadas.\n\n#brasil #lua #anonovo #astronomia #neuralupdate",
-    "comentario": "🌕 A luminária de Lua está aqui: https://neural-update.com.br/links?o=ig-lua3d #publi (link de afiliado: posso ganhar comissão, sem custo extra pra você)",
-    "fb_comentario": "🌕 A luminária de Lua está aqui: https://neural-update.com.br/links?o=fb-lua3d #publi (link de afiliado: posso ganhar comissão, sem custo extra pra você)"
-  },
-  {
-    "quando": "2026-12-31T11:00:00.000Z",
-    "tipo": "story",
-    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/e3eaf308-0744-4f16-b2bd-d44fdb1ee020.png",
-    "legenda": "",
-    "slug": "story-news-2026-12-31",
-    "status": "agendado"
-  },
-  {
-    "quando": "2026-12-31T13:00:00.000Z",
-    "tipo": "story",
-    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-longo/longo-31dez-hoje-16h.jpg",
-    "legenda": "",
-    "slug": "story-longo-hoje-2026-12-31",
-    "status": "agendado",
-    "agente": "claude"
-  },
-  {
-    "quando": "2026-12-31T19:20:00.000Z",
-    "tipo": "story",
-    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-longo/longo-31dez-no-ar.jpg",
-    "legenda": "",
-    "slug": "story-longo-no-ar-2026-12-31",
-    "status": "agendado",
-    "agente": "claude"
   }
 ]
