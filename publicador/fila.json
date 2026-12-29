@@ -12370,5 +12370,23 @@
     "legenda": "",
     "slug": "story-news-2026-12-31",
     "status": "agendado"
+  },
+  {
+    "quando": "2026-12-31T13:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-longo/longo-31dez-hoje-16h.jpg",
+    "legenda": "",
+    "slug": "story-longo-hoje-2026-12-31",
+    "status": "agendado",
+    "agente": "claude"
+  },
+  {
+    "quando": "2026-12-31T19:20:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-longo/longo-31dez-no-ar.jpg",
+    "legenda": "",
+    "slug": "story-longo-no-ar-2026-12-31",
+    "status": "agendado",
+    "agente": "claude"
   }
 ]

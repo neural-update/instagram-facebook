@@ -31,9 +31,11 @@ for (const p of fila) {
   if (isNaN(Date.parse(p.quando)) || !p.quando.endsWith('Z')) erros.push(p.slug + ': quando inválido (ISO com Z)');
   if (!['foto', 'texto', 'story'].includes(p.tipo)) erros.push(p.slug + ': tipo deve ser foto, texto ou story');
   if (p.tipo !== 'story' && (!p.texto || p.texto.length < 40)) erros.push(p.slug + ': texto curto demais');
+  // 29/12/2026 (Marcelo): lançamento de vídeo longo pode levar o link do YouTube; o id vai no campo `video`.
   // 16/12/2026 (Marcelo): no Face o link de produto vai clicável no texto. Só post `publi` e só a página /links do site.
   const links = (p.texto || '').match(/https?:\/\/\S+/g) || [];
-  if (links.length && !(p.publi && links.every(l => l.startsWith('https://neural-update.com.br/links?o=fb-')))) erros.push(p.slug + ': link no texto só em post publi e só neural-update.com.br/links?o=fb-<produto>');
+  const linkOk = l => (p.publi && l.startsWith('https://neural-update.com.br/links?o=fb-')) || (p.video && l === 'https://youtu.be/' + p.video);
+  if (links.length && !links.every(linkOk)) erros.push(p.slug + ': link no texto só neural-update.com.br/links?o=fb-<produto> em post publi, ou o youtu.be do campo video');
   if (p.publi && !/#publi\b/.test(p.texto)) erros.push(p.slug + ': post publi sem #publi');
   if (p.tipo !== 'texto' && (!p.imagem || !fs.existsSync(p.imagem))) erros.push(p.slug + ': imagem não existe no repo: ' + p.imagem);
 }

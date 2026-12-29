@@ -1428,5 +1428,14 @@
     "tipo": "foto",
     "texto": "Uma dessas cinco galáxias está te enganando. Ela parece vizinha das outras, mas não é.\n\nA intrusa é a maior, embaixo, à esquerda. Ela está a 40 milhões de anos-luz. As outras quatro estão a 290 milhões, sete vezes mais longe. Ela só entrou na frente da foto, na hora do clique.\n\nAs outras quatro estão mesmo juntas, e se trombando. Uma delas entrou no grupo tão rápido que levantou uma onda de choque. É esse arco verde da imagem, maior que a nossa galáxia inteira.\n\nE a luz delas é mais velha que os dinossauros. Ela saiu de lá há 290 milhões de anos, e só agora chegou na câmera. O nome do grupo é Quinteto de Stephan. Você tinha desconfiado de qual? 🌌\n\n📷 NASA/JPL-Caltech/Max Planck Institute (telescópio Spitzer e telescópio na Espanha, cores artificiais)",
     "imagem": "publicador/fb-posts/img/quinteto-stephan.jpg"
+  },
+  {
+    "slug": "31dez-longo-buraco-negro",
+    "quando": "2026-12-31T19:20:00Z",
+    "tipo": "foto",
+    "video": "MSSDTliekJ8",
+    "texto": "Você pode estar dentro de um buraco negro agora mesmo, junto com a sua casa e todas as estrelas do céu. Parece filme, mas é uma hipótese estudada há mais de 50 anos, e o telescópio James Webb achou uma pista. O vídeo completo está aqui: https://youtu.be/MSSDTliekJ8",
+    "imagem": "publicador/fb-posts/img/longo-31dez-buraco-negro.jpg",
+    "agente": "claude"
   }
 ]
