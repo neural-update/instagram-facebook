@@ -12022,5 +12022,41 @@
     "slug": "story-produto-pergunta-telescopio-2027-01-08",
     "status": "agendado",
     "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2026-12-30T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/5ebabc05-72b2-4fc7-aa14-3a0ab1628137.mp4",
+    "slug": "nt-os-pontinhos-vermelhos-que-ninguem-explica",
+    "status": "agendado",
+    "legenda": "Ninguém sabe direito o que são estes PONTINHOS VERMELHOS 🔴\n\nQuem achou foi o telescópio James Webb. Eles são do comecinho do universo. Uma ideia é que sejam buracos negros escondidos numa nuvem de gás. Em dezembro de 2026 apareceu outra: um monte de estrelas nascendo juntas, com uma gigante no meio. Os cientistas ainda não fecharam a questão.\n\n💬 Buraco negro ou estrela gigante: em qual você aposta?\n\n👉 Segue o @neuralupdate.\n\n📚 Fontes: NASA (junho de 2026) e ScienceDaily (21/12/2026).\n📷 Imagens: NASA, ESA, CSA, Vasily Kokorev (UT Austin), Alyssa Pagan (STScI); NASA, ESA, CSA, STScI, Dale Kocevski (Colby College). Modelo do telescópio e Terra: NASA. Animações nossas.\n\n#jameswebb #buraconegro #universo #astronomia #neuralupdate",
+    "comentario": "💬 Buraco negro ou estrela gigante: em qual você aposta?",
+    "fb_comentario": "💬 Buraco negro ou estrela gigante: em qual você aposta?"
+  },
+  {
+    "quando": "2026-12-30T11:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/6e5bf476-d489-48f5-8e6d-f2a6aca035ec.png",
+    "legenda": "",
+    "slug": "story-news-2026-12-30",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-30T17:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/177f82ca-bddb-4b99-bd47-63a905c17ccc.mp4",
+    "slug": "pl146-a-lua-que-sobreviveu-a-destruicao-da-familia",
+    "status": "agendado",
+    "legenda": "A lua que SOBREVIVEU quando a família dela foi destruída 🌑\n\nNereida é uma lua de Netuno. O planeta tinha várias luas, até que a gravidade dele capturou Tritão, uma invasora. As voltas se bagunçaram, as outras luas se quebraram, e Nereida foi jogada pra longe. Um estudo de 2026, liderado por Matthew Belyakov com o telescópio James Webb, viu que ela talvez seja a última lua da família original.\n\n💬 Você já conhecia Nereida?\n\n👉 Segue o @neuralupdate.\n\n📚 Fontes: Belyakov et al., Science Advances (2026) e NASA.\n📷 Tritão: NASA/JPL (Voyager 2). Netuno: Solar System Scope (CC BY 4.0), com base em dados da NASA. Nereida é uma representação, porque só existem fotos de longe. Animações nossas.\n\n#netuno #nereida #astronomia #ciencia #neuralupdate",
+    "comentario": "💬 Você já conhecia Nereida, a lua de Netuno?",
+    "fb_comentario": "💬 Você já conhecia Nereida, a lua de Netuno?"
+  },
+  {
+    "quando": "2026-12-30T17:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/2e1ddbb2-f7dc-46d4-9bca-f11359dd55d8.png",
+    "legenda": "",
+    "slug": "story-aula-2026-12-30",
+    "status": "agendado"
   }
 ]
