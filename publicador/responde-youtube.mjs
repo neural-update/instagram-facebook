@@ -21,19 +21,38 @@ const respostas = async (parentId) => {
   const todas = [];
   let pageToken;
   do {
-    const j = await chama(`${API}/comments?${new URLSearchParams({ part: 'snippet', parentId, maxResults: 100, ...(pageToken ? { pageToken } : {}) })}`, { headers });
+    const j = await chama(`${API}/comments?${new URLSearchParams({ part: 'snippet', parentId, maxResults: 100, textFormat: 'plainText', ...(pageToken ? { pageToken } : {}) })}`, { headers });
     todas.push(...(j.items || []));
     pageToken = j.nextPageToken;
   } while (pageToken);
   return todas;
 };
+const ehNossa = (c) => c.snippet.authorChannelId?.value === CANAL;
+const dorme = (ms) => new Promise((r) => setTimeout(r, ms));
+let publicadas = 0;
+let falhas = 0;
 for (const x of lista.filter((y) => y.aprovado_em)) {
-  const fio = await respostas(x.parent);
-  const alvo = fio.find((c) => c.id === x.depois_de);
-  if (!alvo) throw new Error(`comentário não encontrado: ${x.depois_de}`);
-  const nossa = fio.find((c) => c.snippet.authorChannelId?.value === CANAL && c.snippet.publishedAt > alvo.snippet.publishedAt);
-  if (nossa) { console.log(`já respondido ${x.depois_de} -> ${nossa.id}`); continue; }
-  const r = await chama(`${API}/comments?part=snippet`, { method: 'POST', headers,
-    body: JSON.stringify({ snippet: { parentId: x.parent, textOriginal: x.texto } }) });
-  console.log(`respondido ${x.depois_de} -> ${r.id}`);
+  const alvoId = x.depois_de || x.parent;
+  try {
+    const topo = (await chama(`${API}/comments?${new URLSearchParams({ part: 'snippet', id: x.parent })}`, { headers })).items?.[0];
+    if (!topo) throw new Error('comentário de cima não encontrado');
+    const fio = await respostas(x.parent);
+    // sem depois_de, a resposta é ao próprio comentário de cima
+    const alvo = x.depois_de ? fio.find((c) => c.id === x.depois_de) : topo;
+    if (!alvo) throw new Error('comentário não encontrado');
+    const nossa = fio.find((c) => ehNossa(c) && c.snippet.publishedAt > alvo.snippet.publishedAt);
+    if (nossa) { console.log(`já respondido ${alvoId} -> ${nossa.id}`); continue; }
+    if (publicadas) await dorme(Number(process.env.PAUSA_MS || 240_000)); // espaçado, pra não parecer robô
+    const r = await chama(`${API}/comments?part=snippet`, { method: 'POST', headers,
+      body: JSON.stringify({ snippet: { parentId: x.parent, textOriginal: x.texto } }) });
+    publicadas++;
+    console.log(`respondido ${alvoId} -> ${r.id}`);
+  } catch (e) { falhas++; console.log(`falhou ${alvoId}: ${e.message}`); }
 }
+// Conferência: relê cada conversa e conta as nossas respostas com este texto (a leitura do YouTube atrasa um pouco).
+await dorme(20_000);
+for (const x of lista.filter((y) => y.aprovado_em)) {
+  const n = (await respostas(x.parent)).filter((c) => ehNossa(c) && (c.snippet.textOriginal || c.snippet.textDisplay) === x.texto).length;
+  console.log(`conferência ${x.depois_de || x.parent}: aparece ${n} vez(es)`);
+}
+if (falhas) process.exitCode = 1;
