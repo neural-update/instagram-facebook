@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-28T20:10:26.258Z",
+  "gerado_em": "2026-12-29T12:25:47.271Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 260,
-    "curtidas": 260
+    "seguidores": 261,
+    "curtidas": 261
   },
   "pagina_diaria": [
     {
@@ -789,7 +789,11 @@
     },
     {
       "d": "2026-12-28",
-      "views": 1473
+      "views": 2302
+    },
+    {
+      "d": "2026-12-29",
+      "views": 509
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1471,7 +1475,12 @@
     },
     {
       "d": "2026-12-28",
-      "valor": 0.04,
+      "valor": 0.09,
+      "moeda": "USD"
+    },
+    {
+      "d": "2026-12-29",
+      "valor": 0.01,
       "moeda": "USD"
     }
   ],
@@ -1483,6 +1492,58 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "1717401563368181",
+      "quando": "2026-12-29T11:01:47+0000",
+      "titulo": "Um BICHINHO do tamanho de um grão de areia pode aguentar mil anos em Marte 🔴",
+      "link": "https://www.facebook.com/reel/1717401563368181/",
+      "segundos": 41.375,
+      "curtidas": 1,
+      "comentarios": 1,
+      "views": 213,
+      "alcance": null,
+      "tempo_medio_ms": 11756,
+      "interacoes": 1
+    },
+    {
+      "id": "2411047316103132",
+      "quando": "2026-12-29T11:01:27+0000",
+      "titulo": "Um BICHINHO do tamanho de um grão de areia pode aguentar mil anos em Marte 🔴",
+      "link": "https://www.facebook.com/reel/2411047316103132/",
+      "segundos": 41.375,
+      "curtidas": 0,
+      "comentarios": 0,
+      "views": 274,
+      "alcance": null,
+      "tempo_medio_ms": 12839,
+      "interacoes": 0
+    },
+    {
+      "id": "1862519411457676",
+      "quando": "2026-12-28T21:01:48+0000",
+      "titulo": "Uma explosão derrubou uma FLORESTA inteira e não deixou buraco nenhum 💥",
+      "link": "https://www.facebook.com/reel/1862519411457676/",
+      "segundos": 44.916,
+      "curtidas": 6,
+      "comentarios": 1,
+      "views": 413,
+      "alcance": null,
+      "tempo_medio_ms": 10503,
+      "interacoes": 1
+    },
+    {
+      "id": "2018560856196574",
+      "quando": "2026-12-28T21:01:23+0000",
+      "titulo": "Uma explosão derrubou uma FLORESTA inteira e não deixou buraco nenhum 💥",
+      "link": "https://www.facebook.com/reel/2018560856196574/",
+      "segundos": 44.916,
+      "curtidas": 4,
+      "comentarios": 0,
+      "views": 301,
+      "alcance": null,
+      "tempo_medio_ms": 15058,
+      "interacoes": 0
+    },
+    {
       "id": "2102132230445075",
       "quando": "2026-12-28T17:01:20+0000",
       "titulo": "Uma luazinha de 8 km está fazendo ONDA nos anéis de Saturno 🪐",
@@ -1490,9 +1551,9 @@
       "segundos": 41.208,
       "curtidas": 1,
       "comentarios": 1,
-      "views": 279,
+      "views": 282,
       "alcance": null,
-      "tempo_medio_ms": 10997,
+      "tempo_medio_ms": 10903,
       "interacoes": 1
     },
     {
@@ -1501,11 +1562,11 @@
       "titulo": "Uma luazinha de 8 km está fazendo ONDA nos anéis de Saturno 🪐",
       "link": "https://www.facebook.com/reel/1888635078806794/",
       "segundos": 41.208,
-      "curtidas": 3,
+      "curtidas": 5,
       "comentarios": 0,
-      "views": 206,
+      "views": 271,
       "alcance": null,
-      "tempo_medio_ms": 12074,
+      "tempo_medio_ms": 13261,
       "interacoes": 1
     },
     {
@@ -1516,9 +1577,9 @@
       "segundos": 36.583,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 739,
+      "views": 762,
       "alcance": null,
-      "tempo_medio_ms": 13389,
+      "tempo_medio_ms": 13345,
       "interacoes": 0
     },
     {
@@ -1529,9 +1590,9 @@
       "segundos": 36.583,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 235,
+      "views": 240,
       "alcance": null,
-      "tempo_medio_ms": 9080,
+      "tempo_medio_ms": 8932,
       "interacoes": 0
     },
     {
@@ -1555,9 +1616,9 @@
       "segundos": 40.958,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 258,
+      "views": 269,
       "alcance": null,
-      "tempo_medio_ms": 9650,
+      "tempo_medio_ms": 11484,
       "interacoes": 0
     },
     {
@@ -1581,9 +1642,9 @@
       "segundos": 41.916,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 224,
+      "views": 227,
       "alcance": null,
-      "tempo_medio_ms": 8833,
+      "tempo_medio_ms": 9047,
       "interacoes": 0
     },
     {
@@ -1646,9 +1707,9 @@
       "segundos": 37.791,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 296,
+      "views": 298,
       "alcance": null,
-      "tempo_medio_ms": 5580,
+      "tempo_medio_ms": 5560,
       "interacoes": 0
     },
     {
@@ -1685,9 +1746,9 @@
       "segundos": 41.625,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 233,
+      "views": 234,
       "alcance": null,
-      "tempo_medio_ms": 7975,
+      "tempo_medio_ms": 7939,
       "interacoes": 0
     },
     {
@@ -1802,9 +1863,9 @@
       "segundos": 35.291,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 219,
+      "views": 220,
       "alcance": null,
-      "tempo_medio_ms": 6455,
+      "tempo_medio_ms": 6427,
       "interacoes": 0
     },
     {
@@ -1984,9 +2045,9 @@
       "segundos": 38.291,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 243,
+      "views": 247,
       "alcance": null,
-      "tempo_medio_ms": 5855,
+      "tempo_medio_ms": 6437,
       "interacoes": 0
     },
     {
@@ -2101,9 +2162,9 @@
       "segundos": 37.625,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 241,
+      "views": 242,
       "alcance": null,
-      "tempo_medio_ms": 10695,
+      "tempo_medio_ms": 10643,
       "interacoes": 0
     },
     {
@@ -2270,9 +2331,9 @@
       "segundos": 36.416,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 471,
+      "views": 472,
       "alcance": null,
-      "tempo_medio_ms": 7927,
+      "tempo_medio_ms": 7912,
       "interacoes": 0
     },
     {
@@ -2504,9 +2565,9 @@
       "segundos": 40.833,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 334,
+      "views": 335,
       "alcance": null,
-      "tempo_medio_ms": 3224,
+      "tempo_medio_ms": 3322,
       "interacoes": 0
     },
     {
@@ -2530,9 +2591,9 @@
       "segundos": 40.916,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 262,
+      "views": 263,
       "alcance": null,
-      "tempo_medio_ms": 9348,
+      "tempo_medio_ms": 9308,
       "interacoes": 1
     },
     {
@@ -2582,9 +2643,9 @@
       "segundos": 36.291,
       "curtidas": 8,
       "comentarios": 0,
-      "views": 658,
+      "views": 659,
       "alcance": null,
-      "tempo_medio_ms": 13068,
+      "tempo_medio_ms": 13047,
       "interacoes": 0
     },
     {
@@ -2907,9 +2968,9 @@
       "segundos": 40.5,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 736,
+      "views": 737,
       "alcance": null,
-      "tempo_medio_ms": 9156,
+      "tempo_medio_ms": 9148,
       "interacoes": 1
     },
     {
@@ -4987,9 +5048,9 @@
       "segundos": 40.791,
       "curtidas": 95,
       "comentarios": 0,
-      "views": 6807,
+      "views": 6808,
       "alcance": null,
-      "tempo_medio_ms": 7110,
+      "tempo_medio_ms": 7109,
       "interacoes": 1
     },
     {
