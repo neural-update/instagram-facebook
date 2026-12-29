@@ -2591,5 +2591,18 @@
       "id": "122167117167153806"
     },
     "state": "AGENDADO"
+  },
+  "03jan-longo-foguetes": {
+    "quando": "2027-01-03T13:20:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122167117947153806",
+    "foto_id": "122167117947153806",
+    "readback": {
+      "created_time": "2026-12-29T19:27:18+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122167117947153806&set=p.122167117947153806&type=3",
+      "id": "122167117947153806"
+    },
+    "state": "AGENDADO"
   }
 }
