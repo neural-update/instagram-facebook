@@ -12334,5 +12334,23 @@
     "slug": "story-produto-pergunta-telescopio-2027-01-08",
     "status": "agendado",
     "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2027-01-03T17:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/295d5bd3-63d2-430d-85ac-3a7eafe5d8ab.mp4",
+    "slug": "pl150-plutao-tem-um-gemeo-ao-contrario",
+    "status": "agendado",
+    "legenda": "PLUTÃO tem um gêmeo AO CONTRÁRIO (o anti-Plutão) 🌗\n\nO nome dele é Orcus, um mundo pequeno de gelo, do mesmo tipo de Plutão. Ele não conta como planeta: é candidato a planeta anão. Os dois levam uns 250 anos para dar uma volta no Sol. Só que quando Plutão chega perto do Sol, Orcus está lá no fundo. São parecidos, mas nunca vão se encontrar.\n\n💬 Você já tinha ouvido falar do anti-Plutão?\n\n👉 Segue o @neuralupdate, pra conhecer mais mundos assim.\n\n📷 Plutão: NASA/Johns Hopkins APL/SwRI. Orcus: animação nossa, porque ninguém tem foto de perto dele.\n\n#plutao #orcus #astronomia #espaco #neuralupdate",
+    "comentario": "💬 Você já tinha ouvido falar do anti-Plutão?",
+    "fb_comentario": "💬 Você já tinha ouvido falar do anti-Plutão?"
+  },
+  {
+    "quando": "2027-01-03T17:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/af8422ab-f417-42aa-abc3-df9249916838.png",
+    "legenda": "",
+    "slug": "story-aula-2027-01-03-anti-plutao",
+    "status": "agendado"
   }
 ]
