@@ -12406,5 +12406,23 @@
     "legenda": "",
     "slug": "story-viral-2027-01-01",
     "status": "agendado"
+  },
+  {
+    "quando": "2027-01-02T23:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-longo/longo-03jan-domingo-10h.jpg",
+    "legenda": "",
+    "slug": "story-longo-vespera-2027-01-02",
+    "status": "agendado",
+    "agente": "claude"
+  },
+  {
+    "quando": "2027-01-03T13:20:00.000Z",
+    "tipo": "story",
+    "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-longo/longo-03jan-no-ar.jpg",
+    "legenda": "",
+    "slug": "story-longo-no-ar-2027-01-03",
+    "status": "agendado",
+    "agente": "claude"
   }
 ]
