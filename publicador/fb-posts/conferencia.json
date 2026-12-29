@@ -1,6 +1,66 @@
 {
-  "em": "2026-12-26T11:19:36.467Z",
+  "em": "2026-12-29T12:57:56.112Z",
   "agendados": [
+    {
+      "id": "962589380261249_122167078713153806",
+      "quando": "2027-01-03T22:30:00.000Z",
+      "inicio": "Uma dessas cinco galáxias está te enganando. Ela p"
+    },
+    {
+      "id": "962589380261249_122167078431153806",
+      "quando": "2027-01-03T18:30:00.000Z",
+      "inicio": "Tem um buraco na Lua onde faz 17 graus dia e noite"
+    },
+    {
+      "id": "962589380261249_122167078365153806",
+      "quando": "2027-01-03T14:00:00.000Z",
+      "inicio": "Essa lua de Saturno parece um ravióli. E ela mora "
+    },
+    {
+      "id": "962589380261249_122167078245153806",
+      "quando": "2027-01-03T10:00:00.000Z",
+      "inicio": "Essas bolinhas no meio do Saara são plantações. Ca"
+    },
+    {
+      "id": "962589380261249_122167078191153806",
+      "quando": "2027-01-02T22:30:00.000Z",
+      "inicio": "Hoje, 2 de janeiro, a Terra chega no ponto mais pe"
+    },
+    {
+      "id": "962589380261249_122167078137153806",
+      "quando": "2027-01-02T18:30:00.000Z",
+      "inicio": "A Lua, Saturno e Júpiter estão no céu neste fim de"
+    },
+    {
+      "id": "962589380261249_122167077879153806",
+      "quando": "2027-01-02T14:00:00.000Z",
+      "inicio": "Neste domingo, 3 de janeiro, a Lua amanhece perto "
+    },
+    {
+      "id": "962589380261249_122167077831153806",
+      "quando": "2027-01-02T10:00:00.000Z",
+      "inicio": "Num 2 de janeiro, uma nave passou bem perto desse "
+    },
+    {
+      "id": "962589380261249_122167077777153806",
+      "quando": "2027-01-01T22:30:00.000Z",
+      "inicio": "Essa estrela explodiu, e parece que ninguém na Ter"
+    },
+    {
+      "id": "962589380261249_122167077723153806",
+      "quando": "2027-01-01T18:30:00.000Z",
+      "inicio": "O Sol já se pôs em Marte, e essa nuvem continua ac"
+    },
+    {
+      "id": "962589380261249_122167077555153806",
+      "quando": "2027-01-01T14:00:00.000Z",
+      "inicio": "Esse mar tem um degrau de 2 km de fundura. Ele fic"
+    },
+    {
+      "id": "962589380261249_122167077507153806",
+      "quando": "2027-01-01T10:00:00.000Z",
+      "inicio": "Num 1º de janeiro, um padre achou um mundo novo no"
+    },
     {
       "id": "962589380261249_122166707247153806",
       "quando": "2026-12-31T22:30:00.000Z",
@@ -55,128 +115,68 @@
       "id": "962589380261249_122166706023153806",
       "quando": "2026-12-29T14:00:00.000Z",
       "inicio": "Essa lua de Saturno tem um lado claro e outro escu"
-    },
-    {
-      "id": "962589380261249_122166705975153806",
-      "quando": "2026-12-29T10:00:00.000Z",
-      "inicio": "Isso parece uma nebulosa, mas é um raio. Ele foi v"
-    },
-    {
-      "id": "962589380261249_122166705927153806",
-      "quando": "2026-12-28T22:30:00.000Z",
-      "inicio": "Essa bolha é de verdade e está no espaço. Quem sop"
-    },
-    {
-      "id": "962589380261249_122166705879153806",
-      "quando": "2026-12-28T18:30:00.000Z",
-      "inicio": "Pedaços desse asteroide já caíram na Terra. E tem "
-    },
-    {
-      "id": "962589380261249_122166705801153806",
-      "quando": "2026-12-28T14:00:00.000Z",
-      "inicio": "Isso em Marte não é uma cobra. É um redemoinho de "
-    },
-    {
-      "id": "962589380261249_122166705753153806",
-      "quando": "2026-12-28T10:00:00.000Z",
-      "inicio": "Essa mancha branca não é neve nem nuvem. É sal, no"
-    },
-    {
-      "id": "962589380261249_122166701451153806",
-      "quando": "2026-12-27T22:30:00.000Z",
-      "inicio": "Essas duas galáxias ganharam o apelido de Ratinhos"
-    },
-    {
-      "id": "962589380261249_122166701319153806",
-      "quando": "2026-12-27T18:30:00.000Z",
-      "inicio": "O Sol esticou esse braço de fogo. E, no mesmo dia,"
-    },
-    {
-      "id": "962589380261249_122166701211153806",
-      "quando": "2026-12-27T14:00:00.000Z",
-      "inicio": "Plutão tem uma faixa azul em volta dele. E o que p"
-    },
-    {
-      "id": "962589380261249_122166701097153806",
-      "quando": "2026-12-27T10:00:00.000Z",
-      "inicio": "Uma ilha sozinha no mar fez essa fila de redemoinh"
-    },
-    {
-      "id": "962589380261249_122166584169153806",
-      "quando": "2026-12-26T22:30:00.000Z",
-      "inicio": "Esse chão parece firme. Mas uma nave encostou nele"
-    },
-    {
-      "id": "962589380261249_122166584121153806",
-      "quando": "2026-12-26T18:30:00.000Z",
-      "inicio": "A Lua fica entre Júpiter e Marte neste domingo, 27"
-    },
-    {
-      "id": "962589380261249_122166584067153806",
-      "quando": "2026-12-26T14:00:00.000Z",
-      "inicio": "Tem um olho gigante no meio do deserto do Saara. E"
     }
   ],
   "ultimos_publicados": [
     {
-      "id": "962589380261249_122166704193153806",
-      "quando": "2026-12-26T11:01:58+0000",
-      "inicio": "O Hubble fotografou uma EXPLOSÃO (e não é o ponto "
+      "id": "962589380261249_122167066335153806",
+      "quando": "2026-12-29T11:02:22+0000",
+      "inicio": "Um BICHINHO do tamanho de um grão de areia pode ag"
     },
     {
-      "id": "962589380261249_122166704151153806",
-      "quando": "2026-12-26T11:01:23+0000",
-      "inicio": "O Hubble fotografou uma EXPLOSÃO (e não é o ponto "
+      "id": "962589380261249_122167066275153806",
+      "quando": "2026-12-29T11:01:37+0000",
+      "inicio": "Um BICHINHO do tamanho de um grão de areia pode ag"
     },
     {
-      "id": "962589380261249_122166584019153806",
-      "quando": "2026-12-26T10:00:08+0000",
-      "inicio": "Essa lua de Saturno parece uma esponja. E ela é me"
+      "id": "962589380261249_122166705975153806",
+      "quando": "2026-12-29T10:00:06+0000",
+      "inicio": "Isso parece uma nebulosa, mas é um raio. Ele foi v"
     },
     {
-      "id": "962589380261249_122166524361153806",
-      "quando": "2026-12-25T22:30:00+0000",
-      "inicio": "Os Três Reis Magos estão no céu nesta noite de Nat"
+      "id": "962589380261249_122166705927153806",
+      "quando": "2026-12-28T22:30:00+0000",
+      "inicio": "Essa bolha é de verdade e está no espaço. Quem sop"
     },
     {
-      "id": "962589380261249_122166638541153806",
-      "quando": "2026-12-25T21:02:29+0000",
-      "inicio": "Existe um FELIZ NATAL que nunca vai chegar (nem na"
+      "id": "962589380261249_122166997221153806",
+      "quando": "2026-12-28T21:02:19+0000",
+      "inicio": "Uma explosão derrubou uma FLORESTA inteira e não d"
     },
     {
-      "id": "962589380261249_122166638409153806",
-      "quando": "2026-12-25T21:01:35+0000",
-      "inicio": "Existe um FELIZ NATAL que nunca vai chegar (nem na"
+      "id": "962589380261249_122166996903153806",
+      "quando": "2026-12-28T21:01:30+0000",
+      "inicio": "Uma explosão derrubou uma FLORESTA inteira e não d"
     },
     {
-      "id": "962589380261249_122166524313153806",
-      "quando": "2026-12-25T18:30:00+0000",
-      "inicio": "Essa estrela pisca como luz de Natal. E em volta d"
+      "id": "962589380261249_122166705879153806",
+      "quando": "2026-12-28T18:30:01+0000",
+      "inicio": "Pedaços desse asteroide já caíram na Terra. E tem "
     },
     {
-      "id": "962589380261249_122166621153153806",
-      "quando": "2026-12-25T17:01:53+0000",
-      "inicio": "O maior telescópio do espaço foi um PRESENTE DE NA"
+      "id": "962589380261249_122166975585153806",
+      "quando": "2026-12-28T17:02:10+0000",
+      "inicio": "Uma luazinha de 8 km está fazendo ONDA nos anéis d"
     },
     {
-      "id": "962589380261249_122166621093153806",
-      "quando": "2026-12-25T17:01:19+0000",
-      "inicio": "O maior telescópio do espaço foi um PRESENTE DE NA"
+      "id": "962589380261249_122166975471153806",
+      "quando": "2026-12-28T17:01:13+0000",
+      "inicio": "Uma luazinha de 8 km está fazendo ONDA nos anéis d"
     },
     {
-      "id": "962589380261249_122166524265153806",
-      "quando": "2026-12-25T14:00:06+0000",
-      "inicio": "Plutão pintou a própria lua de vermelho. A mancha "
+      "id": "962589380261249_122166705801153806",
+      "quando": "2026-12-28T14:00:12+0000",
+      "inicio": "Isso em Marte não é uma cobra. É um redemoinho de "
     },
     {
-      "id": "962589380261249_122166589131153806",
-      "quando": "2026-12-25T11:02:14+0000",
-      "inicio": "Tem uma ÁRVORE DE NATAL no espaço (e as luzes são "
+      "id": "962589380261249_122166941079153806",
+      "quando": "2026-12-28T11:02:20+0000",
+      "inicio": "Um robô ficou no ESCURO em Marte, e o outro bateu "
     },
     {
-      "id": "962589380261249_122166589005153806",
-      "quando": "2026-12-25T11:01:22+0000",
-      "inicio": "Tem uma ÁRVORE DE NATAL no espaço (e as luzes são "
+      "id": "962589380261249_122166941001153806",
+      "quando": "2026-12-28T11:01:31+0000",
+      "inicio": "Um robô ficou no ESCURO em Marte, e o outro bateu "
     }
   ]
 }
