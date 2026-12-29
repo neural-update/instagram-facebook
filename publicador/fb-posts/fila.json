@@ -1437,5 +1437,14 @@
     "texto": "Você pode estar dentro de um buraco negro agora mesmo, junto com a sua casa e todas as estrelas do céu. Parece filme, mas é uma hipótese estudada há mais de 50 anos, e o telescópio James Webb achou uma pista. O vídeo completo está aqui: https://youtu.be/MSSDTliekJ8",
     "imagem": "publicador/fb-posts/img/longo-31dez-buraco-negro.jpg",
     "agente": "claude"
+  },
+  {
+    "slug": "03jan-longo-foguetes",
+    "quando": "2027-01-03T13:20:00Z",
+    "tipo": "foto",
+    "video": "Mo-KEHHdbgI",
+    "texto": "O foguete sai do chão apontando pra cima e logo depois deita no céu. Não é defeito: se ele subisse reto até o fim, cairia de volta. O vídeo completo está aqui: https://youtu.be/Mo-KEHHdbgI",
+    "imagem": "publicador/fb-posts/img/longo-03jan-foguetes.jpg",
+    "agente": "claude"
   }
 ]
