@@ -2487,5 +2487,18 @@
       "id": "122167077831153806"
     },
     "state": "AGENDADO"
+  },
+  "02jan-guia-do-ceu-2-e-3-jan": {
+    "quando": "2027-01-02T14:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122167077879153806",
+    "foto_id": "122167077879153806",
+    "readback": {
+      "created_time": "2026-12-29T12:57:24+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122167077879153806&set=p.122167077879153806&type=3",
+      "id": "122167077879153806"
+    },
+    "state": "AGENDADO"
   }
 }
