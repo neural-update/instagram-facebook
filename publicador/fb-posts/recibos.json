@@ -2435,5 +2435,18 @@
       "id": "122167077507153806"
     },
     "state": "AGENDADO"
+  },
+  "01jan-o-degrau-no-fundo-do-mar": {
+    "quando": "2027-01-01T14:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122167077555153806",
+    "foto_id": "122167077555153806",
+    "readback": {
+      "created_time": "2026-12-29T12:57:09+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122167077555153806&set=p.122167077555153806&type=3",
+      "id": "122167077555153806"
+    },
+    "state": "AGENDADO"
   }
 }
