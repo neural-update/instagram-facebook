@@ -12478,5 +12478,23 @@
     "slug": "story-produto-pergunta-telescopio-2027-01-08",
     "status": "agendado",
     "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2027-01-01T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/df8e5608-5471-4028-98e6-bdd7b95243fe.mp4",
+    "slug": "nt-a-terra-perdeu-uma-segunda-lua",
+    "status": "agendado",
+    "legenda": "A Terra PERDEU uma segunda lua (e quase ninguém viu ela ir embora) 🌙\n\nEra a 2026 QQ8, uma pedra menor que um carro. A gravidade da Terra segurou ela por perto de abril até 7 de dezembro de 2026. Só que segurou de leve, porque ela estava muito longe, e o Sol puxou de volta. Ela não chegou a dar uma volta inteira na gente: fez um arco e seguiu viagem. Quem achou foi o astrônomo húngaro Krisztián Sárneczky, em agosto.\n\n💬 Você sabia que a Terra pode ter uma mini-lua?\n\n👉 Segue o @neuralupdate.\n\n📚 Fonte: EarthSky.\n📷 Terra e Lua: NASA. Animações nossas, fora de escala.\n\n#lua #asteroide #astronomia #espaco #neuralupdate",
+    "comentario": "💬 Você sabia que a Terra pode ter uma mini-lua?",
+    "fb_comentario": "💬 Você sabia que a Terra pode ter uma mini-lua?"
+  },
+  {
+    "quando": "2027-01-01T11:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/59a04eac-2395-4ae4-9621-ffd382cec98b.png",
+    "legenda": "",
+    "slug": "story-news-2027-01-01",
+    "status": "agendado"
   }
 ]
