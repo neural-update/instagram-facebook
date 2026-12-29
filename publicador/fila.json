@@ -11709,8 +11709,11 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/antes-depois-lua-3d.jpg",
     "legenda": "",
     "slug": "story-produto-antes-depois-lua-3d-2026-12-28",
-    "status": "agendado",
-    "origem": "stories-produto (ferias-de-verao)"
+    "status": "publicado",
+    "origem": "stories-produto (ferias-de-verao)",
+    "id_instagram": "17925469503540900",
+    "publicado_em": "2026-12-29T00:00:37.827Z",
+    "id_facebook": "1894625881723685"
   },
   {
     "quando": "2026-12-29T10:00:00.000Z",
