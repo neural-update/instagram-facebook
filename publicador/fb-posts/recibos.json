@@ -2500,5 +2500,18 @@
       "id": "122167077879153806"
     },
     "state": "AGENDADO"
+  },
+  "02jan-o-que-ver-com-um-telescopio-pequeno": {
+    "quando": "2027-01-02T18:30:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122167078137153806",
+    "foto_id": "122167078137153806",
+    "readback": {
+      "created_time": "2026-12-29T12:57:29+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122167078137153806&set=p.122167078137153806&type=3",
+      "id": "122167078137153806"
+    },
+    "state": "AGENDADO"
   }
 }
