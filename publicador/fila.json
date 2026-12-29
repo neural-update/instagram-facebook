@@ -11984,5 +11984,23 @@
     "slug": "story-produto-pergunta-projetor-2027-01-07",
     "status": "agendado",
     "origem": "stories-produto (ferias-de-verao)"
+  },
+  {
+    "quando": "2026-12-29T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/9dea8d89-687a-4210-bcac-70b6d5f3f8f1.mp4",
+    "slug": "nt-o-bichinho-que-aguentaria-mil-anos-em-marte",
+    "status": "agendado",
+    "legenda": "Um BICHINHO do tamanho de um grão de areia pode aguentar mil anos em Marte 🔴\n\nÉ o tardígrado. Sem água, ele seca e quase desliga. Um estudo publicado em novembro de 2026 deixou milhares deles secos, por até 28 dias, com ar e chão parecidos com os de Marte. O ar sozinho não fez mal. O pior foi a radiação junto com o solo. Pela conta da equipe, protegidos da luz do Sol, eles poderiam passar de mil anos por lá.\n\nNenhum tardígrado foi levado a Marte: tudo foi feito em laboratório.\n\n💬 Você já conhecia esse bichinho?\n\n👉 Segue o @neuralupdate.\n\n📚 Fonte: Penn State, estudo de Corien Bakermans e colegas na Astrobiology (17/11/2026).\n🎬 Animações nossas.\n\n#tardigrado #marte #ciencia #espaco #neuralupdate",
+    "comentario": "💬 Você já conhecia o tardígrado?",
+    "fb_comentario": "💬 Você já conhecia o tardígrado?"
+  },
+  {
+    "quando": "2026-12-29T11:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/a816fc4f-f2a5-4838-b62a-68b9acf9bf41.png",
+    "legenda": "",
+    "slug": "story-news-2026-12-29",
+    "status": "agendado"
   }
 ]
