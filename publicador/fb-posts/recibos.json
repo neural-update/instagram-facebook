@@ -2565,5 +2565,18 @@
       "id": "122167078431153806"
     },
     "state": "AGENDADO"
+  },
+  "03jan-a-galaxia-que-esta-te-enganando": {
+    "quando": "2027-01-03T22:30:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122167078713153806",
+    "foto_id": "122167078713153806",
+    "readback": {
+      "created_time": "2026-12-29T12:57:50+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122167078713153806&set=p.122167078713153806&type=3",
+      "id": "122167078713153806"
+    },
+    "state": "AGENDADO"
   }
 }
