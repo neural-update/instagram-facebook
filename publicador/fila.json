@@ -12496,5 +12496,23 @@
     "legenda": "",
     "slug": "story-news-2027-01-01",
     "status": "agendado"
+  },
+  {
+    "quando": "2027-01-02T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/fb927d4f-ded3-47ad-b307-8713f6aa71e2.mp4",
+    "slug": "nt-um-planeta-sumiu-na-frente-dos-astronomos",
+    "status": "agendado",
+    "legenda": "Um PLANETA sumiu na frente dos astrônomos (e o culpado está escondido) 🪐\n\nO TOI-2535 b é um gigante parecido com Júpiter, a mil anos-luz daqui. Ele passava na frente da estrela dele e a luz caía um pouquinho. Essa queda foi enfraquecendo, até parar. O planeta continua lá: um vizinho que ninguém viu ainda puxa o gigante e muda o caminho dele. Deve voltar a passar na nossa frente daqui a uns 30 a 50 anos.\n\n💬 Você já tinha ouvido falar de um planeta que some?\n\n👉 Segue o @neuralupdate.\n\n📚 Fonte: UCLA, equipe de Samuel Yee.\n🎨 Ilustração em código: ninguém tem foto dele.\n\n#exoplaneta #planetas #astronomia #espaco #neuralupdate",
+    "comentario": "💬 Você já tinha ouvido falar de um planeta que some?",
+    "fb_comentario": "💬 Você já tinha ouvido falar de um planeta que some?"
+  },
+  {
+    "quando": "2027-01-02T11:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/51a101c5-484e-4ae8-b92f-84d8b6a3d433.png",
+    "legenda": "",
+    "slug": "story-news-2027-01-02",
+    "status": "agendado"
   }
 ]
