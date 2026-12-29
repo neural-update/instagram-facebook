@@ -12514,5 +12514,23 @@
     "legenda": "",
     "slug": "story-news-2027-01-02",
     "status": "agendado"
+  },
+  {
+    "quando": "2027-01-03T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/8c88aaf0-971e-4289-b1b3-d42718ce3571.mp4",
+    "slug": "nt-a-lua-pode-guardar-pedacos-de-estrelas",
+    "status": "agendado",
+    "legenda": "A LUA pode estar guardando pedaços de ESTRELAS que explodiram 🌕\n\nQuando uma estrela explode, a poeira dela viaja pelo espaço. Um pouco caiu na Terra, e um pouco caiu na Lua. Aqui, a chuva e o vento misturam tudo. Só que lá não chove e não venta, e as pedras que caem vão cobrindo a poeira, que fica guardada. Uma conta feita no computador mostra que o chão da Lua pode guardar cem milhões de anos dessa história.\n\n💬 Você sabia que podia ter estrela no chão da Lua?\n\n👉 Segue o @neuralupdate.\n\n📚 Fonte: Emily Costello, Universidade do Havaí, na revista Physical Review Letters.\n📷 Terra, Lua e amostra da Apollo 11: NASA. Animações nossas, fora de escala.\n\n#lua #supernova #astronomia #espaco #neuralupdate",
+    "comentario": "💬 Você sabia que podia ter estrela no chão da Lua?",
+    "fb_comentario": "💬 Você sabia que podia ter estrela no chão da Lua?"
+  },
+  {
+    "quando": "2027-01-03T11:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/cc8cfd0a-3ff0-4379-98e4-bb1dda9c6614.png",
+    "legenda": "",
+    "slug": "story-news-2027-01-03",
+    "status": "agendado"
   }
 ]
