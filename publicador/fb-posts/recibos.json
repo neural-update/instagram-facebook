@@ -2526,5 +2526,18 @@
       "id": "122167078191153806"
     },
     "state": "AGENDADO"
+  },
+  "03jan-as-bolinhas-no-meio-do-saara": {
+    "quando": "2027-01-03T10:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122167078245153806",
+    "foto_id": "122167078245153806",
+    "readback": {
+      "created_time": "2026-12-29T12:57:37+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122167078245153806&set=p.122167078245153806&type=3",
+      "id": "122167078245153806"
+    },
+    "state": "AGENDADO"
   }
 }
