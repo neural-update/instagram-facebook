@@ -1,29 +1,25 @@
 {
- "gerado_em": "2026-12-29T17:08:18.152Z",
+ "gerado_em": "2026-12-30T16:56:25.150Z",
  "conta": {
   "username": "neuralupdate",
   "seguidores": 1394,
-  "publicacoes": 1441
+  "publicacoes": 1447
  },
- "total_listado": 1335,
- "com_tempo_assistido": 656,
+ "total_listado": 1341,
+ "com_tempo_assistido": 658,
  "sem_insights": 0,
  "conta_insights": {
   "series": {
    "seguidores_por_dia": [
     {
-     "de": "2026-11-30",
-     "ate": "2026-12-28",
+     "de": "2026-12-01",
+     "ate": "2026-12-29",
      "data": [
       {
        "id": "17841478894893058/insights/follower_count/day",
        "name": "follower_count",
        "period": "day",
        "values": [
-        {
-         "value": 1,
-         "end_time": "2026-12-01T08:00:00+0000"
-        },
         {
          "value": 2,
          "end_time": "2026-12-02T08:00:00+0000"
@@ -131,6 +127,10 @@
         {
          "value": 12,
          "end_time": "2026-12-28T08:00:00+0000"
+        },
+        {
+         "value": 0,
+         "end_time": "2026-12-29T08:00:00+0000"
         }
        ],
        "title": "Número de seguidores",
@@ -358,7 +358,7 @@
     },
     {
      "de": "2026-12-08",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "data": [
       {
        "id": "17841478894893058/insights/follows_and_unfollows/day",
@@ -672,7 +672,7 @@
     },
     {
      "de": "2026-12-08",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "data": [
       {
        "id": "17841478894893058/insights/reach/day",
@@ -681,7 +681,7 @@
        "title": "Contas alcançadas",
        "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
        "total_value": {
-        "value": 28762
+        "value": 29192
        }
       },
       {
@@ -691,7 +691,7 @@
        "title": "Visualizações",
        "description": "O número de vezes que seu conteúdo foi reproduzido ou exibido. O conteúdo inclui reels, posts e stories.",
        "total_value": {
-        "value": 46390
+        "value": 47327
        }
       },
       {
@@ -701,7 +701,7 @@
        "title": "Contas com engajamento",
        "description": "O número de contas que interagiram com seu conteúdo, inclusive em anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. As interações podem ser ações como curtir, salvar, comentar, compartilhar ou responder. Essas métricas são estimadas e estão em desenvolvimento.",
        "total_value": {
-        "value": 977
+        "value": 988
        }
       },
       {
@@ -711,7 +711,7 @@
        "title": "Interações com o conteúdo",
        "description": "O número total de interações com posts, stories, reels, vídeos e vídeos ao vivo, incluindo todas as interações em conteúdo turbinado.",
        "total_value": {
-        "value": 1424
+        "value": 1449
        }
       }
      ]
@@ -775,15 +775,15 @@
           "results": [
            {
             "dimension_values": [
-             "NON_FOLLOWER"
-            ],
-            "value": 24395
-           },
-           {
-            "dimension_values": [
              "FOLLOWER"
             ],
             "value": 404
+           },
+           {
+            "dimension_values": [
+             "NON_FOLLOWER"
+            ],
+            "value": 24395
            }
           ]
          }
@@ -849,15 +849,15 @@
           "results": [
            {
             "dimension_values": [
-             "NON_FOLLOWER"
-            ],
-            "value": 20920
-           },
-           {
-            "dimension_values": [
              "FOLLOWER"
             ],
             "value": 654
+           },
+           {
+            "dimension_values": [
+             "NON_FOLLOWER"
+            ],
+            "value": 20920
            }
           ]
          }
@@ -923,15 +923,15 @@
           "results": [
            {
             "dimension_values": [
-             "FOLLOWER"
-            ],
-            "value": 329
-           },
-           {
-            "dimension_values": [
              "NON_FOLLOWER"
             ],
             "value": 11121
+           },
+           {
+            "dimension_values": [
+             "FOLLOWER"
+            ],
+            "value": 329
            }
           ]
          }
@@ -942,7 +942,7 @@
     },
     {
      "de": "2026-12-08",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "data": [
       {
        "id": "17841478894893058/insights/reach/day",
@@ -951,7 +951,7 @@
        "title": "Contas alcançadas",
        "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
        "total_value": {
-        "value": 28762,
+        "value": 29192,
         "breakdowns": [
          {
           "dimension_keys": [
@@ -960,15 +960,15 @@
           "results": [
            {
             "dimension_values": [
-             "NON_FOLLOWER"
+             "FOLLOWER"
             ],
-            "value": 28460
+            "value": 372
            },
            {
             "dimension_values": [
-             "FOLLOWER"
+             "NON_FOLLOWER"
             ],
-            "value": 356
+            "value": 28916
            }
           ]
          }
@@ -1013,19 +1013,19 @@
             "dimension_values": [
              "25-34"
             ],
-            "value": 311
+            "value": 316
            },
            {
             "dimension_values": [
              "35-44"
             ],
-            "value": 407
+            "value": 413
            },
            {
             "dimension_values": [
              "45-54"
             ],
-            "value": 314
+            "value": 315
            },
            {
             "dimension_values": [
@@ -1066,19 +1066,19 @@
             "dimension_values": [
              "F"
             ],
-            "value": 130
+            "value": 134
            },
            {
             "dimension_values": [
              "M"
             ],
-            "value": 1084
+            "value": 1088
            },
            {
             "dimension_values": [
              "U"
             ],
-            "value": 167
+            "value": 171
            }
           ]
          }
@@ -1161,7 +1161,7 @@
             "dimension_values": [
              "BR"
             ],
-            "value": 1338
+            "value": 1350
            },
            {
             "dimension_values": [
@@ -1251,12 +1251,6 @@
              "Rio de Janeiro, Rio de Janeiro (state)"
             ],
             "value": 52
-           },
-           {
-            "dimension_values": [
-             "São José dos Campos, São Paulo (state)"
-            ],
-            "value": 5
            },
            {
             "dimension_values": [
@@ -1400,19 +1394,19 @@
             "dimension_values": [
              "Goiânia, Goiás"
             ],
-            "value": 11
+            "value": 12
            },
            {
             "dimension_values": [
              "Fortaleza, Ceará"
             ],
-            "value": 35
+            "value": 36
            },
            {
             "dimension_values": [
              "Manaus, Amazonas"
             ],
-            "value": 15
+            "value": 16
            },
            {
             "dimension_values": [
@@ -1449,6 +1443,12 @@
              "Cuiabá, Mato Grosso"
             ],
             "value": 5
+           },
+           {
+            "dimension_values": [
+             "Caucaia, Ceará"
+            ],
+            "value": 6
            },
            {
             "dimension_values": [
@@ -2712,13 +2712,67 @@
   "erros": [
    {
     "pedido": "seguidores_por_dia",
-    "janela": "2026-12-29",
-    "erro": "(#100) since param is not valid. Metrics data is available for the last 2 years"
+    "janela": "2026-12-30",
+    "erro": "(#100) The parameter since cannot be a timestamp greater than the value provided in the parameter until."
    }
   ]
  },
  "comentarios": {
   "porMidia": {
+   "18346096855259445": [
+    {
+     "texto": "Você já viu o Rio Amazonas de perto? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-30T14:00:57+0000",
+     "respostas": []
+    }
+   ],
+   "18016693461001492": [
+    {
+     "texto": "💬 Buraco negro ou estrela gigante: em qual você aposta?",
+     "curtidas": 0,
+     "quando": "2026-12-30T11:01:47+0000",
+     "respostas": []
+    }
+   ],
+   "18656892835008111": [
+    {
+     "texto": "Vamos esperar pra ver o que acontece",
+     "curtidas": 0,
+     "quando": "2026-12-30T11:15:24+0000",
+     "respostas": []
+    },
+    {
+     "texto": "Anel ou batida: o que você acha que acontece com Fobos? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-30T10:01:24+0000",
+     "respostas": []
+    }
+   ],
+   "17930895822450224": [
+    {
+     "texto": "Olho ou outra coisa: o que você enxerga aí? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-29T22:30:48+0000",
+     "respostas": []
+    }
+   ],
+   "18663567577002482": [
+    {
+     "texto": "🌌 O projetor de galáxia está aqui: https://neural-update.com.br/links?o=ig-projetor #publi (link de afiliado: posso ganhar comissão, sem custo extra pra você)",
+     "curtidas": 0,
+     "quando": "2026-12-29T21:03:06+0000",
+     "respostas": []
+    }
+   ],
+   "18661054000018455": [
+    {
+     "texto": "Você sabia que Marte ainda se mexe assim? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-29T18:31:03+0000",
+     "respostas": []
+    }
+   ],
    "18101173379158443": [
     {
      "texto": "Qual lado você escolheria pra pousar, o claro ou o escuro? 👇",
@@ -2728,6 +2782,12 @@
     }
    ],
    "18079703333758569": [
+    {
+     "texto": "Parece fofinho; será um bom animal de estimação?",
+     "curtidas": 0,
+     "quando": "2026-12-30T11:08:08+0000",
+     "respostas": []
+    },
     {
      "texto": "💬 Você já conhecia o tardígrado?",
      "curtidas": 0,
@@ -7070,7 +7130,13 @@
      "texto": "Kkkkkkkkkkkkkkkkk mano seis não tão pegando nem Marte direito imagina outra galáxia 😂😂",
      "curtidas": 0,
      "quando": "2026-09-08T08:40:33+0000",
-     "respostas": []
+     "respostas": [
+      {
+       "texto": "Kkk verdade, Dell! 😂 Em Marte só robô pisou até agora. Outra galáxia, só de telescópio mesmo.",
+       "quando": "2026-12-29T19:30:50+0000",
+       "curtidas": 0
+      }
+     ]
     },
     {
      "texto": "📚 Curtiu? Isso aqui vira livro: o primeiro mês do Kindle Unlimited é grátis. Depois vira assinatura paga — se não quiser continuar, é só cancelar antes de o mês acabar e você não paga nada. Link na bio.",
@@ -8067,6 +8133,126 @@
  "nota": "ig_reels_avg_watch_time vem em milissegundos. Dividir pela duração do Reel dá a retenção média.",
  "itens": [
   {
+   "id": "18346096855259445",
+   "quando": "2026-12-30T14:00:52+0000",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/Dhk0WgpnCLu/",
+   "titulo": "Visto do espaço, o Rio Amazonas parece doce de leite. E essa cor vem lá dos Andes.",
+   "legenda": "Visto do espaço, o Rio Amazonas parece doce de leite. E essa cor vem lá dos Andes.\n\nA chuva arranca terra das montanhas do Peru e da Bolívia. Os rios carregam esse barro até o Amazonas, que corta o Norte do Brasil com ele. Quase toda a lama que chega ao mar nasceu lá em cima.\n\nÉ muito barro mesmo. Todo dia, o rio joga no Oceano Atlântico cerca de 1,3 milhão de toneladas de terra, areia e argila.\n\nE é essa lama que alimenta a floresta da beira do rio. Na cheia, a água barrenta entra pelos lagos e pela mata e deixa nutrientes. Por isso, essas águas têm tanto peixe. Você já viu o Amazonas de perto? 🌿\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA (fotos feitas da Estação Espacial Internacional em 2020 e 2023)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+   "curtidas_campo": 0,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
+   "views": 26,
+   "reach": 9,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "reposts": 0
+  },
+  {
+   "id": "18016693461001492",
+   "quando": "2026-12-30T11:01:43+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/Dhkfu3jB056/",
+   "titulo": "Ninguém sabe direito o que são estes PONTINHOS VERMELHOS 🔴",
+   "legenda": "Ninguém sabe direito o que são estes PONTINHOS VERMELHOS 🔴\n\nQuem achou foi o telescópio James Webb. Eles são do comecinho do universo. Uma ideia é que sejam buracos negros escondidos numa nuvem de gás. Em dezembro de 2026 apareceu outra: um monte de estrelas nascendo juntas, com uma gigante no meio. Os cientistas ainda não fecharam a questão.\n\n💬 Buraco negro ou estrela gigante: em qual você aposta?\n\n👉 Segue o @neuralupdate.\n\n📚 Fontes: NASA (junho de 2026) e ScienceDaily (21/12/2026).\n📷 Imagens: NASA, ESA, CSA, Vasily Kokorev (UT Austin), Alyssa Pagan (STScI); NASA, ESA, CSA, STScI, Dale Kocevski (Colby College). Modelo do telescópio e Terra: NASA. Animações nossas.\n\n#jameswebb #buraconegro #universo #astronomia #neuralupdate",
+   "curtidas_campo": 5,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 295,
+   "reach": 252,
+   "likes": 5,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 6,
+   "ig_reels_avg_watch_time": 8351,
+   "ig_reels_video_view_total_time": 2179866,
+   "reels_skip_rate": 67.6,
+   "reposts": 0
+  },
+  {
+   "id": "18656892835008111",
+   "quando": "2026-12-30T10:01:20+0000",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/DhkY7TPD9FV/",
+   "titulo": "Essa lua de Marte está caindo bem devagar. E, um dia, pode virar um anel em volta do planeta.",
+   "legenda": "Essa lua de Marte está caindo bem devagar. E, um dia, pode virar um anel em volta do planeta.\n\nEla se chama Fobos e tem uns 22 km de largura. Passa a só 6 mil km do chão de Marte e dá três voltas no planeta por dia. A nossa Lua fica a 384 mil km. A cada 100 anos, Fobos desce uns 2 metros.\n\nVista do chão de Marte, ela passa na frente do Sol. O robô Perseverance fotografou isso em 30 de setembro de 2024, e apareceu uma sombra toda torta. É que Fobos não é redonda, parece uma batata.\n\nA gravidade de Marte também estica essa lua. Os riscos no chão dela podem ser o começo das rachaduras. Daqui a uns 50 milhões de anos, ela deve se partir ou bater no planeta. Anel ou batida, o que você acha que acontece? 🥔\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 1 e 4: NASA/JPL-Caltech/University of Arizona (sonda MRO). 2 e 3: NASA/JPL-Caltech/ASU/MSSS (Perseverance, 8 de fevereiro e 30 de setembro de 2024)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+   "curtidas_campo": 2,
+   "comentarios_campo": 2,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
+   "views": 44,
+   "reach": 22,
+   "likes": 2,
+   "comments": 2,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 4,
+   "reposts": 0
+  },
+  {
+   "id": "17930895822450224",
+   "quando": "2026-12-29T22:30:44+0000",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/DhjJ58EAKdr/",
+   "titulo": "Esse olho no espaço é uma estrela que morreu. E o Sol deve acabar de um jeito parecido.",
+   "legenda": "Esse olho no espaço é uma estrela que morreu. E o Sol deve acabar de um jeito parecido.\n\nÉ a Nebulosa da Hélice, a uns 650 anos-luz daqui. A estrela gastou o combustível e soprou o próprio gás pra fora. O que sobrou dela é aquele pontinho no meio do olho, pequeno e muito quente.\n\nEm volta da estrela morta ainda tem poeira. Os cientistas acham que são cometas batendo uns nos outros. Eles podem ter sobrado do tempo em que a estrela era viva e tinha até planetas.\n\nCom o Sol, isso só acontece daqui a uns 5 bilhões de anos. Então dá pra dormir tranquilo. De onde a gente vê, a Hélice tem quase metade do tamanho da Lua no céu, só que o brilho é fraco demais pro olho. O que você enxerga aí? 👁️\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 1: NASA, ESA, NOAO, Hubble Helix Nebula Team, M. Meixner (STScI) e T. A. Rector (NRAO). 2 e 4: NASA/JPL-Caltech. 3: NASA/JPL-Caltech/University of Arizona\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+   "curtidas_campo": 1,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
+   "views": 28,
+   "reach": 15,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "reposts": 0
+  },
+  {
+   "id": "18663567577002482",
+   "quando": "2026-12-29T21:02:52+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/Dhi_vydwIQF/",
+   "titulo": "A NOITE não devia ser escura (a resposta é a idade do universo) 🌌",
+   "legenda": "A NOITE não devia ser escura (a resposta é a idade do universo) 🌌\n\nCada estrela é um sol, e tem estrela pra todo lado. Se o universo não tivesse começo, o céu inteiro ia brilhar. Só que ele tem cerca de 13,8 bilhões de anos, e a luz das estrelas mais distantes ainda não chegou aqui. O universo também está crescendo, e isso ajuda a escurecer o céu.\n\n🌌 Comenta PROJETOR que eu te mando o link do projetor de galáxia.\n#publi Link de afiliado: posso ganhar uma comissão se você comprar pelo link, sem custo extra pra você.\n\n👉 Segue o @neuralupdate.\n\n📚 Fontes: Scientific American e ESA.\n📷 Estrelas: NASA, ESA e a equipe Hubble SM4 ERO. Campo ultraprofundo: NASA, ESA e STScI. Terra: NASA. Animações nossas.\n\n#universo #estrelas #astronomia #ciencia #neuralupdate",
+   "curtidas_campo": 2,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 123,
+   "reach": 107,
+   "likes": 2,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 6578,
+   "ig_reels_video_view_total_time": 717004,
+   "reels_skip_rate": 63.1,
+   "reposts": 0
+  },
+  {
+   "id": "18661054000018455",
+   "quando": "2026-12-29T18:30:59+0000",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/DhiudcSJMud/",
+   "titulo": "Essa nuvem de poeira é uma avalanche em Marte. A sonda passou bem na hora e fez a foto.",
+   "legenda": "Essa nuvem de poeira é uma avalanche em Marte. A sonda passou bem na hora e fez a foto.\n\nFoi em 29 de maio de 2019, no polo norte do planeta. O gelo e a terra despencaram de um paredão de 500 metros, mais alto que o Pão de Açúcar. E em 2008 a mesma sonda já tinha pegado outras caindo.\n\nO paredão é feito de camadas de gelo com poeira. Cada camada guarda como era o clima de Marte numa época. Na primavera, o Sol esquenta o gelo, uma parte vira vapor, e os blocos se soltam.\n\nEm outro canto de Marte, quem começou a avalanche foi uma pedra do espaço. Ela abriu uma cratera de só 5 metros, e a poeira desceu a ladeira por 1 km, deixando um risco escuro. Você sabia que Marte ainda se mexe assim? 🔴\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/JPL-Caltech/University of Arizona (sonda MRO. 1: 29 de maio de 2019; 2: 19 de fevereiro de 2008)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+   "curtidas_campo": 1,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
+   "views": 48,
+   "reach": 24,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "reposts": 0
+  },
+  {
    "id": "18101173379158443",
    "quando": "2026-12-29T14:00:51+0000",
    "tipo": "FEED",
@@ -8076,13 +8262,13 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 10,
-   "reach": 5,
+   "views": 32,
+   "reach": 18,
    "likes": 0,
    "comments": 1,
-   "shares": 0,
+   "shares": 1,
    "saved": 0,
-   "total_interactions": 1,
+   "total_interactions": 2,
    "reposts": 0
   },
   {
@@ -8092,20 +8278,20 @@
    "link": "https://www.instagram.com/reel/Dhh67_vBXQp/",
    "titulo": "Um BICHINHO do tamanho de um grão de areia pode aguentar mil anos em Marte 🔴",
    "legenda": "Um BICHINHO do tamanho de um grão de areia pode aguentar mil anos em Marte 🔴\n\nÉ o tardígrado. Sem água, ele seca e quase desliga. Um estudo publicado em novembro de 2026 deixou milhares deles secos, por até 28 dias, com ar e chão parecidos com os de Marte. O ar sozinho não fez mal. O pior foi a radiação junto com o solo. Pela conta da equipe, protegidos da luz do Sol, eles poderiam passar de mil anos por lá.\n\nNenhum tardígrado foi levado a Marte: tudo foi feito em laboratório.\n\n💬 Você já conhecia esse bichinho?\n\n👉 Segue o @neuralupdate.\n\n📚 Fonte: Penn State, estudo de Corien Bakermans e colegas na Astrobiology (17/11/2026).\n🎬 Animações nossas.\n\n#tardigrado #marte #ciencia #espaco #neuralupdate",
-   "curtidas_campo": 28,
-   "comentarios_campo": 1,
+   "curtidas_campo": 29,
+   "comentarios_campo": 2,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1466,
-   "reach": 1242,
-   "likes": 28,
-   "comments": 1,
+   "views": 1513,
+   "reach": 1292,
+   "likes": 29,
+   "comments": 2,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 29,
-   "ig_reels_avg_watch_time": 18535,
-   "ig_reels_video_view_total_time": 23076302,
-   "reels_skip_rate": 30.9,
-   "reposts": 0
+   "total_interactions": 32,
+   "ig_reels_avg_watch_time": 18250,
+   "ig_reels_video_view_total_time": 23542600,
+   "reels_skip_rate": 32.1,
+   "reposts": 1
   },
   {
    "id": "18130861936934399",
@@ -8117,8 +8303,8 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 41,
-   "reach": 23,
+   "views": 65,
+   "reach": 37,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -8136,8 +8322,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 30,
-   "reach": 15,
+   "views": 37,
+   "reach": 19,
    "likes": 0,
    "comments": 1,
    "shares": 1,
@@ -8155,16 +8341,16 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 107,
-   "reach": 85,
+   "views": 119,
+   "reach": 97,
    "likes": 0,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 11608,
-   "ig_reels_video_view_total_time": 1021547,
-   "reels_skip_rate": 54,
+   "ig_reels_avg_watch_time": 11576,
+   "ig_reels_video_view_total_time": 1134479,
+   "reels_skip_rate": 57.7,
    "reposts": 0
   },
   {
@@ -8177,8 +8363,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 44,
-   "reach": 26,
+   "views": 51,
+   "reach": 29,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -8196,16 +8382,16 @@
    "curtidas_campo": 63,
    "comentarios_campo": 5,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1716,
-   "reach": 1474,
+   "views": 1731,
+   "reach": 1489,
    "likes": 63,
    "comments": 5,
    "shares": 0,
    "saved": 6,
    "total_interactions": 75,
-   "ig_reels_avg_watch_time": 18494,
-   "ig_reels_video_view_total_time": 27463953,
-   "reels_skip_rate": 31.4,
+   "ig_reels_avg_watch_time": 18542,
+   "ig_reels_video_view_total_time": 27850311,
+   "reels_skip_rate": 31.6,
    "reposts": 1
   },
   {
@@ -8218,8 +8404,8 @@
    "curtidas_campo": 3,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 81,
-   "reach": 38,
+   "views": 126,
+   "reach": 67,
    "likes": 3,
    "comments": 1,
    "shares": 0,
@@ -8237,15 +8423,15 @@
    "curtidas_campo": 34,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1701,
-   "reach": 1216,
+   "views": 1706,
+   "reach": 1218,
    "likes": 34,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 36,
-   "ig_reels_avg_watch_time": 15343,
-   "ig_reels_video_view_total_time": 19716722,
+   "ig_reels_avg_watch_time": 15346,
+   "ig_reels_video_view_total_time": 19766018,
    "reels_skip_rate": 53.6,
    "reposts": 1
   },
@@ -8259,8 +8445,8 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 63,
-   "reach": 32,
+   "views": 75,
+   "reach": 39,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -8294,19 +8480,19 @@
    "link": "https://www.instagram.com/reel/Dhd2AGZiGEl/",
    "titulo": "A LUA vai ficar entre MARTE e JÚPITER na madrugada de segunda, 28/12 🌙",
    "legenda": "A LUA vai ficar entre MARTE e JÚPITER na madrugada de segunda, 28/12 🌙\n\nÉ da meia-noite às 2h. Olhe para o lado onde o Sol nasce, um pouco para a esquerda. O ponto mais brilhante perto da Lua é Júpiter. O ponto laranja, mais baixo, é Marte. Dá para ver sem telescópio, se o céu estiver aberto.\n\nEles parecem vizinhos, mas Júpiter está quase cinco vezes mais longe que Marte.\n\n📤 Manda pra quem vai olhar o céu com você.\n👉 Segue o @neuralupdate.\n\n📷 Texturas da Lua, de Marte e de Júpiter: NASA. Animação nossa, com tamanhos e distâncias fora de escala. Posições calculadas para São Paulo, Recife, Manaus e Porto Alegre.\n\n#lua #jupiter #marte #astronomia #neuralupdate",
-   "curtidas_campo": 120,
+   "curtidas_campo": 122,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 4882,
-   "reach": 3907,
-   "likes": 120,
+   "views": 4959,
+   "reach": 3948,
+   "likes": 122,
    "comments": 1,
    "shares": 17,
    "saved": 16,
-   "total_interactions": 160,
-   "ig_reels_avg_watch_time": 13052,
-   "ig_reels_video_view_total_time": 53475853,
-   "reels_skip_rate": 53.9,
+   "total_interactions": 162,
+   "ig_reels_avg_watch_time": 13020,
+   "ig_reels_video_view_total_time": 54232230,
+   "reels_skip_rate": 54,
    "reposts": 6
   },
   {
@@ -8319,8 +8505,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 32,
-   "reach": 17,
+   "views": 38,
+   "reach": 21,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -8360,8 +8546,8 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 62,
-   "reach": 29,
+   "views": 63,
+   "reach": 30,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -8379,16 +8565,16 @@
    "curtidas_campo": 81,
    "comentarios_campo": 3,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 3676,
-   "reach": 2908,
+   "views": 3707,
+   "reach": 2925,
    "likes": 81,
    "comments": 3,
    "shares": 1,
    "saved": 0,
    "total_interactions": 88,
-   "ig_reels_avg_watch_time": 14779,
-   "ig_reels_video_view_total_time": 44751237,
-   "reels_skip_rate": 47.9,
+   "ig_reels_avg_watch_time": 14811,
+   "ig_reels_video_view_total_time": 45146283,
+   "reels_skip_rate": 47.8,
    "reposts": 3
   },
   {
@@ -8401,8 +8587,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 48,
-   "reach": 22,
+   "views": 54,
+   "reach": 25,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -8420,8 +8606,8 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 39,
-   "reach": 20,
+   "views": 40,
+   "reach": 21,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -8480,16 +8666,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 198,
-   "reach": 176,
+   "views": 200,
+   "reach": 177,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 9063,
-   "ig_reels_video_view_total_time": 1622320,
-   "reels_skip_rate": 62.9,
+   "ig_reels_avg_watch_time": 9020,
+   "ig_reels_video_view_total_time": 1623699,
+   "reels_skip_rate": 63.1,
    "reposts": 0
   },
   {
@@ -8502,8 +8688,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 43,
-   "reach": 24,
+   "views": 44,
+   "reach": 25,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -8622,16 +8808,16 @@
    "curtidas_campo": 7,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 400,
-   "reach": 335,
+   "views": 401,
+   "reach": 336,
    "likes": 7,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 8,
-   "ig_reels_avg_watch_time": 12276,
-   "ig_reels_video_view_total_time": 4198541,
-   "reels_skip_rate": 64.3,
+   "ig_reels_avg_watch_time": 12247,
+   "ig_reels_video_view_total_time": 4200839,
+   "reels_skip_rate": 64.4,
    "reposts": 0
   },
   {
@@ -8644,8 +8830,8 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 46,
-   "reach": 26,
+   "views": 55,
+   "reach": 28,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -8685,8 +8871,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 60,
-   "reach": 33,
+   "views": 63,
+   "reach": 34,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -8827,8 +9013,8 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 61,
-   "reach": 32,
+   "views": 62,
+   "reach": 33,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -8846,8 +9032,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 50,
-   "reach": 28,
+   "views": 51,
+   "reach": 29,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -8947,16 +9133,16 @@
    "curtidas_campo": 8,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 239,
-   "reach": 213,
+   "views": 240,
+   "reach": 214,
    "likes": 8,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 7202,
-   "ig_reels_video_view_total_time": 1584498,
-   "reels_skip_rate": 65.3,
+   "ig_reels_avg_watch_time": 7180,
+   "ig_reels_video_view_total_time": 1586834,
+   "reels_skip_rate": 65,
    "reposts": 0
   },
   {
@@ -8988,8 +9174,8 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 46,
-   "reach": 24,
+   "views": 47,
+   "reach": 25,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -9007,15 +9193,15 @@
    "curtidas_campo": 92,
    "comentarios_campo": 3,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 3032,
+   "views": 3033,
    "reach": 2542,
    "likes": 92,
    "comments": 3,
    "shares": 27,
    "saved": 5,
    "total_interactions": 133,
-   "ig_reels_avg_watch_time": 7488,
-   "ig_reels_video_view_total_time": 19935333,
+   "ig_reels_avg_watch_time": 7486,
+   "ig_reels_video_view_total_time": 19936307,
    "reels_skip_rate": 58.5,
    "reposts": 6
   },
@@ -9190,16 +9376,16 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 54,
-   "reach": 40,
+   "views": 55,
+   "reach": 41,
    "likes": 0,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 8167,
-   "ig_reels_video_view_total_time": 343043,
-   "reels_skip_rate": 68.3,
+   "ig_reels_avg_watch_time": 8037,
+   "ig_reels_video_view_total_time": 345602,
+   "reels_skip_rate": 69,
    "reposts": 0
   },
   {
@@ -9332,16 +9518,16 @@
    "curtidas_campo": 24,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1343,
-   "reach": 1078,
+   "views": 1345,
+   "reach": 1079,
    "likes": 24,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 26,
-   "ig_reels_avg_watch_time": 15788,
-   "ig_reels_video_view_total_time": 17051301,
-   "reels_skip_rate": 39.4,
+   "ig_reels_avg_watch_time": 15780,
+   "ig_reels_video_view_total_time": 17059116,
+   "reels_skip_rate": 39.3,
    "reposts": 1
   },
   {
@@ -9496,7 +9682,7 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 56,
+   "views": 57,
    "reach": 30,
    "likes": 0,
    "comments": 1,
@@ -9556,8 +9742,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 41,
-   "reach": 19,
+   "views": 42,
+   "reach": 20,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -10184,15 +10370,15 @@
    "curtidas_campo": 20,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 974,
-   "reach": 829,
+   "views": 975,
+   "reach": 830,
    "likes": 20,
    "comments": 1,
    "shares": 0,
    "saved": 2,
    "total_interactions": 23,
-   "ig_reels_avg_watch_time": 14882,
-   "ig_reels_video_view_total_time": 12903318,
+   "ig_reels_avg_watch_time": 14866,
+   "ig_reels_video_view_total_time": 12904095,
    "reels_skip_rate": 43.2,
    "reposts": 0
   },
@@ -11088,8 +11274,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 32,
-   "reach": 16,
+   "views": 33,
+   "reach": 17,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -11148,16 +11334,16 @@
    "curtidas_campo": 7,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 280,
+   "views": 281,
    "reach": 235,
    "likes": 7,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 11444,
-   "ig_reels_video_view_total_time": 2861043,
-   "reels_skip_rate": 55.6,
+   "ig_reels_avg_watch_time": 11407,
+   "ig_reels_video_view_total_time": 2863284,
+   "reels_skip_rate": 55.8,
    "reposts": 1
   },
   {
@@ -12477,16 +12663,16 @@
    "curtidas_campo": 8,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 273,
-   "reach": 228,
+   "views": 274,
+   "reach": 229,
    "likes": 8,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 11618,
-   "ig_reels_video_view_total_time": 2800036,
-   "reels_skip_rate": 50.8,
+   "ig_reels_avg_watch_time": 11575,
+   "ig_reels_video_view_total_time": 2801383,
+   "reels_skip_rate": 51,
    "reposts": 0
   },
   {
@@ -13156,16 +13342,16 @@
    "curtidas_campo": 4,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 173,
+   "views": 174,
    "reach": 142,
    "likes": 4,
    "comments": 1,
    "shares": 0,
    "saved": 1,
    "total_interactions": 6,
-   "ig_reels_avg_watch_time": 9845,
-   "ig_reels_video_view_total_time": 1526005,
-   "reels_skip_rate": 53.5,
+   "ig_reels_avg_watch_time": 9788,
+   "ig_reels_video_view_total_time": 1527008,
+   "reels_skip_rate": 53.8,
    "reposts": 0
   },
   {
@@ -15620,15 +15806,15 @@
    "curtidas_campo": 35,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 898,
-   "reach": 767,
+   "views": 900,
+   "reach": 768,
    "likes": 35,
    "comments": 1,
    "shares": 21,
    "saved": 3,
    "total_interactions": 61,
-   "ig_reels_avg_watch_time": 15212,
-   "ig_reels_video_view_total_time": 11683583,
+   "ig_reels_avg_watch_time": 15251,
+   "ig_reels_video_view_total_time": 11728657,
    "reels_skip_rate": 38,
    "reposts": 1
   },
@@ -16434,15 +16620,15 @@
    "curtidas_campo": 66,
    "comentarios_campo": 3,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 4316,
-   "reach": 3416,
+   "views": 4318,
+   "reach": 3417,
    "likes": 66,
    "comments": 3,
    "shares": 2,
    "saved": 5,
    "total_interactions": 80,
-   "ig_reels_avg_watch_time": 18821,
-   "ig_reels_video_view_total_time": 66795970,
+   "ig_reels_avg_watch_time": 18817,
+   "ig_reels_video_view_total_time": 66802729,
    "reels_skip_rate": 29.2,
    "reposts": 4
   },
@@ -18091,17 +18277,17 @@
    "titulo": "Um estudo publicado em 18 de agosto de 2026 na Nature Astronomy indica que algumas das galáxias mais massivas do universo jovem abrigavam mu",
    "legenda": "Um estudo publicado em 18 de agosto de 2026 na Nature Astronomy indica que algumas das galáxias mais massivas do universo jovem abrigavam muito mais estrelas de baixa massa do que os modelos supunham. Como essas estrelas são fracas, grande parte da massa ficava escondida: a análise sugere que as precursoras de certas galáxias primordiais podem ter sido cerca de quatro vezes mais massivas do que as estimativas anteriores. Isso amplia o desafio de explicar como galáxias enormes se formaram tão cedo.\n\n#galaxias #astronomia #neuralupdate",
    "curtidas_campo": 35,
-   "comentarios_campo": 2,
+   "comentarios_campo": 3,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1078,
+   "views": 1079,
    "reach": 876,
    "likes": 35,
-   "comments": 2,
+   "comments": 3,
    "shares": 0,
    "saved": 2,
-   "total_interactions": 41,
-   "ig_reels_avg_watch_time": 18705,
-   "ig_reels_video_view_total_time": 17395669,
+   "total_interactions": 42,
+   "ig_reels_avg_watch_time": 18700,
+   "ig_reels_video_view_total_time": 17410514,
    "reels_skip_rate": 35,
    "reposts": 2
   },
