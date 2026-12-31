@@ -12063,8 +12063,9 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-longo/longo-31dez-hoje-16h.jpg",
     "legenda": "",
     "slug": "story-longo-hoje-2026-12-31",
-    "status": "agendado",
-    "agente": "claude"
+    "status": "falhou",
+    "agente": "claude",
+    "erro": "container: Only photo or video can be accepted as media type."
   },
   {
     "quando": "2026-12-31T14:00:00.000Z",
