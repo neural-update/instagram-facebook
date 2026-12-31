@@ -12007,8 +12007,11 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-projetor.jpg",
     "legenda": "",
     "slug": "story-produto-pergunta-projetor-2026-12-30",
-    "status": "agendado",
-    "origem": "stories-produto (ferias-de-verao)"
+    "status": "publicado",
+    "origem": "stories-produto (ferias-de-verao)",
+    "id_instagram": "17927479314536951",
+    "publicado_em": "2026-12-31T00:01:00.441Z",
+    "id_facebook": "4690126751253174"
   },
   {
     "quando": "2026-12-31T10:00:00.000Z",
