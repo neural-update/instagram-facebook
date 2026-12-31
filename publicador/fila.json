@@ -12135,8 +12135,9 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-longo/longo-31dez-no-ar.jpg",
     "legenda": "",
     "slug": "story-longo-no-ar-2026-12-31",
-    "status": "agendado",
-    "agente": "claude"
+    "status": "falhou",
+    "agente": "claude",
+    "erro": "publish: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"Não foi possível encontrar a mídia com 17.888.366.907.629.830.\",\"error_user_title\":\"Mídia não encontrada\",\"fbtrace_id\":\"AjN5F3Iv87LwRXqTq_UTz_i\"}}"
   },
   {
     "quando": "2026-12-31T21:00:00.000Z",
