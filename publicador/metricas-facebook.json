@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-30T17:08:07.744Z",
+  "gerado_em": "2026-12-31T17:20:05.613Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 262,
-    "curtidas": 262
+    "seguidores": 268,
+    "curtidas": 268
   },
   "pagina_diaria": [
     {
@@ -797,7 +797,11 @@
     },
     {
       "d": "2026-12-30",
-      "views": 394
+      "views": 1199
+    },
+    {
+      "d": "2026-12-31",
+      "views": 425
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1454,7 +1458,7 @@
     },
     {
       "d": "2026-12-23",
-      "valor": 0.07,
+      "valor": 0.0701,
       "moeda": "USD"
     },
     {
@@ -1474,7 +1478,7 @@
     },
     {
       "d": "2026-12-27",
-      "valor": 0.04,
+      "valor": 0.0402,
       "moeda": "USD"
     },
     {
@@ -1489,6 +1493,11 @@
     },
     {
       "d": "2026-12-30",
+      "valor": 0.04,
+      "moeda": "USD"
+    },
+    {
+      "d": "2026-12-31",
       "valor": 0.01,
       "moeda": "USD"
     }
@@ -1501,17 +1510,95 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
-      "id": "1553664096607832",
-      "quando": "2026-12-30T17:01:53+0000",
-      "titulo": "A lua que SOBREVIVEU quando a família dela foi destruída 🌑",
-      "link": "https://www.facebook.com/reel/1553664096607832/",
-      "segundos": 42.958,
+      "id": "1720963956231179",
+      "quando": "2026-12-31T17:01:29+0000",
+      "titulo": "E se a gente DERRETESSE o gelo de MARTE? 🔴",
+      "link": "https://www.facebook.com/reel/1720963956231179/",
+      "segundos": 39.208,
       "curtidas": 0,
       "comentarios": 1,
       "views": 0,
       "alcance": null,
       "tempo_medio_ms": 0,
       "interacoes": 0
+    },
+    {
+      "id": "1572153734974134",
+      "quando": "2026-12-31T17:01:11+0000",
+      "titulo": "E se a gente DERRETESSE o gelo de MARTE? 🔴",
+      "link": "https://www.facebook.com/reel/1572153734974134/",
+      "segundos": 39.208,
+      "curtidas": 0,
+      "comentarios": 0,
+      "views": 2,
+      "alcance": null,
+      "tempo_medio_ms": 0,
+      "interacoes": 0
+    },
+    {
+      "id": "2690762071442065",
+      "quando": "2026-12-31T11:01:49+0000",
+      "titulo": "Uma estrela da nossa BANDEIRA vai aparecer do lado da LUA 🇧🇷🌙",
+      "link": "https://www.facebook.com/reel/2690762071442065/",
+      "segundos": 42.208,
+      "curtidas": 1,
+      "comentarios": 1,
+      "views": 213,
+      "alcance": null,
+      "tempo_medio_ms": 5040,
+      "interacoes": 1
+    },
+    {
+      "id": "1700802784755312",
+      "quando": "2026-12-31T11:01:33+0000",
+      "titulo": "Uma estrela da nossa BANDEIRA vai aparecer do lado da LUA 🇧🇷🌙",
+      "link": "https://www.facebook.com/reel/1700802784755312/",
+      "segundos": 42.208,
+      "curtidas": 0,
+      "comentarios": 0,
+      "views": 151,
+      "alcance": null,
+      "tempo_medio_ms": 5237,
+      "interacoes": 0
+    },
+    {
+      "id": "1230651766575164",
+      "quando": "2026-12-30T21:01:42+0000",
+      "titulo": "Este PEIXE guardou o último dia dos DINOSSAUROS 🐟",
+      "link": "https://www.facebook.com/reel/1230651766575164/",
+      "segundos": 41.958,
+      "curtidas": 0,
+      "comentarios": 1,
+      "views": 278,
+      "alcance": null,
+      "tempo_medio_ms": 10882,
+      "interacoes": 1
+    },
+    {
+      "id": "1481969933583739",
+      "quando": "2026-12-30T21:01:25+0000",
+      "titulo": "Este PEIXE guardou o último dia dos DINOSSAUROS 🐟",
+      "link": "https://www.facebook.com/reel/1481969933583739/",
+      "segundos": 41.958,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 221,
+      "alcance": null,
+      "tempo_medio_ms": 10523,
+      "interacoes": 0
+    },
+    {
+      "id": "1553664096607832",
+      "quando": "2026-12-30T17:01:53+0000",
+      "titulo": "A lua que SOBREVIVEU quando a família dela foi destruída 🌑",
+      "link": "https://www.facebook.com/reel/1553664096607832/",
+      "segundos": 42.958,
+      "curtidas": 4,
+      "comentarios": 1,
+      "views": 264,
+      "alcance": null,
+      "tempo_medio_ms": 10061,
+      "interacoes": 1
     },
     {
       "id": "2440252673177667",
@@ -1521,9 +1608,9 @@
       "segundos": 42.958,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 0,
+      "views": 3,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 2582,
       "interacoes": 0
     },
     {
@@ -1532,11 +1619,11 @@
       "titulo": "Ninguém sabe direito o que são estes PONTINHOS VERMELHOS 🔴",
       "link": "https://www.facebook.com/reel/1517022493728308/",
       "segundos": 40.875,
-      "curtidas": 0,
+      "curtidas": 3,
       "comentarios": 1,
-      "views": 148,
+      "views": 213,
       "alcance": null,
-      "tempo_medio_ms": 9630,
+      "tempo_medio_ms": 10496,
       "interacoes": 1
     },
     {
@@ -1560,9 +1647,9 @@
       "segundos": 31.375,
       "curtidas": 1,
       "comentarios": 1,
-      "views": 260,
+      "views": 263,
       "alcance": null,
-      "tempo_medio_ms": 6048,
+      "tempo_medio_ms": 6013,
       "interacoes": 1
     },
     {
@@ -1573,9 +1660,9 @@
       "segundos": 31.375,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 221,
+      "views": 223,
       "alcance": null,
-      "tempo_medio_ms": 7213,
+      "tempo_medio_ms": 7162,
       "interacoes": 0
     },
     {
@@ -1584,11 +1671,11 @@
       "titulo": "Um BICHINHO do tamanho de um grão de areia pode aguentar mil anos em Marte 🔴",
       "link": "https://www.facebook.com/reel/1717401563368181/",
       "segundos": 41.375,
-      "curtidas": 1,
+      "curtidas": 2,
       "comentarios": 1,
-      "views": 271,
+      "views": 273,
       "alcance": null,
-      "tempo_medio_ms": 12061,
+      "tempo_medio_ms": 12160,
       "interacoes": 1
     },
     {
@@ -1612,9 +1699,9 @@
       "segundos": 44.916,
       "curtidas": 6,
       "comentarios": 1,
-      "views": 418,
+      "views": 419,
       "alcance": null,
-      "tempo_medio_ms": 10507,
+      "tempo_medio_ms": 10480,
       "interacoes": 1
     },
     {
@@ -1625,9 +1712,9 @@
       "segundos": 44.916,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 337,
+      "views": 338,
       "alcance": null,
-      "tempo_medio_ms": 14610,
+      "tempo_medio_ms": 14579,
       "interacoes": 0
     },
     {
@@ -1664,9 +1751,9 @@
       "segundos": 36.583,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 769,
+      "views": 770,
       "alcance": null,
-      "tempo_medio_ms": 13229,
+      "tempo_medio_ms": 13209,
       "interacoes": 0
     },
     {
@@ -1677,9 +1764,9 @@
       "segundos": 36.583,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 244,
+      "views": 245,
       "alcance": null,
-      "tempo_medio_ms": 8788,
+      "tempo_medio_ms": 8754,
       "interacoes": 0
     },
     {
@@ -1885,9 +1972,9 @@
       "segundos": 38.583,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 256,
+      "views": 257,
       "alcance": null,
-      "tempo_medio_ms": 7229,
+      "tempo_medio_ms": 7199,
       "interacoes": 1
     },
     {
@@ -1898,9 +1985,9 @@
       "segundos": 41.416,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 210,
+      "views": 213,
       "alcance": null,
-      "tempo_medio_ms": 4895,
+      "tempo_medio_ms": 5069,
       "interacoes": 0
     },
     {
@@ -1950,9 +2037,9 @@
       "segundos": 35.291,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 220,
+      "views": 221,
       "alcance": null,
-      "tempo_medio_ms": 6427,
+      "tempo_medio_ms": 6397,
       "interacoes": 0
     },
     {
@@ -2249,9 +2336,9 @@
       "segundos": 37.625,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 242,
+      "views": 243,
       "alcance": null,
-      "tempo_medio_ms": 10643,
+      "tempo_medio_ms": 10591,
       "interacoes": 0
     },
     {
@@ -2496,9 +2583,9 @@
       "segundos": 42.333,
       "curtidas": 6,
       "comentarios": 0,
-      "views": 248,
+      "views": 249,
       "alcance": null,
-      "tempo_medio_ms": 8667,
+      "tempo_medio_ms": 8644,
       "interacoes": 0
     },
     {
@@ -2509,9 +2596,9 @@
       "segundos": 40.25,
       "curtidas": 60,
       "comentarios": 1,
-      "views": 3810,
+      "views": 3811,
       "alcance": null,
-      "tempo_medio_ms": 15920,
+      "tempo_medio_ms": 15915,
       "interacoes": 2
     },
     {
@@ -2652,7 +2739,7 @@
       "segundos": 40.833,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 335,
+      "views": 336,
       "alcance": null,
       "tempo_medio_ms": 3322,
       "interacoes": 0
@@ -2821,9 +2908,9 @@
       "segundos": 31.25,
       "curtidas": 25,
       "comentarios": 0,
-      "views": 4971,
+      "views": 4972,
       "alcance": null,
-      "tempo_medio_ms": 14727,
+      "tempo_medio_ms": 14724,
       "interacoes": 0
     },
     {
@@ -4511,9 +4598,9 @@
       "segundos": 12.71,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 4,
+      "views": 5,
       "alcance": null,
-      "tempo_medio_ms": 5446,
+      "tempo_medio_ms": 4366,
       "interacoes": 0
     },
     {
@@ -4706,9 +4793,9 @@
       "segundos": 36.38,
       "curtidas": 6,
       "comentarios": 0,
-      "views": 363,
+      "views": 364,
       "alcance": null,
-      "tempo_medio_ms": 6811,
+      "tempo_medio_ms": 6793,
       "interacoes": 0
     },
     {
@@ -4745,9 +4832,9 @@
       "segundos": 38.125,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 261,
+      "views": 262,
       "alcance": null,
-      "tempo_medio_ms": 6722,
+      "tempo_medio_ms": 6717,
       "interacoes": 0
     },
     {
