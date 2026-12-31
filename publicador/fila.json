@@ -12135,8 +12135,11 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-longo/longo-31dez-no-ar-leve.jpg",
     "legenda": "",
     "slug": "story-longo-no-ar-2026-12-31",
-    "status": "agendado",
-    "agente": "claude"
+    "status": "publicado",
+    "agente": "claude",
+    "id_instagram": "18133481731883373",
+    "publicado_em": "2026-12-31T19:45:40.666Z",
+    "id_facebook": "1039017552034503"
   },
   {
     "quando": "2026-12-31T21:00:00.000Z",
