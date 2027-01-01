@@ -6,9 +6,6 @@ name: Levantar comentarios
 # ou manualmente. Depois de usado, o arquivo cifrado deve ser apagado do repositório.
 
 on:
-  push:
-    paths:
-      - 'publicador/levanta-comentarios.gatilho'
   workflow_dispatch:
 
 concurrency:
@@ -46,13 +43,13 @@ jobs:
           git config user.name  "publicador"
           git config user.email "publicador@users.noreply.github.com"
           for tentativa in 1 2 3 4 5; do
-            git fetch -q origin main
-            git reset --hard -q origin/main
+            git fetch -q origin levanta-fixados
+            git reset --hard -q origin/levanta-fixados
             cp /tmp/levantamento-comentarios.enc.json publicador/levantamento-comentarios.enc.json
             git add publicador/levantamento-comentarios.enc.json
             if git diff --cached --quiet; then echo "ja estava igual"; exit 0; fi
             git commit -q -m "comentarios: levantamento cifrado (so contagens em claro) em $(date -u +%Y-%m-%dT%H:%MZ)"
-            if git push -q origin HEAD:main; then echo "salvo (tentativa $tentativa)"; exit 0; fi
+            if git push -q origin HEAD:levanta-fixados; then echo "salvo (tentativa $tentativa)"; exit 0; fi
             echo "push rejeitado; tentando de novo"
             sleep 5
           done
