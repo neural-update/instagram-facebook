@@ -12191,8 +12191,11 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-telescopio.jpg",
     "legenda": "",
     "slug": "story-produto-pergunta-telescopio-2026-12-31",
-    "status": "agendado",
-    "origem": "stories-produto (ferias-de-verao)"
+    "status": "publicado",
+    "origem": "stories-produto (ferias-de-verao)",
+    "id_instagram": "18136133203763628",
+    "publicado_em": "2027-01-01T00:00:33.744Z",
+    "id_facebook": "2393328108119318"
   },
   {
     "quando": "2027-01-01T10:00:00.000Z",
