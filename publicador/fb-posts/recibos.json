@@ -2603,6 +2603,16 @@
       "link": "https://www.facebook.com/photo.php?fbid=122167117947153806&set=p.122167117947153806&type=3",
       "id": "122167117947153806"
     },
-    "state": "AGENDADO"
+    "state": "AGENDADO",
+    "reedicao": {
+      "carimbo": "2027-01-01-musica",
+      "tentativas": 1,
+      "lido": {
+        "texto": "O foguete sai do chão apontando pra cima e logo depois deita no céu. Não é defeito: se ele subisse reto até o fim, cairia de volta. O vídeo completo está aqui: https://youtu.be/Ul4W1mc6wuE",
+        "publicado": false,
+        "quando": "2027-01-03T13:20:00.000Z"
+      }
+    },
+    "reeditado": "2027-01-01-musica"
   }
 }
