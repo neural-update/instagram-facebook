@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-31T17:20:05.613Z",
+  "gerado_em": "2027-01-01T17:33:47.083Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 268,
-    "curtidas": 268
+    "seguidores": 348,
+    "curtidas": 348
   },
   "pagina_diaria": [
     {
@@ -793,7 +793,7 @@
     },
     {
       "d": "2026-12-29",
-      "views": 1163
+      "views": 1164
     },
     {
       "d": "2026-12-30",
@@ -801,7 +801,11 @@
     },
     {
       "d": "2026-12-31",
-      "views": 425
+      "views": 6339
+    },
+    {
+      "d": "2027-01-01",
+      "views": 12010
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1498,7 +1502,12 @@
     },
     {
       "d": "2026-12-31",
-      "valor": 0.01,
+      "valor": 0.3402,
+      "moeda": "USD"
+    },
+    {
+      "d": "2027-01-01",
+      "valor": 0.23,
       "moeda": "USD"
     }
   ],
@@ -1510,17 +1519,95 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "2821853031542695",
+      "quando": "2027-01-01T17:01:40+0000",
+      "titulo": "Em 1º de janeiro acharam um MUNDO novo (e depois PERDERAM ele) 🪐",
+      "link": "https://www.facebook.com/reel/2821853031542695/",
+      "segundos": 42.416,
+      "curtidas": 4,
+      "comentarios": 1,
+      "views": 247,
+      "alcance": null,
+      "tempo_medio_ms": 4535,
+      "interacoes": 1
+    },
+    {
+      "id": "1961367728374182",
+      "quando": "2027-01-01T17:01:10+0000",
+      "titulo": "Em 1º de janeiro acharam um MUNDO novo (e depois PERDERAM ele) 🪐",
+      "link": "https://www.facebook.com/reel/1961367728374182/",
+      "segundos": 42.416,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 60,
+      "alcance": null,
+      "tempo_medio_ms": 4097,
+      "interacoes": 0
+    },
+    {
+      "id": "2626412627880859",
+      "quando": "2027-01-01T11:01:41+0000",
+      "titulo": "A Terra PERDEU uma segunda lua (e quase ninguém viu ela ir embora) 🌙",
+      "link": "https://www.facebook.com/reel/2626412627880859/",
+      "segundos": 41.083,
+      "curtidas": 60,
+      "comentarios": 1,
+      "views": 3366,
+      "alcance": null,
+      "tempo_medio_ms": 17603,
+      "interacoes": 3
+    },
+    {
+      "id": "1776391457525549",
+      "quando": "2027-01-01T11:01:14+0000",
+      "titulo": "A Terra PERDEU uma segunda lua (e quase ninguém viu ela ir embora) 🌙",
+      "link": "https://www.facebook.com/reel/1776391457525549/",
+      "segundos": 41.083,
+      "curtidas": 40,
+      "comentarios": 1,
+      "views": 2761,
+      "alcance": null,
+      "tempo_medio_ms": 18475,
+      "interacoes": 3
+    },
+    {
+      "id": "1938534693809858",
+      "quando": "2026-12-31T21:01:37+0000",
+      "titulo": "Na VIRADA do ano, a Terra chega ATRASADA 🌍🎆",
+      "link": "https://www.facebook.com/reel/1938534693809858/",
+      "segundos": 36.125,
+      "curtidas": 229,
+      "comentarios": 3,
+      "views": 9095,
+      "alcance": null,
+      "tempo_medio_ms": 15788,
+      "interacoes": 20
+    },
+    {
+      "id": "4643146702631008",
+      "quando": "2026-12-31T21:01:12+0000",
+      "titulo": "Na VIRADA do ano, a Terra chega ATRASADA 🌍🎆",
+      "link": "https://www.facebook.com/reel/4643146702631008/",
+      "segundos": 36.125,
+      "curtidas": 13,
+      "comentarios": 0,
+      "views": 1134,
+      "alcance": null,
+      "tempo_medio_ms": 14801,
+      "interacoes": 0
+    },
+    {
       "id": "1720963956231179",
       "quando": "2026-12-31T17:01:29+0000",
       "titulo": "E se a gente DERRETESSE o gelo de MARTE? 🔴",
       "link": "https://www.facebook.com/reel/1720963956231179/",
       "segundos": 39.208,
-      "curtidas": 0,
+      "curtidas": 6,
       "comentarios": 1,
-      "views": 0,
+      "views": 229,
       "alcance": null,
-      "tempo_medio_ms": 0,
-      "interacoes": 0
+      "tempo_medio_ms": 10030,
+      "interacoes": 1
     },
     {
       "id": "1572153734974134",
@@ -1528,11 +1615,11 @@
       "titulo": "E se a gente DERRETESSE o gelo de MARTE? 🔴",
       "link": "https://www.facebook.com/reel/1572153734974134/",
       "segundos": 39.208,
-      "curtidas": 0,
+      "curtidas": 13,
       "comentarios": 0,
-      "views": 2,
+      "views": 1145,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 15990,
       "interacoes": 0
     },
     {
@@ -1543,9 +1630,9 @@
       "segundos": 42.208,
       "curtidas": 1,
       "comentarios": 1,
-      "views": 213,
+      "views": 224,
       "alcance": null,
-      "tempo_medio_ms": 5040,
+      "tempo_medio_ms": 5013,
       "interacoes": 1
     },
     {
@@ -1554,11 +1641,11 @@
       "titulo": "Uma estrela da nossa BANDEIRA vai aparecer do lado da LUA 🇧🇷🌙",
       "link": "https://www.facebook.com/reel/1700802784755312/",
       "segundos": 42.208,
-      "curtidas": 0,
+      "curtidas": 3,
       "comentarios": 0,
-      "views": 151,
+      "views": 217,
       "alcance": null,
-      "tempo_medio_ms": 5237,
+      "tempo_medio_ms": 5126,
       "interacoes": 0
     },
     {
@@ -1569,9 +1656,9 @@
       "segundos": 41.958,
       "curtidas": 0,
       "comentarios": 1,
-      "views": 278,
+      "views": 286,
       "alcance": null,
-      "tempo_medio_ms": 10882,
+      "tempo_medio_ms": 10851,
       "interacoes": 1
     },
     {
@@ -1582,9 +1669,9 @@
       "segundos": 41.958,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 221,
+      "views": 227,
       "alcance": null,
-      "tempo_medio_ms": 10523,
+      "tempo_medio_ms": 10453,
       "interacoes": 0
     },
     {
@@ -1595,9 +1682,9 @@
       "segundos": 42.958,
       "curtidas": 4,
       "comentarios": 1,
-      "views": 264,
+      "views": 272,
       "alcance": null,
-      "tempo_medio_ms": 10061,
+      "tempo_medio_ms": 10190,
       "interacoes": 1
     },
     {
@@ -1608,9 +1695,9 @@
       "segundos": 42.958,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 3,
+      "views": 7,
       "alcance": null,
-      "tempo_medio_ms": 2582,
+      "tempo_medio_ms": 1548,
       "interacoes": 0
     },
     {
@@ -1621,9 +1708,9 @@
       "segundos": 40.875,
       "curtidas": 3,
       "comentarios": 1,
-      "views": 213,
+      "views": 219,
       "alcance": null,
-      "tempo_medio_ms": 10496,
+      "tempo_medio_ms": 10474,
       "interacoes": 1
     },
     {
@@ -1634,9 +1721,9 @@
       "segundos": 40.875,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 243,
+      "views": 246,
       "alcance": null,
-      "tempo_medio_ms": 10527,
+      "tempo_medio_ms": 10400,
       "interacoes": 0
     },
     {
@@ -1647,9 +1734,9 @@
       "segundos": 31.375,
       "curtidas": 1,
       "comentarios": 1,
-      "views": 263,
+      "views": 264,
       "alcance": null,
-      "tempo_medio_ms": 6013,
+      "tempo_medio_ms": 6117,
       "interacoes": 1
     },
     {
@@ -1660,9 +1747,9 @@
       "segundos": 31.375,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 223,
+      "views": 224,
       "alcance": null,
-      "tempo_medio_ms": 7162,
+      "tempo_medio_ms": 7130,
       "interacoes": 0
     },
     {
@@ -1673,9 +1760,9 @@
       "segundos": 41.375,
       "curtidas": 2,
       "comentarios": 1,
-      "views": 273,
+      "views": 274,
       "alcance": null,
-      "tempo_medio_ms": 12160,
+      "tempo_medio_ms": 12258,
       "interacoes": 1
     },
     {
@@ -1686,9 +1773,9 @@
       "segundos": 41.375,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 284,
+      "views": 285,
       "alcance": null,
-      "tempo_medio_ms": 12902,
+      "tempo_medio_ms": 12853,
       "interacoes": 0
     },
     {
@@ -1699,9 +1786,9 @@
       "segundos": 44.916,
       "curtidas": 6,
       "comentarios": 1,
-      "views": 419,
+      "views": 421,
       "alcance": null,
-      "tempo_medio_ms": 10480,
+      "tempo_medio_ms": 10575,
       "interacoes": 1
     },
     {
@@ -1712,9 +1799,9 @@
       "segundos": 44.916,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 338,
+      "views": 339,
       "alcance": null,
-      "tempo_medio_ms": 14579,
+      "tempo_medio_ms": 14529,
       "interacoes": 0
     },
     {
@@ -1725,9 +1812,9 @@
       "segundos": 41.208,
       "curtidas": 1,
       "comentarios": 1,
-      "views": 283,
+      "views": 284,
       "alcance": null,
-      "tempo_medio_ms": 10863,
+      "tempo_medio_ms": 10965,
       "interacoes": 1
     },
     {
@@ -1738,9 +1825,9 @@
       "segundos": 41.208,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 287,
+      "views": 289,
       "alcance": null,
-      "tempo_medio_ms": 13233,
+      "tempo_medio_ms": 13190,
       "interacoes": 1
     },
     {
@@ -1751,9 +1838,9 @@
       "segundos": 36.583,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 770,
+      "views": 772,
       "alcance": null,
-      "tempo_medio_ms": 13209,
+      "tempo_medio_ms": 13246,
       "interacoes": 0
     },
     {
@@ -1764,9 +1851,9 @@
       "segundos": 36.583,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 245,
+      "views": 247,
       "alcance": null,
-      "tempo_medio_ms": 8754,
+      "tempo_medio_ms": 8719,
       "interacoes": 0
     },
     {
@@ -1777,9 +1864,9 @@
       "segundos": 40.958,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 291,
+      "views": 293,
       "alcance": null,
-      "tempo_medio_ms": 7814,
+      "tempo_medio_ms": 7802,
       "interacoes": 1
     },
     {
@@ -1790,9 +1877,9 @@
       "segundos": 40.958,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 269,
+      "views": 282,
       "alcance": null,
-      "tempo_medio_ms": 11484,
+      "tempo_medio_ms": 11775,
       "interacoes": 0
     },
     {
@@ -1803,9 +1890,9 @@
       "segundos": 41.916,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 252,
+      "views": 254,
       "alcance": null,
-      "tempo_medio_ms": 7641,
+      "tempo_medio_ms": 7682,
       "interacoes": 0
     },
     {
@@ -1842,9 +1929,9 @@
       "segundos": 41,
       "curtidas": 8,
       "comentarios": 0,
-      "views": 240,
+      "views": 241,
       "alcance": null,
-      "tempo_medio_ms": 10321,
+      "tempo_medio_ms": 10274,
       "interacoes": 0
     },
     {
@@ -1868,9 +1955,9 @@
       "segundos": 38.333,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 262,
+      "views": 263,
       "alcance": null,
-      "tempo_medio_ms": 7055,
+      "tempo_medio_ms": 7026,
       "interacoes": 0
     },
     {
@@ -1959,9 +2046,9 @@
       "segundos": 38.583,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 210,
+      "views": 211,
       "alcance": null,
-      "tempo_medio_ms": 5531,
+      "tempo_medio_ms": 5513,
       "interacoes": 0
     },
     {
@@ -1972,9 +2059,9 @@
       "segundos": 38.583,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 257,
+      "views": 260,
       "alcance": null,
-      "tempo_medio_ms": 7199,
+      "tempo_medio_ms": 7361,
       "interacoes": 1
     },
     {
@@ -1985,9 +2072,9 @@
       "segundos": 41.416,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 213,
+      "views": 214,
       "alcance": null,
-      "tempo_medio_ms": 5069,
+      "tempo_medio_ms": 5241,
       "interacoes": 0
     },
     {
@@ -2024,9 +2111,9 @@
       "segundos": 38.75,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 252,
+      "views": 253,
       "alcance": null,
-      "tempo_medio_ms": 5985,
+      "tempo_medio_ms": 5963,
       "interacoes": 0
     },
     {
@@ -2284,9 +2371,9 @@
       "segundos": 42.041,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 226,
+      "views": 227,
       "alcance": null,
-      "tempo_medio_ms": 7721,
+      "tempo_medio_ms": 7690,
       "interacoes": 0
     },
     {
@@ -2401,9 +2488,9 @@
       "segundos": 36.208,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 282,
+      "views": 283,
       "alcance": null,
-      "tempo_medio_ms": 7646,
+      "tempo_medio_ms": 7620,
       "interacoes": 0
     },
     {
@@ -2570,9 +2657,9 @@
       "segundos": 42.333,
       "curtidas": 12,
       "comentarios": 0,
-      "views": 231,
+      "views": 233,
       "alcance": null,
-      "tempo_medio_ms": 12676,
+      "tempo_medio_ms": 12554,
       "interacoes": 0
     },
     {
@@ -2741,7 +2828,7 @@
       "comentarios": 0,
       "views": 336,
       "alcance": null,
-      "tempo_medio_ms": 3322,
+      "tempo_medio_ms": 3313,
       "interacoes": 0
     },
     {
@@ -2908,7 +2995,7 @@
       "segundos": 31.25,
       "curtidas": 25,
       "comentarios": 0,
-      "views": 4972,
+      "views": 4975,
       "alcance": null,
       "tempo_medio_ms": 14724,
       "interacoes": 0
@@ -3298,9 +3385,9 @@
       "segundos": 28.875,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 2,
+      "views": 3,
       "alcance": null,
-      "tempo_medio_ms": 9210,
+      "tempo_medio_ms": 6179,
       "interacoes": 0
     },
     {
@@ -3324,9 +3411,9 @@
       "segundos": 38.583,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 280,
+      "views": 281,
       "alcance": null,
-      "tempo_medio_ms": 8370,
+      "tempo_medio_ms": 8338,
       "interacoes": 0
     },
     {
@@ -3844,9 +3931,9 @@
       "segundos": 41.25,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 241,
+      "views": 242,
       "alcance": null,
-      "tempo_medio_ms": 7764,
+      "tempo_medio_ms": 7730,
       "interacoes": 0
     },
     {
@@ -5131,9 +5218,9 @@
       "segundos": 39.125,
       "curtidas": 4,
       "comentarios": 1,
-      "views": 362,
+      "views": 363,
       "alcance": null,
-      "tempo_medio_ms": 9454,
+      "tempo_medio_ms": 9426,
       "interacoes": 1
     },
     {
@@ -5259,7 +5346,7 @@
       "titulo": "Escola de Astronomia Neural Update · Sistema Solar. Plutão e a lua dele vivem se encarando, sem nunca virar a ",
       "link": "https://www.facebook.com/reel/1151516210667823/",
       "segundos": 36.666,
-      "curtidas": 83,
+      "curtidas": 82,
       "comentarios": 0,
       "views": 9094,
       "alcance": null,
