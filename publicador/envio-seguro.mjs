@@ -7,8 +7,9 @@
 // A publicação tem duas partes: (1) criar o container, que ninguém vê, e (2) media_publish, que põe no ar.
 // - Erro na parte 1: nada foi ao ar. Tentar de novo é sempre seguro (erro.antesDePublicar = true).
 // - Erro na parte 2: pode ter ido ao ar. Antes de repetir, pergunta à Meta o estado do container:
-//   PUBLISHED = está no ar; FINISHED = pronto e não publicado, repete o MESMO container (nunca cria outro);
-//   qualquer outra coisa = dúvida, e na dúvida não repete.
+//   PUBLISHED = está no ar. Só repete (o MESMO container, nunca outro) se as três coisas baterem: a Meta
+//   recusou com todas as letras, o container segue FINISHED e o post não aparece no perfil.
+//   Qualquer outra coisa = dúvida, e na dúvida não repete.
 
 const antes = msg => Object.assign(new Error(msg), { antesDePublicar: true });
 const texto = e => String(e?.message || e).slice(0, 300);
@@ -30,23 +31,33 @@ export function criaEnvio({ post, estado, dorme, log = console.error }) {
   }
 
   async function esperaPronto(id, { voltas = 24, intervalo = 5000 } = {}) {
-    let ultimo = '?';
+    let ultimo = '?', respondeu = false;
     for (let i = 0; i < voltas; i++) {
-      try { ultimo = (await estado(id)).status_code || '?'; } catch (e) { ultimo = texto(e); }
+      try {
+        const s = (await estado(id)).status_code;
+        if (s) respondeu = true;
+        ultimo = s || '?';
+      } catch (e) { ultimo = texto(e); }
       if (ultimo === 'FINISHED') return;
       if (ultimo === 'ERROR' || ultimo === 'EXPIRED') throw antes(`processamento falhou (${ultimo})`);
       await dorme(intervalo);
     }
+    // A Meta não informou o estado nenhuma vez: segue e publica, como o robô sempre fez. Travar aqui
+    // faria todo post parar de sair por causa de uma consulta quebrada.
+    if (!respondeu) { log(`  a Meta não informou o estado da mídia (${ultimo}); publicando mesmo assim`); return; }
     throw antes(`tempo esgotado esperando a mídia ficar pronta (${ultimo})`);
   }
 
   // Devolve o id do post, ou null quando a Meta confirma que publicou mas não disse o id.
-  async function publicaContainer(id) {
+  // jaNoAr() procura o post no perfil: devolve o id, null se não achou, e lança erro se não deu para olhar.
+  async function publicaContainer(id, jaNoAr) {
     let erro;
     for (let t = 0; t < 3; t++) {
+      let recusou = false;
       try {
         const r = await post('media_publish', { creation_id: id });
         if (r.id) return r.id;
+        recusou = Boolean(r.error);
         erro = JSON.stringify(r).slice(0, 400);
       } catch (e) { erro = texto(e); }
       log(`  publish respondeu com erro (${t + 1}/3): ${erro}`);
@@ -57,7 +68,11 @@ export function criaEnvio({ post, estado, dorme, log = console.error }) {
         if (s === 'PUBLISHED' || s === 'FINISHED') break;
       }
       if (s === 'PUBLISHED') return null;
-      if (s !== 'FINISHED') break;   // dúvida: não repete
+      if (s !== 'FINISHED' || !recusou) break;   // dúvida: não repete
+      try {
+        const achado = await jaNoAr();
+        if (achado) return achado;
+      } catch (e) { log(`  não deu para olhar o perfil, não repete: ${texto(e)}`); break; }
     }
     throw new Error(`publish: ${erro}`);
   }

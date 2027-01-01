@@ -122,17 +122,22 @@ async function post(url, params) {
 // 23/12/2026: em 22/12 o Reel das 14h SAIU no Insta, mas a Meta respondeu ao media_publish com um
 // texto que não era JSON válido. O robô marcou "falhou" num post que estava no ar, e quem lesse a
 // fila publicaria de novo. Agora, na dúvida, ele pergunta ao Instagram antes de dizer que falhou.
-async function jaEstaNoAr(item, desde) {
+async function olhaPerfil(item, desde) {
   const story = item.tipo === 'story';   // Story não tem legenda pra comparar: vale o horário
+  const u = new URL(`${API}/${IG_USER_ID}/${story ? 'stories' : 'media'}`);
+  u.searchParams.set('fields', story ? 'id,timestamp' : 'id,caption,timestamp');
+  u.searchParams.set('limit', story ? '50' : '10');
+  u.searchParams.set('access_token', IG_TOKEN);
+  const r = await leJson(await fetch(u));
+  if (!Array.isArray(r.data)) throw new Error(`perfil: ${JSON.stringify(r).slice(0, 200)}`);
+  return story ? achaStory(r.data, desde) : achaPublicado(r.data, item.legenda, desde);
+}
+
+async function jaEstaNoAr(item, desde) {
   for (let i = 0; i < 3; i++) {
     await dorme(10000);
     try {
-      const u = new URL(`${API}/${IG_USER_ID}/${story ? 'stories' : 'media'}`);
-      u.searchParams.set('fields', story ? 'id,timestamp' : 'id,caption,timestamp');
-      u.searchParams.set('limit', story ? '50' : '10');
-      u.searchParams.set('access_token', IG_TOKEN);
-      const { data } = await leJson(await fetch(u));
-      const id = story ? achaStory(data, desde) : achaPublicado(data, item.legenda, desde);
+      const id = await olhaPerfil(item, desde);
       if (id) return id;
     } catch (e) { console.error(`  não deu pra conferir no Instagram: ${e.message}`); }
   }
@@ -183,7 +188,7 @@ async function criaCarrossel(item) {
 }
 
 // Devolve o id, ou null se a Meta confirmou que publicou sem dizer o id.
-async function publica(item) {
+async function publica(item, inicio) {
   const ehVideo = item.tipo === 'reels' || item.tipo === 'video';
   let creation;
   if (item.tipo === 'carrossel') creation = await criaCarrossel(item);
@@ -193,7 +198,7 @@ async function publica(item) {
 
   // TODO tipo espera ficar pronto. Foto e Story não esperavam: era a causa do "Mídia não encontrada".
   await envio.esperaPronto(creation, { voltas: ehVideo ? 60 : 24 });
-  return envio.publicaContainer(creation);
+  return envio.publicaContainer(creation, () => olhaPerfil(item, inicio));
 }
 
 // ── Facebook Reels (13/09/2026, pedido do Marcelo) ────────────────────────────
@@ -408,7 +413,7 @@ for (const item of vencidos) {
     console.log(`publicando ${item.quando} (${item.tipo})…`);
     let id;
     try {
-      id = await publica(item);
+      id = await publica(item, inicio);
       if (!id) {   // a Meta confirmou que está no ar, só falta descobrir o id
         id = await jaEstaNoAr(item, inicio);
         item.aviso = 'a Meta confirmou a publicação sem dizer o id';
