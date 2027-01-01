@@ -51,6 +51,21 @@ const resumo = {};
 let mudou = false;
 for (const p of fila.sort((a, b) => a.quando.localeCompare(b.quando))) {
   const r0 = rec[p.slug];
+  // 01/01/2027: troca o TEXTO de um post já agendado no Facebook (ex.: link do vídeo mudou). Só com `reeditar` (um carimbo novo) no item;
+  // mexe no mesmo post, não cria outro, e relê texto e horário. Falhou ou não bateu: fica registrado e tenta 1 vez mais na rodada seguinte.
+  if (p.reeditar && r0?.state === 'AGENDADO' && r0.reeditado !== p.reeditar && Date.parse(p.quando) > Date.now() && !(r0.reedicao?.carimbo === p.reeditar && r0.reedicao.tentativas >= 2)) {
+    mudou = true;
+    const e = r0.reedicao = { carimbo: p.reeditar, tentativas: (r0.reedicao?.carimbo === p.reeditar ? r0.reedicao.tentativas : 0) + 1 };
+    try {
+      const postId = String(r0.id).includes('_') ? r0.id : PAGE + '_' + r0.id;
+      await post(postId, { message: p.texto }, tk);
+      const l = await get(postId, 'message,is_published,scheduled_publish_time', tk);
+      e.lido = { texto: l.message, publicado: l.is_published, quando: l.scheduled_publish_time ? new Date(l.scheduled_publish_time * 1000).toISOString() : null };
+      if (l.message !== p.texto || l.is_published !== false || Date.parse(e.lido.quando) !== Date.parse(p.quando)) throw Error('releitura não bateu');
+      r0.reeditado = p.reeditar;
+    } catch (x) { e.erro = x.message; }
+    persist(p.slug + (r0.reeditado === p.reeditar ? ' texto trocado' : ' troca FALHOU')); console.log('REEDICAO', p.slug, e.erro || 'ok');
+  }
   if (r0 && ['AGENDADO', 'PUBLICADO', 'PERDIDO'].includes(r0.state)) { resumo[p.slug] = r0.state; continue; }
   if (r0 && r0.state === 'FALHOU' && r0.tentativas >= 2) { resumo[p.slug] = 'FALHOU'; continue; }
   const slot = Date.parse(p.quando), agora = Date.now();
