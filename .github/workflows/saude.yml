@@ -17,6 +17,9 @@ on:
 jobs:
   conferir:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read   # só para ler quando foi a conferência anterior
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -30,8 +33,19 @@ jobs:
           FB_TOKEN: ${{ secrets.FB_TOKEN }}   # 14/09/2026: chave so de leitura das views do Facebook
         run: node publicador/conferir-token.mjs
 
+      # 01/01/2027: um e-mail por falha. O conferir-fila só grita o que apareceu depois da conferência anterior.
+      - name: Quando foi a conferência anterior?
+        if: ${{ !cancelled() }}
+        continue-on-error: true   # sem a data, o conferir-fila usa a janela de 48h
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node publicador/ultima-conferencia.mjs >> "$GITHUB_ENV"
+
+      # !cancelled(): uma conferência vermelha não pode esconder a próxima (até 01/01/2027 escondia).
       - name: Ficou algum post pra trás?
+        if: ${{ !cancelled() }}
         run: node publicador/conferir-fila.mjs
 
       - name: Facebook publicou os Reels?
+        if: ${{ !cancelled() }}
         run: node publicador/conferir-facebook.mjs

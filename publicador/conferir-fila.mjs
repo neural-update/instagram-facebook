@@ -8,64 +8,58 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const fila = JSON.parse(
-  fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), 'fila.json'), 'utf8')
-);
-const agora = Date.now();
-let problema = false;
+// ⚠️ 01/01/2027 (Marcelo): um e-mail por falha, não o mesmo por 48h. Cada rodada só grita a falha que
+// apareceu DEPOIS da conferência anterior (ULTIMA_CONFERENCIA, lida do próprio histórico do GitHub em
+// ultima-conferencia.mjs). Sem essa data vale a janela de 48h: na dúvida, avisa.
+// Fila acabando grita uma vez por dia. Post vencido que não saiu continua gritando sempre: ainda dá pra salvar.
 
-const atrasados = fila.filter(i => i.status === 'agendado' && new Date(i.quando).getTime() < agora - 3600e3);
-const futuros = fila.filter(i => i.status === 'agendado' && new Date(i.quando).getTime() >= agora);
-
-// ⚠️ 29/08/2026 — O BUG QUE CEGOU O VIGIA.
-// Antes, QUALQUER item com falha derrubava o workflow. Como falha antiga nunca é
-// limpa da fila, o vigia passou a falhar nas três rodadas de todo dia desde 19/08.
-// Alarme que toca todo dia é alarme que ninguém abre: quando o cron comeu as manhãs
-// de 27, 28 e 29, o e-mail de alerta chegou igual aos outros e se perdeu no meio.
-// Agora só falha o que é ACIONÁVEL — falha recente. O histórico vira linha informativa.
+const H = 3600e3;
 const JANELA_H = 48;
-const falhados = fila.filter(i => i.status === 'falhou' || i.status === 'perdido');
-const recentes = falhados.filter(i => agora - new Date(i.quando).getTime() <= JANELA_H * 3600e3);
-const antigos = falhados.length - recentes.length;
+const MARGEM_MS = 10 * 60e3;   // falha gravada enquanto a conferência anterior rodava
+const ms = d => new Date(d).getTime();
+const diaBRT = t => new Date(t - 3 * H).toISOString().slice(0, 10);
 
-if (atrasados.length) {
-  problema = true;
-  console.error(`${atrasados.length} post(s) venceram há mais de 1h e NÃO saíram:`);
-  for (const i of atrasados) console.error(`  ${i.quando}`);
-}
-if (recentes.length) {
-  problema = true;
-  console.error(`${recentes.length} post(s) com falha nas últimas ${JANELA_H}h:`);
-  for (const i of recentes) console.error(`  ${i.quando} — ${i.slug || '?'} — ${i.erro || i.status}`);
-}
-if (antigos) {
-  console.log(`(${antigos} falha(s) antiga(s) na fila, fora da janela de ${JANELA_H}h — histórico, não alarme)`);
+// ⚠️ 30/09/2026 — O BURACO DOS STORIES: a conta da fila inteira escondia que os Stories tinham acabado.
+// Cada tipo precisa da SUA própria cobertura.
+const TIPOS = { fila: 'Fila', reels: 'Reels', story: 'Stories' };
+function cobertura(fila, tipo, t) {
+  const f = fila.filter(i => ['agendado', 'publicado'].includes(i.status) && ms(i.quando) >= t
+    && (tipo === 'fila' || i.tipo === tipo));
+  const ultimo = f.reduce((m, i) => Math.max(m, ms(i.quando)), 0);
+  return { n: f.length, ate: ultimo ? new Date(ultimo).toISOString().slice(0, 10) : '(nenhum)', dias: ultimo ? Math.ceil((ultimo - t) / (24 * H)) : 0 };
 }
 
-// Fila curta também é um problema: sem aviso, o canal fica mudo de um dia pro outro.
-const ultimo = futuros.length ? futuros[futuros.length - 1].quando.slice(0, 10) : '(vazia)';
-const dias = futuros.length ? Math.ceil((new Date(futuros[futuros.length - 1].quando) - agora) / 86400000) : 0;
-console.log(`fila: ${futuros.length} post(s) pela frente, até ${ultimo} (${dias} dia(s))`);
-if (dias <= 1) {
-  problema = true;
-  console.error('FILA ACABANDO: produzir o próximo lote hoje, senão o canal fica mudo.');
-}
+export function avaliaFila(fila, { agora = Date.now(), ultima = null } = {}) {
+  const alarmes = [], info = [];
+  const desde = Number.isFinite(ultima) && ultima !== null && ultima < agora
+    ? Math.max(ultima - MARGEM_MS, agora - JANELA_H * H) : agora - JANELA_H * H;
 
-// ⚠️ 30/09/2026 — O BURACO DOS STORIES. A conta acima olha a fila INTEIRA, então os Reels
-// (agendados até 01/10) escondiam que os Stories tinham acabado em 27/09: três dias sem
-// Story e o vigia verde. Story é gerado em lote à mão, não sai sozinho, então cada tipo
-// precisa da SUA própria cobertura.
-const TIPOS = { reels: 'Reels', story: 'Stories' };
-for (const [tipo, nome] of Object.entries(TIPOS)) {
-  const f = futuros.filter(i => i.tipo === tipo);
-  const d = f.length ? Math.ceil((new Date(f[f.length - 1].quando) - agora) / 86400000) : 0;
-  const ate = f.length ? f[f.length - 1].quando.slice(0, 10) : '(nenhum)';
-  console.log(`${nome}: ${f.length} pela frente, até ${ate} (${d} dia(s))`);
-  if (d <= 1) {
-    problema = true;
-    console.error(`${nome.toUpperCase()} ACABANDO: gerar e enfileirar o próximo lote de ${nome} hoje.`);
+  for (const i of fila.filter(i => i.status === 'agendado' && ms(i.quando) < agora - H)) {
+    alarmes.push(`venceu há mais de 1h e NÃO saiu: ${i.quando} — ${i.slug || '?'}${i.erro_tentativa ? ` — ${i.erro_tentativa}` : ''}`);
   }
+  for (const i of fila.filter(i => i.status === 'falhou' || i.status === 'perdido')) {
+    const quando = ms(i.falhou_em || i.quando);
+    const linha = `${i.quando} — ${i.slug || '?'} — ${i.erro || i.status}`;
+    if (quando >= desde) alarmes.push(`falhou: ${linha}`);
+    else if (quando >= agora - JANELA_H * H) info.push(`já avisado: ${linha}`);
+  }
+  for (const [tipo, nome] of Object.entries(TIPOS)) {
+    const c = cobertura(fila, tipo, agora);
+    info.push(`${nome}: ${c.n} pela frente, até ${c.ate} (${c.dias} dia(s))`);
+    if (c.dias > 1) continue;
+    const jaHoje = ultima !== null && ultima < agora && diaBRT(ultima) === diaBRT(agora) && cobertura(fila, tipo, ultima).dias <= 1;
+    (jaHoje ? info : alarmes).push(`${nome.toUpperCase()} ACABANDO: produzir e agendar o próximo lote hoje${jaHoje ? ' (já avisado hoje)' : ''}.`);
+  }
+  return { alarmes, info };
 }
 
-if (!problema) console.log('tudo em ordem');
-process.exit(problema ? 1 : 0);
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const fila = JSON.parse(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), 'fila.json'), 'utf8'));
+  const t = Date.parse(process.env.ULTIMA_CONFERENCIA || '');
+  console.log(Number.isFinite(t) ? `conferência anterior: ${new Date(t).toISOString()}` : 'sem conferência anterior: vale a janela de 48h');
+  const { alarmes, info } = avaliaFila(fila, { ultima: Number.isFinite(t) ? t : null });
+  for (const l of info) console.log(l);
+  for (const l of alarmes) console.error(`⚠️ ${l}`);
+  if (!alarmes.length) console.log('nada novo para avisar');
+  process.exit(alarmes.length ? 1 : 0);
+}

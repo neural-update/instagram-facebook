@@ -15,6 +15,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { legendaFacebook } from './legenda-facebook.mjs';
 import { achaPublicado, leJson } from './resposta-meta.mjs';
+import { achaStory, criaEnvio, tentaNaProxima } from './envio-seguro.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const FILA = path.join(AQUI, 'fila.json');
@@ -122,20 +123,33 @@ async function post(url, params) {
 // texto que não era JSON válido. O robô marcou "falhou" num post que estava no ar, e quem lesse a
 // fila publicaria de novo. Agora, na dúvida, ele pergunta ao Instagram antes de dizer que falhou.
 async function jaEstaNoAr(item, desde) {
-  if (item.tipo === 'story') return null;   // Story não tem legenda pra comparar
+  const story = item.tipo === 'story';   // Story não tem legenda pra comparar: vale o horário
   for (let i = 0; i < 3; i++) {
     await dorme(10000);
     try {
-      const u = new URL(`${API}/${IG_USER_ID}/media`);
-      u.searchParams.set('fields', 'id,caption,timestamp');
-      u.searchParams.set('limit', '10');
+      const u = new URL(`${API}/${IG_USER_ID}/${story ? 'stories' : 'media'}`);
+      u.searchParams.set('fields', story ? 'id,timestamp' : 'id,caption,timestamp');
+      u.searchParams.set('limit', story ? '50' : '10');
       u.searchParams.set('access_token', IG_TOKEN);
-      const id = achaPublicado((await leJson(await fetch(u))).data, item.legenda, desde);
+      const { data } = await leJson(await fetch(u));
+      const id = story ? achaStory(data, desde) : achaPublicado(data, item.legenda, desde);
       if (id) return id;
     } catch (e) { console.error(`  não deu pra conferir no Instagram: ${e.message}`); }
   }
   return null;
 }
+
+// 01/01/2027: criar, esperar ficar pronto e publicar moram em envio-seguro.mjs (com teste).
+const envio = criaEnvio({
+  dorme,
+  post: (caminho, params) => post(`${API}/${IG_USER_ID}/${caminho}`, { ...params, access_token: IG_TOKEN }),
+  estado: async id => {
+    const u = new URL(`${API}/${id}`);
+    u.searchParams.set('fields', 'status_code');
+    u.searchParams.set('access_token', IG_TOKEN);
+    return leJson(await fetch(u));
+  },
+});
 
 // Confere de quem é o token ANTES de publicar. Vale o round-trip: é o que
 // impede postar o conteúdo do canal na conta errada.
@@ -163,81 +177,23 @@ async function criaCarrossel(item) {
   if (urls.length < 2 || urls.length > 10) throw new Error(`carrossel precisa de 2 a 10 imagens (tem ${urls.length})`);
   const filhos = [];
   for (const url of urls) {
-    const f = await post(`${API}/${IG_USER_ID}/media`, { image_url: url, is_carousel_item: 'true', access_token: IG_TOKEN });
-    if (f.error) throw new Error(`imagem ${filhos.length + 1} do carrossel: ${f.error.message}`);
-    filhos.push(f.id);
+    filhos.push(await envio.criaContainer({ image_url: url, is_carousel_item: 'true' }, `imagem ${filhos.length + 1} do carrossel`));
   }
-  const c = await post(`${API}/${IG_USER_ID}/media`, {
-    media_type: 'CAROUSEL', children: filhos.join(','), caption: item.legenda || '', access_token: IG_TOKEN,
-  });
-  if (c.error) throw new Error(`container do carrossel: ${c.error.message}`);
-  // Foto indexa rápido, mas o container do carrossel só publica depois de FINISHED.
-  for (let i = 0; i < 12; i++) {
-    const u = new URL(`${API}/${c.id}`);
-    u.searchParams.set('fields', 'status_code');
-    u.searchParams.set('access_token', IG_TOKEN);
-    const s = await leJson(await fetch(u));
-    if (s.status_code === 'FINISHED') break;
-    if (s.status_code === 'ERROR') throw new Error('processamento do carrossel falhou');
-    await dorme(5000);
-  }
-  return c.id;
+  return envio.criaContainer({ media_type: 'CAROUSEL', children: filhos.join(','), caption: item.legenda || '' }, 'container do carrossel');
 }
 
-async function publicaCriacao(creation) {
-  let pub = await post(`${API}/${IG_USER_ID}/media_publish`, { creation_id: creation, access_token: IG_TOKEN });
-  // "Media ID is not available" é transitório: o Instagram ainda está indexando.
-  for (let i = 0; i < 2 && !pub.id && JSON.stringify(pub).includes('not available'); i++) {
-    await dorme(8000);
-    pub = await post(`${API}/${IG_USER_ID}/media_publish`, { creation_id: creation, access_token: IG_TOKEN });
-  }
-  if (!pub.id) throw new Error(`publish: ${JSON.stringify(pub)}`);
-  return pub.id;
-}
-
+// Devolve o id, ou null se a Meta confirmou que publicou sem dizer o id.
 async function publica(item) {
   const ehVideo = item.tipo === 'reels' || item.tipo === 'video';
-  const cria = { access_token: IG_TOKEN };
-  if (item.tipo === 'carrossel') return publicaCriacao(await criaCarrossel(item));
-  if (ehVideo) {
-    cria.video_url = item.midia;
-    cria.media_type = 'REELS';
-    cria.caption = item.legenda || '';
-  } else if (item.tipo === 'story') {
-    cria.image_url = item.midia;
-    cria.media_type = 'STORIES';   // story por API não aceita caption nem sticker
-  } else {
-    cria.image_url = item.midia;
-    cria.caption = item.legenda || '';
-  }
+  let creation;
+  if (item.tipo === 'carrossel') creation = await criaCarrossel(item);
+  else if (ehVideo) creation = await envio.criaContainer({ video_url: item.midia, media_type: 'REELS', caption: item.legenda || '' });
+  else if (item.tipo === 'story') creation = await envio.criaContainer({ image_url: item.midia, media_type: 'STORIES' });   // story por API não aceita caption nem sticker
+  else creation = await envio.criaContainer({ image_url: item.midia, caption: item.legenda || '' });
 
-  const criado = await post(`${API}/${IG_USER_ID}/media`, cria);
-  if (criado.error) throw new Error(`container: ${criado.error.message}`);
-  const creation = criado.id;
-
-  // Reels precisa terminar de processar antes do publish. Aqui a espera é
-  // barata: segura só este job do Actions, não um banco de dados.
-  if (ehVideo) {
-    for (let i = 0; i < 60; i++) {
-      await dorme(5000);
-      const u = new URL(`${API}/${creation}`);
-      u.searchParams.set('fields', 'status_code');
-      u.searchParams.set('access_token', IG_TOKEN);
-      const s = await leJson(await fetch(u));
-      if (s.status_code === 'FINISHED') break;
-      if (s.status_code === 'ERROR') throw new Error('processamento do vídeo falhou');
-      if (i === 59) throw new Error('tempo esgotado esperando o vídeo processar');
-    }
-  }
-
-  let pub = await post(`${API}/${IG_USER_ID}/media_publish`, { creation_id: creation, access_token: IG_TOKEN });
-  // "Media ID is not available" é transitório: o Instagram ainda está indexando.
-  if (!pub.id && JSON.stringify(pub).includes('not available')) {
-    await dorme(8000);
-    pub = await post(`${API}/${IG_USER_ID}/media_publish`, { creation_id: creation, access_token: IG_TOKEN });
-  }
-  if (!pub.id) throw new Error(`publish: ${JSON.stringify(pub)}`);
-  return pub.id;
+  // TODO tipo espera ficar pronto. Foto e Story não esperavam: era a causa do "Mídia não encontrada".
+  await envio.esperaPronto(creation, { voltas: ehVideo ? 60 : 24 });
+  return envio.publicaContainer(creation);
 }
 
 // ── Facebook Reels (13/09/2026, pedido do Marcelo) ────────────────────────────
@@ -440,6 +396,7 @@ for (const item of vencidos) {
       item.motivo_reagendamento = 'cron nao disparou no horario original';
     } else {
       item.status = 'perdido';
+      item.falhou_em = new Date().toISOString();
       item.erro = 'venceu há mais de 6h e não havia slot livre em 7 dias';
       console.log(`PERDIDO (sem slot livre): ${item.quando}`);
     }
@@ -452,20 +409,26 @@ for (const item of vencidos) {
     let id;
     try {
       id = await publica(item);
+      if (!id) {   // a Meta confirmou que está no ar, só falta descobrir o id
+        id = await jaEstaNoAr(item, inicio);
+        item.aviso = 'a Meta confirmou a publicação sem dizer o id';
+      }
     } catch (e) {
+      if (e.antesDePublicar) throw e;   // nada foi ao ar, não há o que procurar
       id = await jaEstaNoAr(item, inicio);
       if (!id) throw e;
       item.aviso = `a Meta respondeu com erro, mas o post está no ar: ${String(e.message || e).slice(0, 200)}`;
       console.error(`  ⚠️ ${item.aviso}`);
     }
     item.status = 'publicado';
-    item.id_instagram = id;
+    delete item.erro_tentativa;
+    if (id) item.id_instagram = id;
     item.publicado_em = new Date().toISOString();
     mudou = true;
     console.log(`  PUBLICADO: ${id}`);
 
     // Story não aceita comentário — só reels/feed.
-    if (item.tipo !== 'story') {
+    if (item.tipo !== 'story' && id) {
       try {
         item.id_comentario = await comenta(id, item.comentario);
         console.log(`  COMENTADO: ${item.id_comentario}`);
@@ -475,7 +438,14 @@ for (const item of vencidos) {
       }
     }
   } catch (e) {
+    if (tentaNaProxima(e, item.quando)) {
+      item.erro_tentativa = String(e.message || e).slice(0, 400);
+      mudou = true;
+      console.error(`  NÃO SAIU AINDA, tenta de novo na próxima rodada: ${item.erro_tentativa}`);
+      continue;
+    }
     item.status = 'falhou';
+    item.falhou_em = new Date().toISOString();
     item.erro = String(e.message || e).slice(0, 400);
     mudou = true;
     falhasAgora++;
