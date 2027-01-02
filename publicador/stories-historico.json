@@ -2529,22 +2529,52 @@
    "quando": "2027-01-01T17:01:38+0000",
    "tipo": "IMAGE",
    "legenda": "",
-   "ultimo_retrato": "2027-01-01T19:55:04.738Z",
-   "_metricas": null,
-   "_erro": "(#10) Not enough viewers for the media to show insights"
+   "ultimo_retrato": "2027-01-02T06:25:59.710Z",
+   "_metricas": "reach,replies",
+   "reach": 10,
+   "replies": 0
   },
   "18094143233289887": {
    "id": "18094143233289887",
    "quando": "2027-01-01T11:01:38+0000",
    "tipo": "IMAGE",
    "legenda": "",
-   "ultimo_retrato": "2027-01-01T19:55:05.838Z",
+   "ultimo_retrato": "2027-01-02T06:26:00.918Z",
    "_metricas": "reach,replies",
-   "reach": 11,
+   "reach": 15,
+   "replies": 0
+  },
+  "17886566682546103": {
+   "id": "17886566682546103",
+   "quando": "2027-01-02T00:00:32+0000",
+   "tipo": "IMAGE",
+   "legenda": "",
+   "ultimo_retrato": "2027-01-02T06:25:55.773Z",
+   "_metricas": null,
+   "_erro": "(#10) Not enough viewers for the media to show insights"
+  },
+  "18100502153271672": {
+   "id": "18100502153271672",
+   "quando": "2027-01-01T21:01:14+0000",
+   "tipo": "IMAGE",
+   "legenda": "",
+   "ultimo_retrato": "2027-01-02T06:25:57.218Z",
+   "_metricas": "reach,replies",
+   "reach": 7,
+   "replies": 0
+  },
+  "17928146718465978": {
+   "id": "17928146718465978",
+   "quando": "2027-01-01T20:53:45+0000",
+   "tipo": "VIDEO",
+   "legenda": "Gratidão 🙏",
+   "ultimo_retrato": "2027-01-02T06:25:58.602Z",
+   "_metricas": "reach,replies",
+   "reach": 8,
    "replies": 0
   }
  },
- "gerado_em": "2027-01-01T19:55:08.244Z",
+ "gerado_em": "2027-01-02T06:26:01.276Z",
  "seguidores": {
   "2026-09-23T17": {
    "seguidores": 1201,
@@ -3569,6 +3599,10 @@
   "2027-01-01T19": {
    "seguidores": 1404,
    "publicacoes": 1463
+  },
+  "2027-01-02T06": {
+   "seguidores": 1407,
+   "publicacoes": 1465
   }
  },
  "ganhos_por_dia": {
