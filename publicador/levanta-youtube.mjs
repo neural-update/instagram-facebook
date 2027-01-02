@@ -75,11 +75,16 @@ async function main() {
     const j = await le('videos', { part: 'snippet', id: ids.slice(i, i + 50).join(',') });
     for (const v of j.items || []) videos[v.id] = { titulo: v.snippet.title, descricao: v.snippet.description, em: v.snippet.publishedAt };
   }
+  // total que o YouTube diz ter nos 50 envios mais recentes, para conferir com o que lemos
+  const envios = await le('playlistItems', { part: 'contentDetails', playlistId: 'UU' + CANAL.slice(2), maxResults: 50 });
+  const est = await le('videos', { part: 'snippet,statistics', id: envios.items.map((v) => v.contentDetails.videoId).join(',') });
+  const contagem = est.items.map((v) => ({ id: v.id, titulo: v.snippet.title, em: v.snippet.publishedAt, total: Number(v.statistics.commentCount ?? 0),
+    lidos: comentarios.filter((c) => c.video === v.id).reduce((n, c) => n + 1 + c.fio.length, 0) }));
   const resumo = { gerado_em: new Date().toISOString(), conversas: comentarios.length,
     por_estado: Object.fromEntries(['published', 'heldForReview', 'likelySpam'].map((s) => [s, comentarios.filter((c) => c.estado === s).length])),
     videos: ids.length, erros: [...new Set(erros)].slice(0, 6) };
   console.log(JSON.stringify(resumo));
-  fs.writeFileSync(SAIDA, JSON.stringify({ resumo_publico: resumo, envelope: cifra({ resumo, comentarios, videos }) }, null, 1) + '\n');
+  fs.writeFileSync(SAIDA, JSON.stringify({ resumo_publico: resumo, envelope: cifra({ resumo, comentarios, videos, contagem }) }, null, 1) + '\n');
 }
 
 main().catch((e) => { console.error('ERRO: ' + e.message); process.exit(1); });
