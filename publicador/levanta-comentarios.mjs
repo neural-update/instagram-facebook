@@ -88,14 +88,16 @@ async function main() {
   const erros = [];
 
   // ── Instagram
-  const midias = await paginas(await get(`/${IG_USER_ID}/media`, { fields: 'id,media_product_type,timestamp,permalink,caption', limit: '60' }), 1);
+  const midias = await paginas(await get(`/${IG_USER_ID}/media`, { fields: 'id,media_product_type,timestamp,permalink,caption,comments_count', limit: '60' }), 1);
   if (midias.erro) erros.push('ig media: ' + midias.erro);
   const comentarios = [];
   let ig_midias = 0;
+  const contagem = []; // total que a rede diz ter em cada post, para conferir com o que lemos
   for (const m of midias.itens) {
     const cs = await paginas(await get(`/${m.id}/comments`, { fields: 'id,text,username,timestamp,like_count,replies.limit(50){id,username,text,timestamp}', limit: '100' }), 10);
     if (cs.erro) { erros.push('ig comentarios: ' + cs.erro); continue; }
     ig_midias++;
+    contagem.push({ rede: 'ig', id: m.id, link: m.permalink, em: m.timestamp, total: m.comments_count, lidos: cs.itens.reduce((n, c) => n + 1 + (c.replies?.data?.length || 0), 0) });
     for (const c of cs.itens) {
       const nome = (c.username || '').toLowerCase();
       const nossoTopo = nome === MEU; if (!nome) continue;
@@ -123,6 +125,8 @@ async function main() {
       const cs = await paginas(await get(`/${it.id}/comments`, { fields: 'id,message,from,created_time,like_count,comment_count,comments.limit(50){id,from,message,created_time}', limit: '100' }, FB_TOKEN), 6, FB_TOKEN);
       if (cs.erro) { erros.push(`fb comentarios: ${cs.erro}`); continue; }
       fb_itens++;
+      const tot = await get(`/${it.id}/comments`, { summary: 'total_count', filter: 'stream', limit: '0' }, FB_TOKEN);
+      contagem.push({ rede: 'fb', rota, id: it.id, link: it.permalink_url, em: it.created_time, total: tot.summary?.total_count ?? null, lidos: cs.itens.reduce((n, c) => n + 1 + (c.comments?.data?.length || 0), 0) });
       for (const c of cs.itens) {
         const nome = (c.from?.name || '').toLowerCase();
         const idDe = c.from?.id || null;
@@ -146,7 +150,7 @@ async function main() {
   };
   // só contagens em claro; o conteúdo vai cifrado
   console.log(JSON.stringify(resumo));
-  const envelope = cifra({ resumo, comentarios });
+  const envelope = cifra({ resumo, comentarios, contagem });
   fs.writeFileSync(SAIDA, JSON.stringify({ resumo_publico: resumo, envelope }, null, 1) + '\n', 'utf8');
 }
 
