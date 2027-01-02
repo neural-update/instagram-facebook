@@ -12353,8 +12353,11 @@
     "midia": "https://raw.githubusercontent.com/neural-update/instagram-facebook/main/publicador/stories-produto/pergunta-lua-3d.jpg",
     "legenda": "",
     "slug": "story-produto-pergunta-lua-3d-2027-01-01",
-    "status": "agendado",
-    "origem": "stories-produto (ferias-de-verao)"
+    "status": "publicado",
+    "origem": "stories-produto (ferias-de-verao)",
+    "id_instagram": "17886566682546103",
+    "publicado_em": "2027-01-02T00:00:35.131Z",
+    "id_facebook": "30188278880776725"
   },
   {
     "quando": "2027-01-02T10:00:00.000Z",
